@@ -4,6 +4,46 @@
  "language": "Java",
  "stars": 31265,
  "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
- "visitedAt": "2026-11-21T18:00:03.889Z",
- "issues": []
+ "visitedAt": "2026-11-28T20:57:12.798Z",
+ "issues": [
+  {
+   "number": 7960,
+   "title": "[BUG] Transcribe: CreateVocabulary and StartTranscriptionJob drop their tags, and TagResource and ListTagsForResource are not served",
+   "url": "https://github.com/floci-io/floci/issues/7960",
+   "labels": [
+    "bug",
+    "good first issue",
+    "transcribe"
+   ],
+   "updatedAt": "2026-11-24T23:28:42Z",
+   "checkedAt": "2026-11-28T20:57:12.798Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing/privately-reporting-a-security-vulnerability) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/floci-io/floci/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/floci-io/floci/issues/7960",
+    "https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing/privately-reporting-a-security-vulnerability",
+    "https://github.com/floci-io/floci/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 9386,
+   "title": "[FEAT] EC2: write user data output to /var/log/cloud-init-output.log in the guest",
+   "url": "https://github.com/floci-io/floci/issues/9386",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "ec2"
+   ],
+   "updatedAt": "2026-11-25T23:26:53Z",
+   "checkedAt": "2026-11-28T20:57:12.798Z",
+   "verdict": "discard",
+   "reason": "PR #1 by @Reitzzz is already open against this issue",
+   "evidence": [
+    "https://github.com/floci-io/floci/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/Reitzzz/floci/pull/1",
+    "https://github.com/floci-io/floci/pull/9433"
+   ]
+  }
+ ]
 }
