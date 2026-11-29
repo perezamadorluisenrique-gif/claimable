@@ -4,7 +4,7 @@
  "language": "Shell",
  "stars": 27987,
  "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, determi",
- "visitedAt": "2026-11-28T03:56:10.914Z",
+ "visitedAt": "2026-11-29T10:28:36.783Z",
  "issues": [
   {
    "number": 371,
@@ -33,13 +33,19 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-11-21T08:40:14Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
-   "verdict": "discard",
-   "reason": "PR #386 by @mvanhorn is already open against this issue",
+   "updatedAt": "2026-11-28T18:04:13Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "verdict": "reservations",
+   "reason": "the files this issue points at total 72 KB (largest: test_inject_plan_python_parity.py 41 KB, claude-hook.sh 16 KB, installation.md 10 KB) — whatever the difficulty label says, this is not a small change (+2 more)",
    "evidence": [
     "https://github.com/OthmanAdi/planning-with-files/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/OthmanAdi/planning-with-files/pull/386"
+    "https://github.com/OthmanAdi/planning-with-files/blob/HEAD/tests/test_inject_plan_python_parity.py",
+    "https://github.com/OthmanAdi/planning-with-files/blob/HEAD/hooks/claude-hook.sh",
+    "https://github.com/OthmanAdi/planning-with-files/blob/HEAD/docs/installation.md",
+    "https://github.com/OthmanAdi/planning-with-files/blob/HEAD/README.md",
+    "https://docs.github.com/en/copilot/reference/hooks-configuration",
+    "https://github.com/OthmanAdi/planning-with-files/issues/378",
+    "https://github.com/OthmanAdi/planning-with-files/blob/HEAD/CONTRIBUTING.md"
    ]
   },
   {

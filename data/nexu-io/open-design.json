@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 106999,
  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
- "visitedAt": "2026-11-28T03:56:10.914Z",
+ "visitedAt": "2026-11-29T10:28:36.783Z",
  "issues": [
   {
    "number": 473,
@@ -1239,23 +1239,6 @@
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/pull/8998"
-   ]
-  },
-  {
-   "number": 6482,
-   "title": "[Bug]: BYOK OpenCode treats multimodal custom models as text-only and does not forward image attachments",
-   "url": "https://github.com/nexu-io/open-design/issues/6482",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-09-11T09:20:22Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #6495 by @Sid-Qin is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/6495"
    ]
   },
   {
@@ -2690,6 +2673,23 @@
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/pull/9638",
     "https://github.com/nexu-io/open-design/pull/9643"
+   ]
+  },
+  {
+   "number": 9709,
+   "title": "[Bug]: Media catalogue empty and magi-2 rejected with 400 \"unknown or unavailable model\" on a paid Go annual workspace",
+   "url": "https://github.com/nexu-io/open-design/issues/9709",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-11-29T10:05:11Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "verdict": "discard",
+   "reason": "PR #9392 by @ArkPLN is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/9392"
    ]
   }
  ]

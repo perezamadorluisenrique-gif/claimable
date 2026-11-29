@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 50862,
  "description": "ClickHouse® is a real-time analytics database management system",
- "visitedAt": "2026-11-22T06:54:40.718Z",
+ "visitedAt": "2026-11-29T10:28:36.783Z",
  "issues": [
   {
    "number": 6743,
@@ -39,7 +39,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T20:10:31Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -60,7 +60,7 @@
     "comp-ddl"
    ],
    "updatedAt": "2026-09-04T10:07:13Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -80,7 +80,7 @@
     "comp-dev-tooling"
    ],
    "updatedAt": "2026-11-19T20:45:14Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -142,7 +142,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T18:02:34Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -185,7 +185,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T17:59:12Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -206,7 +206,7 @@
     "comp-networking"
    ],
    "updatedAt": "2026-11-19T20:48:11Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -353,7 +353,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T16:31:27Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -420,7 +420,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T16:19:05Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -481,7 +481,7 @@
     "external"
    ],
    "updatedAt": "2026-11-02T11:34:13Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -501,7 +501,7 @@
     "comp-sql-syntax"
    ],
    "updatedAt": "2026-09-04T13:31:23Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -637,27 +637,6 @@
    ]
   },
   {
-   "number": 74208,
-   "title": "Setting `additional_table_filters` should recognize query parameters",
-   "url": "https://github.com/ClickHouse/ClickHouse/issues/74208",
-   "labels": [
-    "help wanted",
-    "feature",
-    "comp-query-analyzer",
-    "external"
-   ],
-   "updatedAt": "2026-11-20T00:41:34Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
-   "verdict": "discard",
-   "reason": "already assigned to @wxybear",
-   "evidence": [
-    "https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ClickHouse/ClickHouse/pull/77680",
-    "https://github.com/ClickHouse/ClickHouse/issues/74208",
-    "https://github.com/ClickHouse/ClickHouse/issues/74208#issuecomment-2710024025"
-   ]
-  },
-  {
    "number": 76756,
    "title": "Support query parameters for ALTER TABLE (and other DDL) statements",
    "url": "https://github.com/ClickHouse/ClickHouse/issues/76756",
@@ -668,12 +647,13 @@
     "comp-sql-syntax",
     "external"
    ],
-   "updatedAt": "2026-11-16T06:16:03Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "updatedAt": "2026-11-28T05:37:01Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "discard",
-   "reason": "PR #119759 by @GauravM1781 is already open against this issue",
+   "reason": "PR #133516 by @soyabean-10 is already open against this issue",
    "evidence": [
     "https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/ClickHouse/ClickHouse/pull/133516",
     "https://github.com/ClickHouse/ClickHouse/pull/119759"
    ]
   },
@@ -689,7 +669,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T15:31:11Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -711,7 +691,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T15:30:50Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -941,8 +921,8 @@
     "external",
     "comp-kafka"
    ],
-   "updatedAt": "2026-11-20T04:32:36Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "updatedAt": "2026-11-23T19:31:40Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "discard",
    "reason": "PR #117684 by @klittlepage is already open against this issue",
    "evidence": [
@@ -960,8 +940,8 @@
     "comp-replication",
     "external"
    ],
-   "updatedAt": "2026-09-30T08:19:31Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-11-26T04:51:38Z",
+   "checkedAt": "2026-11-29T10:28:36.783Z",
    "verdict": "discard",
    "reason": "PR #121754 by @patelsmit32123 is already open against this issue",
    "evidence": [
