@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 49255,
  "description": "The Julia Programming Language",
- "visitedAt": "2026-11-22T15:22:16.116Z",
+ "visitedAt": "2026-11-29T19:17:45.827Z",
  "issues": [
   {
    "number": 130,
@@ -1598,18 +1598,16 @@
    "url": "https://github.com/JuliaLang/julia/issues/41862",
    "labels": [
     "performance",
-    "help wanted"
+    "help wanted",
+    "randomness"
    ],
-   "updatedAt": "2025-12-07T06:36:04Z",
-   "checkedAt": "2026-11-14T11:31:58.340Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.julialang.org/en/v1/devdocs/backtraces/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-11-27T16:10:39Z",
+   "checkedAt": "2026-11-29T19:17:45.827Z",
+   "verdict": "discard",
+   "reason": "PR #65009 by @Fleerix-Insource is already open against this issue",
    "evidence": [
     "https://github.com/JuliaLang/julia/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaLang/julia/issues/41862",
-    "https://github.com/JuliaLang/julia/blob/HEAD/README.md",
-    "https://docs.julialang.org/en/v1/devdocs/backtraces/",
-    "https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/JuliaLang/julia/pull/65009"
    ]
   },
   {
@@ -2396,22 +2394,6 @@
    "evidence": [
     "https://github.com/JuliaLang/julia/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/JuliaLang/julia/pull/59463"
-   ]
-  },
-  {
-   "number": 63218,
-   "title": "Core.bitcast to LLVMPtr from Float64 generates invalid inttoptr, aborts compilation",
-   "url": "https://github.com/JuliaLang/julia/issues/63218",
-   "labels": [
-    "good first issue"
-   ],
-   "updatedAt": "2026-11-13T14:08:00Z",
-   "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "discard",
-   "reason": "@abarnaanbazhagan2727 claimed it 2 days ago",
-   "evidence": [
-    "https://github.com/JuliaLang/julia/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaLang/julia/issues/63218#issuecomment-6853572880"
    ]
   }
  ]

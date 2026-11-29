@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 128976,
  "description": "Production-Grade Container Scheduling and Management",
- "visitedAt": "2026-11-28T13:03:40.896Z",
+ "visitedAt": "2026-11-29T19:17:45.827Z",
  "issues": [
   {
    "number": 7961,
@@ -1850,8 +1850,8 @@
     "sig/instrumentation",
     "triage/accepted"
    ],
-   "updatedAt": "2026-10-26T04:08:04Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-11-28T13:23:17Z",
+   "checkedAt": "2026-11-29T19:17:45.827Z",
    "verdict": "discard",
    "reason": "PR #137031 by @tico88612 is already open against this issue",
    "evidence": [
@@ -1862,9 +1862,9 @@
     "https://github.com/kubernetes/kubernetes/pull/137509",
     "https://github.com/kubernetes/kubernetes/pull/137515",
     "https://github.com/kubernetes/kubernetes/pull/143570",
+    "https://github.com/kubernetes/kubernetes/pull/144104",
     "https://github.com/kubernetes/kubernetes/pull/136894",
-    "https://github.com/kubernetes/kubernetes/pull/137116",
-    "https://github.com/kubernetes/kubernetes/pull/141161"
+    "https://github.com/kubernetes/kubernetes/pull/137116"
    ]
   },
   {
@@ -2222,13 +2222,14 @@
     "good first issue",
     "needs-triage"
    ],
-   "updatedAt": "2026-11-22T17:09:23Z",
-   "checkedAt": "2026-11-24T00:55:21.548Z",
+   "updatedAt": "2026-11-29T15:39:02Z",
+   "checkedAt": "2026-11-29T19:17:45.827Z",
    "verdict": "discard",
    "reason": "PR #144334 by @aashish254 is already open against this issue",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/kubernetes/kubernetes/pull/144334"
+    "https://github.com/kubernetes/kubernetes/pull/144334",
+    "https://github.com/kubernetes/kubernetes/pull/144532"
    ]
   },
   {
