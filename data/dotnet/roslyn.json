@@ -4,7 +4,7 @@
  "language": "C#",
  "stars": 20771,
  "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.",
- "visitedAt": "2026-11-27T21:59:34.271Z",
+ "visitedAt": "2026-11-29T02:07:45.505Z",
  "issues": [
   {
    "number": 410,
@@ -623,6 +623,29 @@
    ]
   },
   {
+   "number": 47788,
+   "title": "'IDE0031 Use null propagation' incorrectly suggested for LINQ expression with left join (DefaultIfEmpty)",
+   "url": "https://github.com/dotnet/roslyn/issues/47788",
+   "labels": [
+    "Bug",
+    "help wanted",
+    "Area-Compilers",
+    "IDE-CodeStyle",
+    "Feature - IDE0031"
+   ],
+   "updatedAt": "2026-11-28T21:23:34Z",
+   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "verdict": "reservations",
+   "reason": "PR #11 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
+   "evidence": [
+    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/Hanif6731/HouseRules/pull/11",
+    "https://github.com/dotnet/roslyn/issues/47788",
+    "https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/join-clause#left-outer-join",
+    "https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
    "number": 49764,
    "title": "Make method async : should \"pull\" await in the caller when possible",
    "url": "https://github.com/dotnet/roslyn/issues/49764",
@@ -1046,25 +1069,6 @@
    "evidence": [
     "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/dotnet/roslyn/pull/86384"
-   ]
-  },
-  {
-   "number": 71930,
-   "title": "C# Text Editor: Options to sort fields, properties and methods",
-   "url": "https://github.com/dotnet/roslyn/issues/71930",
-   "labels": [
-    "help wanted",
-    "Area-IDE"
-   ],
-   "updatedAt": "2025-11-14T17:06:03Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
-   "verdict": "reservations",
-   "reason": "open 34 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
-   "evidence": [
-    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/roslyn/issues/71930",
-    "https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model",
-    "https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md"
    ]
   },
   {
@@ -1504,16 +1508,14 @@
     "Area-Compilers",
     "Concept-Design Debt"
    ],
-   "updatedAt": "2025-11-20T11:33:38Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
-   "verdict": "reservations",
-   "reason": "PR #80907 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
+   "updatedAt": "2026-11-28T19:52:34Z",
+   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "verdict": "discard",
+   "reason": "@sdogukan603 claimed it today",
    "evidence": [
     "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/dotnet/roslyn/pull/80907",
-    "https://github.com/dotnet/roslyn/issues/81365",
-    "https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model",
-    "https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/dotnet/roslyn/issues/81365#issuecomment-7244869205"
    ]
   },
   {

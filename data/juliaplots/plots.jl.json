@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1959,
  "description": "Powerful convenience for Julia visualizations and data analysis",
- "visitedAt": "2026-11-21T23:21:26.689Z",
+ "visitedAt": "2026-11-29T02:07:45.505Z",
  "issues": [
   {
    "number": 47,
@@ -233,24 +233,6 @@
    ]
   },
   {
-   "number": 1881,
-   "title": "Ticks of contour plots with PyPlot",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/1881",
-   "labels": [
-    "good first issue",
-    "PyPlot"
-   ],
-   "updatedAt": "2020-06-23T02:10:43Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/1881",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
    "number": 2707,
    "title": "Annotations do not pick up the Juno theme font color",
    "url": "https://github.com/JuliaPlots/Plots.jl/issues/2707",
@@ -266,23 +248,6 @@
     "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/JuliaPlots/Plots.jl/issues/2707#issuecomment-1732664068",
     "https://github.com/JuliaPlots/Plots.jl/issues/2707",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 2731,
-   "title": "`ticks=false` doesn't work with certain themes",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/2731",
-   "labels": [
-    "good first issue"
-   ],
-   "updatedAt": "2020-06-10T12:39:18Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/2731",
     "https://docs.juliaplots.org/stable/"
    ]
   },
@@ -321,24 +286,6 @@
    "evidence": [
     "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/JuliaPlots/Plots.jl/issues/2795"
-   ]
-  },
-  {
-   "number": 2823,
-   "title": "[BUG] Pyplot errorbar markers are not centered",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/2823",
-   "labels": [
-    "bug",
-    "good first issue",
-    "PyPlot"
-   ],
-   "updatedAt": "2020-06-30T04:07:04Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "discard",
-   "reason": "PR #2156 by @Krastanov is already open against this issue",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/2156"
    ]
   },
   {
@@ -416,47 +363,6 @@
    ]
   },
   {
-   "number": 3168,
-   "title": "[BUG] PyPlot creates minor ticks in logplot",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/3168",
-   "labels": [
-    "bug",
-    "good first issue",
-    "PyPlot"
-   ],
-   "updatedAt": "2020-12-30T17:03:56Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "PR #3183 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/pull/3183",
-    "https://github.com/JuliaPlots/Plots.jl/issues/3168#issuecomment-752360717",
-    "https://github.com/JuliaPlots/Plots.jl/issues/3168",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 3171,
-   "title": "[BUG] PyPlot minorticks in logscale",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/3171",
-   "labels": [
-    "bug",
-    "good first issue",
-    "PyPlot"
-   ],
-   "updatedAt": "2020-11-30T02:56:02Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "PR #3183 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/pull/3183",
-    "https://github.com/JuliaPlots/Plots.jl/issues/3171",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
    "number": 3289,
    "title": "[BUG] GR: surface ignores `clims` and shows wrong colorbar",
    "url": "https://github.com/JuliaPlots/Plots.jl/issues/3289",
@@ -472,24 +378,6 @@
    "evidence": [
     "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/JuliaPlots/Plots.jl/issues/3289",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 3304,
-   "title": "[FR] Change to ticks=:native after zooming or panning in the PyPlot backend",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/3304",
-   "labels": [
-    "good first issue",
-    "PyPlot"
-   ],
-   "updatedAt": "2021-09-17T07:41:12Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/3304",
     "https://docs.juliaplots.org/stable/"
    ]
   },
@@ -739,25 +627,6 @@
    ]
   },
   {
-   "number": 4534,
-   "title": "[FR] rework limits when `aspect_ratio=:equal` for pyplot",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/4534",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "PyPlot"
-   ],
-   "updatedAt": "2023-11-20T16:08:00Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/4534",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
    "number": 4565,
    "title": "[RFC] Plots `2.0`",
    "url": "https://github.com/JuliaPlots/Plots.jl/issues/4565",
@@ -852,24 +721,6 @@
    "evidence": [
     "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/JuliaPlots/Plots.jl/pull/4979"
-   ]
-  },
-  {
-   "number": 4990,
-   "title": "PGFPlotsX cannot set ylims for certain plots",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/4990",
-   "labels": [
-    "good first issue",
-    "PGFPlotsX"
-   ],
-   "updatedAt": "2025-09-20T15:53:42Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "open 26 months with no human comment, in a repo pushed to 1 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/4990",
-    "https://docs.juliaplots.org/stable/"
    ]
   },
   {

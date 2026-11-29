@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-11-26T00:24:06.217Z",
+ "visitedAt": "2026-11-29T02:07:45.505Z",
  "issues": [
   {
    "number": 8744,
@@ -837,6 +837,32 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/49552#issuecomment-6544983633"
+   ]
+  },
+  {
+   "number": 50530,
+   "title": "CIMD: backchannel_logout_uri/request_uris/frontchannel_logout_uri not checked against trustedDomains",
+   "url": "https://github.com/keycloak/keycloak/issues/50530",
+   "labels": [
+    "help wanted",
+    "priority/normal",
+    "team/core-protocols",
+    "kind/weakness"
+   ],
+   "updatedAt": "2026-10-07T07:03:21Z",
+   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "verdict": "reservations",
+   "reason": "only 20% of recently closed PRs were merged — most contributions get rejected or abandoned here (+6 more)",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/52793",
+    "https://github.com/keycloak/keycloak/pull/54062",
+    "https://github.com/keycloak/keycloak/issues/50530#issuecomment-5377125996",
+    "https://github.com/keycloak/keycloak/blob/HEAD/services/src/main/java/org/keycloak/protocol/oauth2/cimd/clientpolicy/executor/AbstractClientIdMetadataDocumentExecutor.java",
+    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
+    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
+    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
    ]
   },
   {
@@ -2082,28 +2108,6 @@
    ]
   },
   {
-   "number": 54606,
-   "title": "Device authorization grant returns HTTP 500 when the client session has expired but the user session is still alive",
-   "url": "https://github.com/keycloak/keycloak/issues/54606",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-11-04T22:47:12Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54662 by @Inf1mum is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54662"
-   ]
-  },
-  {
    "number": 54607,
    "title": "Importing SAML IdP metadata whose KeyInfo has no X509Certificate returns HTTP 500",
    "url": "https://github.com/keycloak/keycloak/issues/54607",
@@ -2170,30 +2174,6 @@
    ]
   },
   {
-   "number": 54720,
-   "title": "Creating a group with a name longer than 255 characters returns HTTP 500 instead of 400",
-   "url": "https://github.com/keycloak/keycloak/issues/54720",
-   "labels": [
-    "kind/bug",
-    "area/admin/api",
-    "help wanted",
-    "team/core-iam",
-    "team/core-shared",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "status/labeled-by-bot"
-   ],
-   "updatedAt": "2026-11-16T16:00:19Z",
-   "checkedAt": "2026-11-17T04:31:55.832Z",
-   "verdict": "discard",
-   "reason": "PR #54738 by @2748109647 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54738"
-   ]
-  },
-  {
    "number": 54848,
    "title": "AuthZEN: `resource.properties` and `context` share one attribute namespace, and `context` silently overrides resource properties",
    "url": "https://github.com/keycloak/keycloak/issues/54848",
@@ -2247,11 +2227,12 @@
     "priority/low",
     "status/labeled-by-bot"
    ],
-   "updatedAt": "2026-11-25T07:38:54Z",
-   "checkedAt": "2026-11-26T00:24:06.217Z",
+   "updatedAt": "2026-11-28T10:19:57Z",
+   "checkedAt": "2026-11-29T02:07:45.505Z",
    "verdict": "discard",
    "reason": "already assigned to @tkyjovsk",
    "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/55074"
    ]
@@ -2342,11 +2323,12 @@
     "priority/normal",
     "team/core-authn"
    ],
-   "updatedAt": "2026-11-20T10:59:23Z",
-   "checkedAt": "2026-11-21T02:20:11.484Z",
+   "updatedAt": "2026-11-26T11:32:36Z",
+   "checkedAt": "2026-11-29T02:07:45.505Z",
    "verdict": "discard",
    "reason": "PR #55292 by @gdsmith is already open against this issue",
    "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55292"
    ]
@@ -2364,16 +2346,15 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-11-23T19:26:58Z",
-   "checkedAt": "2026-11-24T21:15:51.266Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-11-27T17:03:10Z",
+   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "verdict": "discard",
+   "reason": "PR #55631 by @tkyjovsk is already open against this issue",
    "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/55311",
-    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
-    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
-    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/keycloak/keycloak/pull/55631",
+    "https://github.com/keycloak/keycloak/pull/55635"
    ]
   },
   {
@@ -2396,6 +2377,27 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/55314#issuecomment-7038446316"
+   ]
+  },
+  {
+   "number": 55412,
+   "title": "Organization invite registration link fails when targeting a client with multiple redirect URIs",
+   "url": "https://github.com/keycloak/keycloak/issues/55412",
+   "labels": [
+    "kind/bug",
+    "help wanted",
+    "team/core-iam",
+    "priority/normal",
+    "area/organizations"
+   ],
+   "updatedAt": "2026-11-27T10:15:11Z",
+   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "verdict": "discard",
+   "reason": "PR #55428 by @Praiztl is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/55428"
    ]
   }
  ]
