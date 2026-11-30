@@ -67,7 +67,7 @@ const T = {
     count: (n: number) => `${n} issue${n === 1 ? "" : "s"}`,
     languages: "By language",
     how: "How it works",
-    howText: "Every hour, the index lists open issues labelled good first issue or help wanted in about 300 active projects and runs the same seven checks as the claimable command line tool: open pull requests, claims in the thread, blocking labels, prerequisites and more. Only issues with no warning are listed. Projects can ask to be left out by opening an issue.",
+    howText: (n: number) => `Every hour, the index lists open issues labelled good first issue or help wanted in about ${n} active projects and runs the same seven checks as the claimable command line tool: open pull requests, claims in the thread, blocking labels, prerequisites and more. Only issues with no warning are listed. Projects can ask to be left out by opening an issue.`,
     other: "Español",
     home: "All issues",
   },
@@ -85,7 +85,7 @@ const T = {
     count: (n: number) => `${n} issue${n === 1 ? "" : "s"}`,
     languages: "Por lenguaje",
     how: "Cómo funciona",
-    howText: "Cada hora, el índice lista los issues abiertos con la etiqueta good first issue o help wanted de unos 300 proyectos activos y les pasa los mismos siete filtros que la herramienta claimable: pull requests abiertos, reservas en el hilo, etiquetas que bloquean, requisitos previos y más. Solo salen los issues sin ningún aviso. Un proyecto puede pedir no salir abriendo un issue.",
+    howText: (n: number) => `Cada hora, el índice lista los issues abiertos con la etiqueta good first issue o help wanted de unos ${n} proyectos activos y les pasa los mismos siete filtros que la herramienta claimable: pull requests abiertos, reservas en el hilo, etiquetas que bloquean, requisitos previos y más. Solo salen los issues sin ningún aviso. Un proyecto puede pedir no salir abriendo un issue.`,
     other: "English",
     home: "Todos los issues",
   },
@@ -105,7 +105,7 @@ ol{list-style:none;padding:0}li.issue{border:1px solid var(--line);border-radius
 .issue h2.t{font-size:1rem;margin:0 0 4px}.meta{font-size:.9rem;color:var(--muted)}.ok{color:var(--accent);font-weight:600}
 .tags span{display:inline-block;font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-right:6px}
 .links a{margin-right:14px;font-size:.9rem}footer{color:var(--muted);font-size:.9rem;padding-bottom:40px}
-.langs{columns:3 140px;padding-left:18px}.langs li{margin:4px 0}`;
+.langs{columns:3 140px;padding-left:18px}.langs li{margin:4px 0}pre{overflow-x:auto;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--card)}`;
 
 // Filters the rows already on the page; with JavaScript off, every row shows.
 const JS = `
@@ -124,6 +124,13 @@ function reportUrl(r: Row): string {
   return `${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 }
 
+function snippet(p: ProjectData): string {
+  const o = p.owner.toLowerCase();
+  const r = p.repo.toLowerCase();
+  const md = `[![claimable free issues](${BASE}badge/${o}/${r}.svg)](${BASE}p/${o}/${r}/)`;
+  return `<h2>Badge for your README</h2><p class="meta">Shows how many issues in this project currently have no sign of being taken. Paste this Markdown:</p><pre><code>${esc(md)}</code></pre>`;
+}
+
 function rowHtml(r: Row, lang: Lang, root: string): string {
   const t = T[lang];
   const tags = r.labels.map((l) => `<span>${esc(l)}</span>`).join("");
@@ -137,7 +144,7 @@ function rowHtml(r: Row, lang: Lang, root: string): string {
 </li>`;
 }
 
-function page(opts: { lang: Lang; title: string; h1: string; canonical: string; root: string; body: string; alt?: string; description: string }): string {
+function page(opts: { lang: Lang; title: string; h1: string; canonical: string; root: string; body: string; alt?: string; description: string; n: number }): string {
   const t = T[opts.lang];
   return `<!doctype html>
 <html lang="${opts.lang}">
@@ -157,7 +164,7 @@ function page(opts: { lang: Lang; title: string; h1: string; canonical: string; 
 <main>
 ${opts.body}
 </main>
-<footer><p>${esc(t.howText)}</p><p><a href="${REPO}">Source</a> · MIT</p></footer>
+<footer><p>${esc(t.howText(opts.n))}</p><p><a href="${REPO}">Source</a> · MIT</p></footer>
 <script>${JS}</script>
 </body>
 </html>
@@ -182,6 +189,33 @@ function listing(rows: Row[], lang: Lang, root: string, filters: boolean): strin
 <ol>${rows.map((r) => rowHtml(r, lang, root)).join("\n")}</ol>`;
 }
 
+/** "About" figure for the footer: rounded down to 100, or exact below 100. */
+export function approx(count: number): number {
+  return count < 100 ? count : Math.floor(count / 100) * 100;
+}
+
+export const DATA_LICENSE = "CC-BY-4.0";
+export const DATA_LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/";
+export const DATA_NOTE =
+  "The verdicts, dates and links are claimable's own work, licensed CC BY 4.0: credit \"claimable\" and link to " +
+  BASE + ". Issue titles and labels belong to their authors and projects. A listing is not a promise that an issue is free: read the thread.";
+
+/** The "N free issues" badge for a project README. Plain SVG, no external font or image. */
+export function badge(count: number): string {
+  const label = "claimable";
+  const value = count === 1 ? "1 free issue" : `${count} free issues`;
+  const lw = Math.round(label.length * 6.6 + 14);
+  const vw = Math.round(value.length * 6.6 + 14);
+  const w = lw + vw;
+  const color = count > 0 ? "#0b6b3a" : "#595959";
+  const text = `${label}: ${value}`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="20" role="img" aria-label="${esc(text)}"><title>${esc(text)}</title>
+<rect width="${lw}" height="20" fill="#333"/><rect x="${lw}" width="${vw}" height="20" fill="${color}"/>
+<g fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle"><text x="${lw / 2}" y="14">${esc(label)}</text><text x="${lw + vw / 2}" y="14">${esc(value)}</text></g>
+</svg>
+`;
+}
+
 export type Built = { pages: string[]; listed: number };
 
 /** Writes `free/` under `site` from the collector's data in `dataDir`. */
@@ -195,6 +229,7 @@ export function buildFreeSite(site: string, dataDir: string, now = Date.now()): 
     writeFileSync(join(out, rel, "index.html"), html);
     pages.push(rel);
   };
+  const n = approx(projects.length);
   const languages = [...new Set(projects.map((p) => p.language ?? "Other"))].sort();
   const langList = (root: string, lang: Lang) =>
     languages.length
@@ -216,6 +251,7 @@ export function buildFreeSite(site: string, dataDir: string, now = Date.now()): 
         root: lang === "en" ? "./" : "../",
         alt: lang === "en" ? "es/" : "../",
         description: t.lede,
+        n,
         body: `<p class="lede">${esc(t.lede)}</p>${langList(root || "./", lang)}<h2>${t.home}</h2>${listing(rows, lang, root || "./", true)}`,
       }),
     );
@@ -231,6 +267,7 @@ export function buildFreeSite(site: string, dataDir: string, now = Date.now()): 
         h1: `${l}: free issues`,
         canonical: `${BASE}lang/${slug(l)}/`,
         root: "../../",
+        n,
         description: `${sub.length} beginner-friendly ${l} issues on GitHub where no sign of anyone working on them was found, each with the date it was checked.`,
         body: `<p class="lede">${esc(T.en.lede)}</p>${listing(sub, "en", "../../", true)}`,
       }),
@@ -248,13 +285,33 @@ export function buildFreeSite(site: string, dataDir: string, now = Date.now()): 
         h1: name,
         canonical: `${BASE}p/${p.owner.toLowerCase()}/${p.repo.toLowerCase()}/`,
         root: "../../../",
+        n,
         description: `Good first issues and help wanted issues in ${name} where no sign of anyone working on them was found. Last visited ${day(p.visitedAt)}.`,
-        body: `${p.description ? `<p class="lede">${esc(p.description)}</p>` : ""}<p class="meta"><a href="https://github.com/${esc(name)}">github.com/${esc(name)}</a> · ${esc(p.language ?? "")} · visited ${day(p.visitedAt)}</p>${listing(sub, "en", "../../../", false)}`,
+        body: `${p.description ? `<p class="lede">${esc(p.description)}</p>` : ""}<p class="meta"><a href="https://github.com/${esc(name)}">github.com/${esc(name)}</a> · ${esc(p.language ?? "")} · visited ${day(p.visitedAt)}</p>${snippet(p)}${listing(sub, "en", "../../../", false)}`,
       }),
     );
   }
 
-  writeFileSync(join(out, "issues.json"), JSON.stringify({ generated: new Date(now).toISOString(), issues: rows }, null, 1) + "\n");
+  // One badge per project, "N free issues", for the project's README.
+  for (const p of projects) {
+    const count = rows.filter((r) => r.owner === p.owner && r.repo === p.repo).length;
+    const dir = join(out, "badge", p.owner.toLowerCase());
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, `${p.repo.toLowerCase()}.svg`), badge(count));
+  }
+
+  const day0 = new Date(now).toISOString().slice(0, 10);
+  const urls = pages.map((rel) => BASE + (rel ? `${rel}/` : ""));
+  writeFileSync(
+    join(out, "sitemap.xml"),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+      .map((u) => `<url><loc>${esc(u)}</loc><lastmod>${day0}</lastmod></url>`)
+      .join("\n")}\n</urlset>\n`,
+  );
+  writeFileSync(
+    join(out, "issues.json"),
+    JSON.stringify({ generated: new Date(now).toISOString(), license: DATA_LICENSE, licenseUrl: DATA_LICENSE_URL, note: DATA_NOTE, issues: rows }, null, 1) + "\n",
+  );
   return { pages, listed: rows.length };
 }
 

@@ -3,7 +3,7 @@
  * repositories that have open entry issues, were pushed in the last 90 days and
  * are not archived. Projects in `index/exclude.txt` are left out.
  *
- *   node index/build-projects.ts [--per-language 15] [--out index/projects.json] [--hits saved.json]
+ *   node index/build-projects.ts [--per-language 15] [--pages 2] [--out index/projects.json] [--hits saved.json]
  *
  * Uses repository search (30 requests a minute, its own bucket): one query per
  * language and entry-label qualifier, so 40 requests for the whole list.
@@ -88,6 +88,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     return i >= 0 ? args[i + 1] : dflt;
   };
   const perLanguage = Number(opt("--per-language", "15"));
+  // Result pages of 100 per language and qualifier; 2 is enough for 50 a language.
+  const pages = Number(opt("--pages", "2"));
   const out = opt("--out", "index/projects.json");
   const since = new Date(Date.now() - 90 * 86_400_000).toISOString().slice(0, 10);
   const exclude = readExclude(existsSync("index/exclude.txt") ? readFileSync("index/exclude.txt", "utf8") : "");
@@ -98,11 +100,14 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   for (const language of hitsFile ? [] : LANGUAGES) {
     hits[language] = [];
     for (const q of QUALIFIERS) {
-      const res = await api<{ items: RepoHit[] }>(
-        `/search/repositories?q=${encodeURIComponent(query(language, q, since))}&sort=stars&order=desc&per_page=50`,
-      );
-      hits[language].push(...res.items);
-      await sleep(2500); // stay under 30 search requests a minute
+      for (let page = 1; page <= pages; page++) {
+        const res = await api<{ items: RepoHit[] }>(
+          `/search/repositories?q=${encodeURIComponent(query(language, q, since))}&sort=stars&order=desc&per_page=100&page=${page}`,
+        );
+        hits[language].push(...res.items);
+        await sleep(2500); // stay under 30 search requests a minute
+        if (res.items.length < 100) break;
+      }
     }
   }
   const projects = select(hits, perLanguage, exclude, since);
