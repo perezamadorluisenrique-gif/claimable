@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 86093,
  "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
- "visitedAt": "2026-11-27T21:59:34.271Z",
+ "visitedAt": "2026-12-01T02:14:09.053Z",
  "issues": [
   {
    "number": 294,
@@ -271,31 +271,6 @@
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/issues/1262",
     "https://github.com/rtk-ai/rtk/blob/HEAD/src/discover/registry.rs",
-    "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
-   ]
-  },
-  {
-   "number": 1313,
-   "title": "Feature request: lossless-only mode + honest account of silent failures truncation causes in agent contexts",
-   "url": "https://github.com/rtk-ai/rtk/issues/1313",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "effort-medium",
-    "filter-quality",
-    "priority:high",
-    "area:config"
-   ],
-   "updatedAt": "2026-09-22T15:28:36Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "reservations",
-   "reason": "only 22% of recently closed PRs were merged — most contributions get rejected or abandoned here (+1 more)",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/3857",
-    "https://github.com/rtk-ai/rtk/issues/1313",
     "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
    ]
@@ -659,31 +634,6 @@
    ]
   },
   {
-   "number": 2007,
-   "title": "Feature request: Add support for high-frequency unhandled commands (mvn test, npm install/view, lsof, agent-browser)",
-   "url": "https://github.com/rtk-ai/rtk/issues/2007",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "area:cli",
-    "priority:medium",
-    "needs-info"
-   ],
-   "updatedAt": "2026-09-23T19:23:57Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #1999 by @matthewahines is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/issues/1999",
-    "https://github.com/rtk-ai/rtk/issues/2073",
-    "https://github.com/rtk-ai/rtk/issues/1866",
-    "https://github.com/rtk-ai/rtk/issues/1711",
-    "https://github.com/rtk-ai/rtk/issues/1397"
-   ]
-  },
-  {
    "number": 2136,
    "title": "Feature Request: Support for Grok Build CLI",
    "url": "https://github.com/rtk-ai/rtk/issues/2136",
@@ -948,6 +898,28 @@
    ]
   },
   {
+   "number": 2896,
+   "title": "Hook rewrite (and discover) silently skip commands whose args contain spaces/parens (e.g. paths with '(Github)')",
+   "url": "https://github.com/rtk-ai/rtk/issues/2896",
+   "labels": [
+    "bug",
+    "help wanted",
+    "priority:high",
+    "area:cli"
+   ],
+   "updatedAt": "2026-11-28T17:49:14Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "reservations",
+   "reason": "only 28% of recently closed PRs were merged — most contributions get rejected or abandoned here",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/issues/2896",
+    "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
+   ]
+  },
+  {
    "number": 2898,
    "title": "Feature Request: Add support for ZCode (Z.ai Agentic Development Environment)",
    "url": "https://github.com/rtk-ai/rtk/issues/2898",
@@ -968,6 +940,50 @@
    ]
   },
   {
+   "number": 2921,
+   "title": "feat: extend hook rewrite for npm/pnpm/yarn/bun/node + add Codex hook support",
+   "url": "https://github.com/rtk-ai/rtk/issues/2921",
+   "labels": [
+    "enhancement",
+    "help wanted",
+    "area:cli",
+    "priority:medium"
+   ],
+   "updatedAt": "2026-11-28T17:49:12Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "reservations",
+   "reason": "only 28% of recently closed PRs were merged — most contributions get rejected or abandoned here (+2 more)",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/pull/3552",
+    "https://github.com/rtk-ai/rtk/issues/2921#issuecomment-4931904625",
+    "https://github.com/rtk-ai/rtk/issues/2921",
+    "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
+   ]
+  },
+  {
+   "number": 2984,
+   "title": "hook: --ultra-compact and --skip-env are accepted but never propagate into the rewritten command",
+   "url": "https://github.com/rtk-ai/rtk/issues/2984",
+   "labels": [
+    "bug",
+    "good first issue",
+    "priority:high",
+    "area:cli"
+   ],
+   "updatedAt": "2026-11-28T17:49:19Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "discard",
+   "reason": "PR #2993 by @coyaSONG is already open against this issue",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/pull/2993"
+   ]
+  },
+  {
    "number": 2995,
    "title": "find: existing file as search root returns empty output with exit 0; hidden/gitignored matches silently dropped",
    "url": "https://github.com/rtk-ai/rtk/issues/2995",
@@ -977,11 +993,12 @@
     "priority:high",
     "area:cli"
    ],
-   "updatedAt": "2026-11-25T02:15:26Z",
-   "checkedAt": "2026-11-27T21:59:34.271Z",
+   "updatedAt": "2026-11-28T17:49:01Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "PR #4253 by @BeeKnown is already open against this issue",
    "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/4253",
     "https://github.com/rtk-ai/rtk/pull/4544"
@@ -1010,6 +1027,26 @@
    ]
   },
   {
+   "number": 3058,
+   "title": "Playwright parser fails outright, `rtk find` errors instead of passing through, eval path breaks on bare `===`, and `cc-economics` cannot parse current ccusage (evidence from 28k command corpus)",
+   "url": "https://github.com/rtk-ai/rtk/issues/3058",
+   "labels": [
+    "bug",
+    "help wanted",
+    "priority:high",
+    "area:cli"
+   ],
+   "updatedAt": "2026-11-28T17:49:03Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "discard",
+   "reason": "PR #5349 by @wasabihu is already open against this issue",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/pull/5349"
+   ]
+  },
+  {
    "number": 3107,
    "title": "`rtk read` buffers whole file (3.9x filesize RSS); `--tail-lines`/`--max-lines` bound output but not memory; `exclude_commands` cannot disable the `tail -n` rewrite",
    "url": "https://github.com/rtk-ai/rtk/issues/3107",
@@ -1020,8 +1057,8 @@
     "priority:critical",
     "area:performance"
    ],
-   "updatedAt": "2026-10-31T22:33:42Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-11-28T20:40:12Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "PR #3132 by @albatrossflyon-coder is already open against this issue",
    "evidence": [
@@ -1029,6 +1066,26 @@
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/3132",
     "https://github.com/rtk-ai/rtk/pull/3324"
+   ]
+  },
+  {
+   "number": 3108,
+   "title": "rtk pytest does not discover project .venv/bin/pytest (spawn ENOENT when pytest not on PATH)",
+   "url": "https://github.com/rtk-ai/rtk/issues/3108",
+   "labels": [
+    "bug",
+    "help wanted",
+    "priority:high",
+    "area:cli"
+   ],
+   "updatedAt": "2026-11-29T19:00:02Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "discard",
+   "reason": "PR #3120 by @shixi-li is already open against this issue",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/pull/3120"
    ]
   },
   {
@@ -1367,26 +1424,6 @@
    ]
   },
   {
-   "number": 3416,
-   "title": "`rtk rake <any non-test task>` replaces the entire output with \"rake test: no tests ran\", and a failed test run can still print \"ok rake test: N runs, 0 failures\"",
-   "url": "https://github.com/rtk-ai/rtk/issues/3416",
-   "labels": [
-    "bug",
-    "help wanted",
-    "priority:high",
-    "area:cli"
-   ],
-   "updatedAt": "2026-09-21T23:34:39Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #3568 by @guyoron1 is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/3568"
-   ]
-  },
-  {
    "number": 3421,
    "title": "`rtk read --max-lines N` (and the `head` rewrite) drops lines from the middle with no gap marker, producing code that compiles-looking but means the opposite",
    "url": "https://github.com/rtk-ai/rtk/issues/3421",
@@ -1514,6 +1551,29 @@
    ]
   },
   {
+   "number": 3930,
+   "title": "`filter_ruff_format` matches pre-0.12 ruff wording, so `rtk ruff format --check` compresses nothing",
+   "url": "https://github.com/rtk-ai/rtk/issues/3930",
+   "labels": [
+    "bug",
+    "good first issue",
+    "area:cli",
+    "priority:medium"
+   ],
+   "updatedAt": "2026-09-09T16:27:24Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "discard",
+   "reason": "PR #1 by @cestercian is already open against this issue",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/cestercian/rtk/pull/1",
+    "https://github.com/rtk-ai/rtk/pull/3964",
+    "https://github.com/rtk-ai/rtk/pull/3965",
+    "https://github.com/rtk-ai/rtk/pull/3083"
+   ]
+  },
+  {
    "number": 3953,
    "title": "hooks: track_tee_read records a read for Ask outcomes the user may reject",
    "url": "https://github.com/rtk-ai/rtk/issues/3953",
@@ -1555,6 +1615,26 @@
    ]
   },
   {
+   "number": 3972,
+   "title": "fix(economics): use tracked monthly savings percentage",
+   "url": "https://github.com/rtk-ai/rtk/issues/3972",
+   "labels": [
+    "bug",
+    "good first issue",
+    "priority:medium",
+    "area:performance"
+   ],
+   "updatedAt": "2026-09-10T03:44:54Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "discard",
+   "reason": "PR #3973 by @Raymondtaoo is already open against this issue",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/pull/3973"
+   ]
+  },
+  {
    "number": 4012,
    "title": "rtk read consumes the whole input before windowing: unbounded streams never terminate, peak RSS scales with file size",
    "url": "https://github.com/rtk-ai/rtk/issues/4012",
@@ -1573,6 +1653,27 @@
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/4042",
     "https://github.com/rtk-ai/rtk/pull/3941"
+   ]
+  },
+  {
+   "number": 4025,
+   "title": "gh run view --exit-status: filter skipped on a failed run, so the one case worth compressing is the one passed through raw",
+   "url": "https://github.com/rtk-ai/rtk/issues/4025",
+   "labels": [
+    "bug",
+    "good first issue",
+    "area:cli",
+    "priority:medium"
+   ],
+   "updatedAt": "2026-09-13T13:16:53Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "discard",
+   "reason": "PR #4027 by @burakeyler is already open against this issue",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/pull/4027",
+    "https://github.com/rtk-ai/rtk/pull/1122"
    ]
   },
   {
@@ -1648,8 +1749,8 @@
     "priority:low",
     "area:cli"
    ],
-   "updatedAt": "2026-09-17T23:24:47Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-11-28T02:27:17Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "PR #4104 by @jacobshaw01-del is already open against this issue",
    "evidence": [
@@ -1723,26 +1824,6 @@
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/4163"
-   ]
-  },
-  {
-   "number": 4190,
-   "title": "Hook rewrite coverage: openssl and awk unmapped; sshpass unusable as a transparent prefix",
-   "url": "https://github.com/rtk-ai/rtk/issues/4190",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "area:cli",
-    "priority:medium"
-   ],
-   "updatedAt": "2026-09-22T03:08:31Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #5051 by @BSD-Yassin is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/issues/5051"
    ]
   },
   {
@@ -2479,27 +2560,6 @@
    ]
   },
   {
-   "number": 4431,
-   "title": "rtk jest drops a `run` argument anywhere in the line, so `-t run` loses its value",
-   "url": "https://github.com/rtk-ai/rtk/issues/4431",
-   "labels": [
-    "bug",
-    "good first issue",
-    "area:cli",
-    "priority:medium"
-   ],
-   "updatedAt": "2026-10-03T15:50:08Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #4442 by @ragen1337 is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/4442",
-    "https://github.com/rtk-ai/rtk/pull/2418"
-   ]
-  },
-  {
    "number": 4432,
    "title": "rtk vitest / rtk jest: the dispatch arm and the spawn wiring have no test",
    "url": "https://github.com/rtk-ai/rtk/issues/4432",
@@ -2896,8 +2956,8 @@
     "area:ci",
     "area:testing"
    ],
-   "updatedAt": "2026-10-15T21:59:55Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-11-28T16:53:52Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "PR #4093 by @RikETS is already open against this issue",
    "evidence": [
@@ -2905,8 +2965,9 @@
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/4093",
     "https://github.com/rtk-ai/rtk/pull/4611",
+    "https://github.com/rtk-ai/rtk/pull/3833",
     "https://github.com/rtk-ai/rtk/pull/4507",
-    "https://github.com/rtk-ai/rtk/pull/3833"
+    "https://github.com/rtk-ai/rtk/pull/5133"
    ]
   },
   {
@@ -3121,28 +3182,6 @@
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/4626"
-   ]
-  },
-  {
-   "number": 4631,
-   "title": "`rtk init` rewrites existing files with mode 0600, whatever mode they had",
-   "url": "https://github.com/rtk-ai/rtk/issues/4631",
-   "labels": [
-    "bug",
-    "good first issue",
-    "priority:high",
-    "area:cli",
-    "area:security"
-   ],
-   "updatedAt": "2026-10-17T13:16:36Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #4653 by @KuSh is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/4653",
-    "https://github.com/rtk-ai/rtk/pull/4335"
    ]
   },
   {
@@ -3495,8 +3534,8 @@
     "area:cli",
     "priority:medium"
    ],
-   "updatedAt": "2026-10-24T18:18:33Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-11-28T17:49:21Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "PR #4790 by @gibkim is already open against this issue",
    "evidence": [
@@ -3704,15 +3743,16 @@
     "area:cli",
     "priority:medium"
    ],
-   "updatedAt": "2026-10-30T15:08:49Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-11-28T15:42:39Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "PR #4891 by @sundarshahi is already open against this issue",
    "evidence": [
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/4891",
-    "https://github.com/rtk-ai/rtk/pull/4865"
+    "https://github.com/rtk-ai/rtk/pull/4865",
+    "https://github.com/rtk-ai/rtk/pull/5178"
    ]
   },
   {
@@ -3734,27 +3774,6 @@
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/4977",
     "https://github.com/rtk-ai/rtk/pull/4677"
-   ]
-  },
-  {
-   "number": 4893,
-   "title": "`rtk gain` says \"No tracking data yet\" when every tracked row is above the headline cap",
-   "url": "https://github.com/rtk-ai/rtk/issues/4893",
-   "labels": [
-    "bug",
-    "good first issue",
-    "area:cli",
-    "priority:medium"
-   ],
-   "updatedAt": "2026-11-08T11:42:19Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #4904 by @TechWizard9999 is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/4904",
-    "https://github.com/rtk-ai/rtk/pull/5007"
    ]
   },
   {
@@ -4168,26 +4187,6 @@
    ]
   },
   {
-   "number": 5126,
-   "title": "hooks: version floor says `rtk rewrite` came in 0.23.0; it came in 0.25.0",
-   "url": "https://github.com/rtk-ai/rtk/issues/5126",
-   "labels": [
-    "bug",
-    "good first issue",
-    "priority:low",
-    "area:docs"
-   ],
-   "updatedAt": "2026-11-22T19:35:50Z",
-   "checkedAt": "2026-11-23T12:52:50.484Z",
-   "verdict": "discard",
-   "reason": "PR #5131 by @TechWizard9999 is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/5131",
-    "https://github.com/rtk-ai/rtk/pull/3918"
-   ]
-  },
-  {
    "number": 5132,
    "title": "Bundled jj filter caps every jj command at 30 lines (diffs and file reads included), and filters.toml cannot override it",
    "url": "https://github.com/rtk-ai/rtk/issues/5132",
@@ -4197,14 +4196,15 @@
     "priority:high",
     "area:config"
    ],
-   "updatedAt": "2026-11-16T17:57:23Z",
-   "checkedAt": "2026-11-17T04:31:55.832Z",
+   "updatedAt": "2026-11-28T02:27:16Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
-   "reason": "PR #5134 by @LeviReisJs is already open against this issue",
+   "reason": "@LeviReisJs claimed it 14 days ago",
    "evidence": [
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/5134"
+    "https://github.com/rtk-ai/rtk/pull/5134",
+    "https://github.com/rtk-ai/rtk/issues/5132#issuecomment-6922440813"
    ]
   }
  ]

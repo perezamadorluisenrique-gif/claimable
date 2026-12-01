@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-11-27T12:28:44.019Z",
+ "visitedAt": "2026-12-01T02:14:09.053Z",
  "issues": [
   {
    "number": 7175,
@@ -178,6 +178,22 @@
    ]
   },
   {
+   "number": 26303,
+   "title": "x/net/http2: verify that net/http.Server.SetKeepAlivesEnabled(false) shuts down HTTP/2 server",
+   "url": "https://github.com/golang/go/issues/26303",
+   "labels": [
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-11-28T02:10:04Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 26492,
    "title": "cmd/go: build: add -static flag",
    "url": "https://github.com/golang/go/issues/26492",
@@ -291,6 +307,23 @@
    ],
    "updatedAt": "2026-11-25T00:25:04Z",
    "checkedAt": "2026-11-25T04:19:06.926Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34124,
+   "title": "net/http: document outgoing Host header origin in more places",
+   "url": "https://github.com/golang/go/issues/34124",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-11-27T23:21:16Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -470,23 +503,6 @@
     "website"
    ],
    "updatedAt": "2026-10-18T21:43:36Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 51045,
-   "title": "x/pkgsite: align attribute gets stripped from headings in README.md",
-   "url": "https://github.com/golang/go/issues/51045",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "pkgsite"
-   ],
-   "updatedAt": "2026-09-12T07:03:13Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
@@ -1353,26 +1369,6 @@
    ]
   },
   {
-   "number": 80283,
-   "title": "proposal: cmd/go: add go test -fuzztimereset option",
-   "url": "https://github.com/golang/go/issues/80283",
-   "labels": [
-    "help wanted",
-    "Proposal",
-    "NeedsInvestigation",
-    "FeatureRequest",
-    "GoCommand",
-    "fuzz"
-   ],
-   "updatedAt": "2026-09-11T15:37:32Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 80400,
    "title": "cmd/compile: add memory operand ADC and SBB to `AMD64.rules`",
    "url": "https://github.com/golang/go/issues/80400",
@@ -1726,8 +1722,8 @@
     "FixPending",
     "BugReport"
    ],
-   "updatedAt": "2026-11-20T22:07:34Z",
-   "checkedAt": "2026-11-21T18:00:03.889Z",
+   "updatedAt": "2026-11-27T18:30:16Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

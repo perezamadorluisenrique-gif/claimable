@@ -4,7 +4,7 @@
  "language": "Python",
  "stars": 160864,
  "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb",
- "visitedAt": "2026-11-27T12:28:44.019Z",
+ "visitedAt": "2026-12-01T02:14:09.053Z",
  "issues": [
   {
    "number": 18752,
@@ -123,15 +123,15 @@
    "labels": [
     "good first issue"
    ],
-   "updatedAt": "2026-11-05T07:14:16Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-11-28T08:47:05Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
-   "reason": "PR #45613 by @xiaoyuCR7 is already open against this issue",
+   "reason": "PR #45631 by @xiaoyuCR7 is already open against this issue",
    "evidence": [
     "https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/langgenius/dify/pull/45613",
     "https://github.com/langgenius/dify/pull/45631",
-    "https://github.com/langgenius/dify/pull/45605"
+    "https://github.com/langgenius/dify/pull/45605",
+    "https://github.com/langgenius/dify/pull/45613"
    ]
   },
   {
@@ -141,8 +141,8 @@
    "labels": [
     "good first issue"
    ],
-   "updatedAt": "2026-11-27T05:45:12Z",
-   "checkedAt": "2026-11-27T12:28:44.019Z",
+   "updatedAt": "2026-11-28T18:11:09Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "PR #45587 by @matheussilvano is already open against this issue",
    "evidence": [
@@ -176,6 +176,22 @@
     "https://github.com/langgenius/dify/issues/45585#issuecomment-6682775716",
     "https://github.com/langgenius/dify/issues/45585#issuecomment-7182998209",
     "https://github.com/langgenius/dify/issues/45585#issuecomment-6639289036"
+   ]
+  },
+  {
+   "number": 47479,
+   "title": "remove usage of `__new__` in code",
+   "url": "https://github.com/langgenius/dify/issues/47479",
+   "labels": [
+    "good first issue"
+   ],
+   "updatedAt": "2026-11-30T09:57:57Z",
+   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "verdict": "discard",
+   "reason": "PR #47498 by @Horse-Plus7 is already open against this issue",
+   "evidence": [
+    "https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/langgenius/dify/pull/47498"
    ]
   }
  ]
