@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 195263,
  "description": "Visual Studio Code",
- "visitedAt": "2026-11-25T04:19:06.926Z",
+ "visitedAt": "2026-12-02T16:11:44.132Z",
  "issues": [
   {
    "number": 164,
@@ -47,23 +47,43 @@
    ]
   },
   {
-   "number": 24783,
-   "title": "vscode reads AltGr key as cursor-left move through X11 connections",
-   "url": "https://github.com/microsoft/vscode/issues/24783",
+   "number": 23991,
+   "title": "Keyboard mappings with `setxkbmap` on Linux not working",
+   "url": "https://github.com/microsoft/vscode/issues/23991",
    "labels": [
     "bug",
     "help wanted",
     "keybindings",
     "linux"
    ],
-   "updatedAt": "2026-07-08T12:03:04Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-11-29T18:22:51Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
    "reason": "already assigned to @alexdima",
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/Pyth3rEx/AnNIXion/pull/177",
-    "https://github.com/microsoft/vscode/issues/24783"
+    "https://github.com/microsoft/vscode/issues/23991"
+   ]
+  },
+  {
+   "number": 24043,
+   "title": "Neo keyboard layout: Some Keys stopped working",
+   "url": "https://github.com/microsoft/vscode/issues/24043",
+   "labels": [
+    "bug",
+    "help wanted",
+    "linux",
+    "keyboard-layout"
+   ],
+   "updatedAt": "2026-11-29T04:11:34Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @alexdima, @ulugbekna",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/node-native-keymap/pull/19",
+    "https://github.com/microsoft/vscode/pull/351016",
+    "https://github.com/microsoft/vscode/issues/24043"
    ]
   },
   {
@@ -291,28 +311,6 @@
    ]
   },
   {
-   "number": 96041,
-   "title": "unable to input chinese character",
-   "url": "https://github.com/microsoft/vscode/issues/96041",
-   "labels": [
-    "bug",
-    "help wanted",
-    "linux",
-    "editor-input-IME",
-    "snap",
-    "confirmed"
-   ],
-   "updatedAt": "2026-11-25T03:34:04Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "already assigned to @deepak1556, @rzhao271, @aiday-mar",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/100480",
-    "https://github.com/microsoft/vscode/issues/96041"
-   ]
-  },
-  {
    "number": 100225,
    "title": "Data corruptted when pasting large JSON in the terminal (or via sendText)",
    "url": "https://github.com/microsoft/vscode/issues/100225",
@@ -350,26 +348,6 @@
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/Sumit1993/mage-memory/pull/182",
     "https://github.com/microsoft/vscode/issues/100274"
-   ]
-  },
-  {
-   "number": 103760,
-   "title": "Snap: Wrong icons in file picker",
-   "url": "https://github.com/microsoft/vscode/issues/103760",
-   "labels": [
-    "bug",
-    "help wanted",
-    "linux",
-    "workbench-os-integration",
-    "snap"
-   ],
-   "updatedAt": "2026-11-25T03:34:05Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "PR #349577 by @deepak1556 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/349577"
    ]
   },
   {
@@ -483,25 +461,6 @@
    ]
   },
   {
-   "number": 117685,
-   "title": "Flutter apps crash due to old core16 gdk-pixbuf loaders in snap",
-   "url": "https://github.com/microsoft/vscode/issues/117685",
-   "labels": [
-    "bug",
-    "help wanted",
-    "linux",
-    "snap"
-   ],
-   "updatedAt": "2026-11-25T03:34:06Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "PR #349577 by @deepak1556 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/349577"
-   ]
-  },
-  {
    "number": 120989,
    "title": "[folding] Decorate fold indicators with error color/iconography",
    "url": "https://github.com/microsoft/vscode/issues/120989",
@@ -535,30 +494,6 @@
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/122719"
-   ]
-  },
-  {
-   "number": 129178,
-   "title": "Unable to use shortcuts like Cmd+A, Cmd+C, Cmd+V inside an iframe inside a webview on macOS",
-   "url": "https://github.com/microsoft/vscode/issues/129178",
-   "labels": [
-    "bug",
-    "help wanted",
-    "webview"
-   ],
-   "updatedAt": "2026-09-12T18:51:03Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #3 by @felipegenef is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/bmpenuelas/opencode-web-sidebar/pull/3",
-    "https://github.com/uimix-editor/uimix/pull/197",
-    "https://github.com/winglang/wing/pull/3927",
-    "https://github.com/TabbyML/tabby/pull/2252",
-    "https://github.com/microsoft/vscode/pull/246106",
-    "https://github.com/flutter/devtools/pull/9472",
-    "https://github.com/IceRhymers/omnigent-ide-extensions/pull/2"
    ]
   },
   {
@@ -612,13 +547,31 @@
     "polish",
     "scm"
    ],
-   "updatedAt": "2026-10-15T14:46:26Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-11-27T05:40:54Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #350619 by @njrkay is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/350619"
+   ]
+  },
+  {
+   "number": 136185,
+   "title": "Git - The git branch name is garbled   in vscode status bar",
+   "url": "https://github.com/microsoft/vscode/issues/136185",
+   "labels": [
+    "bug",
+    "help wanted",
+    "git"
+   ],
+   "updatedAt": "2026-11-30T23:18:45Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
    "reason": "already assigned to @lszomoru",
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/135792"
+    "https://github.com/microsoft/vscode/issues/136185"
    ]
   },
   {
@@ -1000,28 +953,6 @@
    ]
   },
   {
-   "number": 179086,
-   "title": "GTK+ module libcanberra-gtk-module.so cannot be loaded",
-   "url": "https://github.com/microsoft/vscode/issues/179086",
-   "labels": [
-    "bug",
-    "help wanted",
-    "verification-found",
-    "linux",
-    "snap",
-    "confirmed"
-   ],
-   "updatedAt": "2026-11-25T03:34:06Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "PR #349577 by @deepak1556 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/349577",
-    "https://github.com/microsoft/vscode/pull/185834"
-   ]
-  },
-  {
    "number": 182679,
    "title": "GitHub - improving git error message for fatal error in commit_refs",
    "url": "https://github.com/microsoft/vscode/issues/182679",
@@ -1237,6 +1168,26 @@
    ]
   },
   {
+   "number": 202450,
+   "title": "Inside of multiline math expressions in markdown files is not recognized as math/latex context.",
+   "url": "https://github.com/microsoft/vscode/issues/202450",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext",
+    "grammar",
+    "math"
+   ],
+   "updatedAt": "2026-11-29T14:06:14Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dmitrivMS, @Copilot",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/202450"
+   ]
+  },
+  {
    "number": 206225,
    "title": "SCM - Tree view versioned directories decorations ignored",
    "url": "https://github.com/microsoft/vscode/issues/206225",
@@ -1255,26 +1206,42 @@
    ]
   },
   {
-   "number": 223591,
-   "title": "Warning when running in vscode terminal 'xdg-open \"https://...\"'",
-   "url": "https://github.com/microsoft/vscode/issues/223591",
+   "number": 218406,
+   "title": "Right clicking an item selects a different item",
+   "url": "https://github.com/microsoft/vscode/issues/218406",
    "labels": [
     "bug",
-    "linux",
-    "good first issue",
-    "terminal",
-    "snap",
-    "wayland"
+    "help wanted",
+    "webview",
+    "image-preview"
    ],
-   "updatedAt": "2026-11-25T03:34:07Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
+   "updatedAt": "2026-11-30T17:58:38Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "PR #269449 by @magliocchetti is already open against this issue",
+   "reason": "already assigned to @mjbvz",
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/269449",
-    "https://github.com/microsoft/vscode/pull/339405",
-    "https://github.com/microsoft/vscode/pull/349577"
+    "https://github.com/microsoft/vscode/issues/218406"
+   ]
+  },
+  {
+   "number": 223545,
+   "title": "Wrong LaTeX highlighting in markdown",
+   "url": "https://github.com/microsoft/vscode/issues/223545",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext",
+    "grammar",
+    "math"
+   ],
+   "updatedAt": "2026-11-29T15:56:02Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #304800 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/304800"
    ]
   },
   {
@@ -1338,33 +1305,6 @@
    ]
   },
   {
-   "number": 232159,
-   "title": "Devcontainer setup ad-hoc parsing fails on Rocky 8.5",
-   "url": "https://github.com/microsoft/vscode/issues/232159",
-   "labels": [
-    "bug",
-    "linux",
-    "good first issue",
-    "remote"
-   ],
-   "updatedAt": "2026-10-15T13:29:43Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #236759 by @aslezar is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/236759",
-    "https://github.com/microsoft/vscode/pull/286456",
-    "https://github.com/microsoft/vscode/pull/303338",
-    "https://github.com/microsoft/vscode/pull/306993",
-    "https://github.com/microsoft/vscode/pull/308001",
-    "https://github.com/microsoft/vscode/pull/318787",
-    "https://github.com/microsoft/vscode/pull/319026",
-    "https://github.com/microsoft/vscode/pull/326927",
-    "https://github.com/microsoft/vscode/pull/328629"
-   ]
-  },
-  {
    "number": 232381,
    "title": "Go to symbol in workspace shortcut in Codespaces (browser) is CTRL-T.",
    "url": "https://github.com/microsoft/vscode/issues/232381",
@@ -1407,24 +1347,6 @@
    ]
   },
   {
-   "number": 235912,
-   "title": "Flicker of many color decorations when deleting",
-   "url": "https://github.com/microsoft/vscode/issues/235912",
-   "labels": [
-    "bug",
-    "help wanted",
-    "editor-color-picker"
-   ],
-   "updatedAt": "2026-11-24T16:19:38Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "PR #350197 by @aiday-mar is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/350197"
-   ]
-  },
-  {
    "number": 237074,
    "title": "Support Notebook Cell Level metadata such as Freeze/protect cell / skip execution/collapsed",
    "url": "https://github.com/microsoft/vscode/issues/237074",
@@ -1453,8 +1375,8 @@
     "help wanted",
     "upstream"
    ],
-   "updatedAt": "2026-10-10T13:17:20Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-11-28T21:12:28Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
    "reason": "already assigned to @deepak1556",
    "evidence": [
@@ -1581,6 +1503,24 @@
     "https://github.com/microsoft/vscode/pull/300218",
     "https://github.com/microsoft/vscode/pull/305097",
     "https://github.com/microsoft/vscode/pull/305248"
+   ]
+  },
+  {
+   "number": 247088,
+   "title": "Allow users to select using `typescript.tsserver.nodePath` after dismissing modal dialog",
+   "url": "https://github.com/microsoft/vscode/issues/247088",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-11-29T21:24:12Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #316893 by @Derekko-web is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/316893",
+    "https://github.com/microsoft/vscode/pull/351073"
    ]
   },
   {
@@ -1717,26 +1657,6 @@
    ]
   },
   {
-   "number": 253704,
-   "title": "Git - All lines in files with 400 lines and more are shown as modified in gutter while they are not",
-   "url": "https://github.com/microsoft/vscode/issues/253704",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git"
-   ],
-   "updatedAt": "2026-07-12T12:23:38Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #303517 by @H1net is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/303517",
-    "https://github.com/microsoft/vscode/pull/314348",
-    "https://github.com/microsoft/vscode/pull/332872"
-   ]
-  },
-  {
    "number": 255503,
    "title": "Unable to abandon task with ${input} variable type command",
    "url": "https://github.com/microsoft/vscode/issues/255503",
@@ -1765,10 +1685,10 @@
     "good first issue",
     "perf"
    ],
-   "updatedAt": "2026-11-10T08:52:10Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-11-30T22:26:57Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "already assigned to @DonJayamanne, @sandy081",
+   "reason": "already assigned to @sandy081",
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/256868",
@@ -1810,15 +1730,14 @@
     "help wanted",
     "scm"
    ],
-   "updatedAt": "2026-09-27T04:46:48Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-11-29T21:54:42Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "already assigned to @lszomoru",
+   "reason": "PR #351078 by @Prakhar1Ojha is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/pony-factor/sweetiebot-SCM/pull/679",
-    "https://github.com/microsoft/vscode/issues/262880",
-    "https://github.com/microsoft/vscode/issues/262880#issuecomment-5852518505"
+    "https://github.com/microsoft/vscode/pull/351078",
+    "https://github.com/pony-factor/sweetiebot-SCM/pull/679"
    ]
   },
   {
@@ -1921,8 +1840,8 @@
     "help wanted",
     "typescript"
    ],
-   "updatedAt": "2026-11-12T11:55:43Z",
-   "checkedAt": "2026-11-17T22:54:58.137Z",
+   "updatedAt": "2026-11-28T09:20:25Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
    "reason": "PR #295060 by @shtse8 is already open against this issue",
    "evidence": [
@@ -1930,7 +1849,30 @@
     "https://github.com/microsoft/vscode/pull/295060",
     "https://github.com/microsoft/vscode/pull/305215",
     "https://github.com/microsoft/vscode/pull/329962",
+    "https://github.com/microsoft/vscode/pull/350834",
     "https://github.com/mwskwong/mwskwong.com/pull/71"
+   ]
+  },
+  {
+   "number": 272922,
+   "title": "[Markdown] Do not auto close angle brackets inside latex blocks",
+   "url": "https://github.com/microsoft/vscode/issues/272922",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext",
+    "math"
+   ],
+   "updatedAt": "2026-11-29T18:57:49Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #1 by @1150654748m-dev is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/1150654748m-dev/vscode/pull/1",
+    "https://github.com/microsoft/vscode/pull/309365",
+    "https://github.com/microsoft/vscode/pull/325464",
+    "https://github.com/microsoft/vscode/pull/351028"
    ]
   },
   {

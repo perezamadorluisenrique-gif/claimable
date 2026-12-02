@@ -4,7 +4,7 @@
  "language": "JavaScript",
  "stars": 123459,
  "description": "Node.js JavaScript runtime ✨🐢🚀✨",
- "visitedAt": "2026-11-25T04:19:06.926Z",
+ "visitedAt": "2026-12-02T16:11:44.132Z",
  "issues": [
   {
    "number": 12606,
@@ -15,8 +15,8 @@
     "help wanted",
     "readline"
    ],
-   "updatedAt": "2023-08-09T11:36:37Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-11-25T13:52:09Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
    "reason": "PR #67158 by @junaidkhan80121 is already open against this issue",
    "evidence": [
@@ -183,16 +183,17 @@
    "labels": [
     "help wanted",
     "v8 engine",
-    "feature request"
+    "feature request",
+    "stale"
    ],
-   "updatedAt": "2026-09-01T11:13:53Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-01T01:25:30Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @LeonxLJX 70 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting",
+   "reason": "labelled `stale` — scope may not be settled yet (+1 more)",
    "evidence": [
     "https://github.com/nodejs/node/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nodejs/node/issues/53509#issuecomment-5492468969",
-    "https://github.com/nodejs/node/issues/53509"
+    "https://github.com/nodejs/node/issues/53509",
+    "https://github.com/nodejs/node/issues/53509#issuecomment-5492468969"
    ]
   },
   {
@@ -247,10 +248,11 @@
    "title": "Update Logo Assets",
    "url": "https://github.com/nodejs/node/issues/60213",
    "labels": [
-    "help wanted"
+    "help wanted",
+    "stale"
    ],
-   "updatedAt": "2026-09-01T11:13:52Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-01T01:25:18Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
    "reason": "PR #65253 by @zeexzeex is already open against this issue",
    "evidence": [
@@ -267,8 +269,8 @@
     "v8 engine",
     "never-stale"
    ],
-   "updatedAt": "2026-11-23T11:32:09Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
+   "updatedAt": "2026-11-26T17:52:09Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
    "reason": "PR #66379 by @avivkeller is already open against this issue",
    "evidence": [

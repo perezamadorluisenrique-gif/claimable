@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 52688,
  "description": "Distributed reliable key-value store for the most critical data of a distributed system",
- "visitedAt": "2026-11-28T20:57:12.798Z",
+ "visitedAt": "2026-12-02T16:11:44.132Z",
  "issues": [
   {
    "number": 10246,
@@ -389,6 +389,25 @@
    "evidence": [
     "https://github.com/etcd-io/etcd/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/etcd-io/etcd/pull/22880"
+   ]
+  },
+  {
+   "number": 23011,
+   "title": "client/pkg/transport: handle hosts without ports or with schemes in SelfCert- #22993",
+   "url": "https://github.com/etcd-io/etcd/issues/23011",
+   "labels": [
+    "good first issue"
+   ],
+   "updatedAt": "2026-12-02T14:28:02Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @MannXo",
+   "evidence": [
+    "https://github.com/etcd-io/etcd/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/etcd-io/etcd/pull/22993",
+    "https://github.com/etcd-io/etcd/pull/23012",
+    "https://github.com/etcd-io/etcd/issues/23011",
+    "https://github.com/etcd-io/etcd/issues/23011#issuecomment-7348192377"
    ]
   }
  ]

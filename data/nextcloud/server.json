@@ -4,50 +4,8 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-11-25T15:39:28.337Z",
+ "visitedAt": "2026-12-02T16:11:44.132Z",
  "issues": [
-  {
-   "number": 722,
-   "title": "Option to duplicate a workflow operation",
-   "url": "https://github.com/nextcloud/server/issues/722",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: workflows"
-   ],
-   "updatedAt": "2020-12-28T08:52:33Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #64078 by @kongomongo is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/64078",
-    "https://github.com/nextcloud/server/issues/62029"
-   ]
-  },
-  {
-   "number": 874,
-   "title": "Files Sharing javascript cleanup",
-   "url": "https://github.com/nextcloud/server/issues/874",
-   "labels": [
-    "help wanted",
-    "1. to develop",
-    "feature: sharing",
-    "technical debt",
-    "standardization"
-   ],
-   "updatedAt": "2025-02-27T17:51:16Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #58363 by @Breizhroot is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/58363",
-    "https://github.com/nextcloud/server/issues/38940",
-    "https://github.com/nextcloud/server/issues/44596"
-   ]
-  },
   {
    "number": 1127,
    "title": "Get rid of inline CSS and remove unsafe-inline gradually from controllers",
@@ -66,28 +24,6 @@
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/pull/9846",
     "https://github.com/nextcloud/server/issues/1127",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 1963,
-   "title": "Improve user share suggestions",
-   "url": "https://github.com/nextcloud/server/issues/1963",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: sharing",
-    "feature: search"
-   ],
-   "updatedAt": "2022-10-12T08:58:44Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/1963",
     "https://docs.nextcloud.com/server/latest/developer_manual/",
     "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
@@ -135,114 +71,6 @@
    ]
   },
   {
-   "number": 3122,
-   "title": "Use the Big List of Naughty Strings for QA input",
-   "url": "https://github.com/nextcloud/server/issues/3122",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "low",
-    "tests"
-   ],
-   "updatedAt": "2023-08-26T23:12:50Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #34 by @snyk-bot is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/Zintexiss/server/pull/34",
-    "https://github.com/Zintexiss/server/pull/35",
-    "https://github.com/Zintexiss/server/pull/36",
-    "https://github.com/Zintexiss/server/pull/37"
-   ]
-  },
-  {
-   "number": 3471,
-   "title": "Reduce storage-full warnings for users with external mounts",
-   "url": "https://github.com/nextcloud/server/issues/3471",
-   "labels": [
-    "enhancement",
-    "design",
-    "good first issue",
-    "1. to develop",
-    "feature: external storage",
-    "feature: files"
-   ],
-   "updatedAt": "2026-10-23T21:43:31Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #2 by @0403350035 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/0403350035/server/pull/2"
-   ]
-  },
-  {
-   "number": 3610,
-   "title": "Default data directory remains after configuring a custom data directory",
-   "url": "https://github.com/nextcloud/server/issues/3610",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: install and update",
-    "papercut"
-   ],
-   "updatedAt": "2026-10-23T21:53:11Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #53980 by @joshtrichards is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/53980"
-   ]
-  },
-  {
-   "number": 3753,
-   "title": "Cross check selected mimetypes in the workflows against our mapping file",
-   "url": "https://github.com/nextcloud/server/issues/3753",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: workflows"
-   ],
-   "updatedAt": "2021-05-21T13:27:56Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "PR #3725 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/3725",
-    "https://github.com/nextcloud/server/issues/3753",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 3903,
-   "title": "Background job for cleanup of unneeded remote storages",
-   "url": "https://github.com/nextcloud/server/issues/3903",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: sharing"
-   ],
-   "updatedAt": "2023-09-02T12:11:13Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "PR #3887 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/3887",
-    "https://github.com/nextcloud/server/issues/3903",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 5050,
    "title": "Support calendar sharing via MacOS Calendar.app",
    "url": "https://github.com/nextcloud/server/issues/5050",
@@ -262,32 +90,6 @@
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/issues/20096",
     "https://github.com/nextcloud/server/issues/19568"
-   ]
-  },
-  {
-   "number": 5528,
-   "title": "Plural missing on CalDAV Activity when creating multiple Calendar events",
-   "url": "https://github.com/nextcloud/server/issues/5528",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "papercut",
-    "feature: activity and notification",
-    "feature: language/translations (l10n/i18n)",
-    "feature: caldav",
-    "32-feedback"
-   ],
-   "updatedAt": "2025-08-18T16:07:55Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #14 by @snyk-bot is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/TomG736/server/pull/14",
-    "https://github.com/TomG736/server/pull/15",
-    "https://github.com/nextcloud/server/pull/65236",
-    "https://github.com/Mugetsu15/server/pull/1"
    ]
   },
   {
@@ -312,225 +114,6 @@
    ]
   },
   {
-   "number": 9036,
-   "title": "Clear / refresh 2FA backup codes",
-   "url": "https://github.com/nextcloud/server/issues/9036",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "good first issue",
-    "1. to develop",
-    "feature: authentication"
-   ],
-   "updatedAt": "2025-01-31T17:10:14Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/9036",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 10560,
-   "title": "Add \"Created On\" category to one time passwords management",
-   "url": "https://github.com/nextcloud/server/issues/10560",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: authentication",
-    "feature: settings"
-   ],
-   "updatedAt": "2024-10-18T15:33:42Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #10776 by @michag86 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/10776"
-   ]
-  },
-  {
-   "number": 11334,
-   "title": "Allow group admins to assign any existing account to their managed groups",
-   "url": "https://github.com/nextcloud/server/issues/11334",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: users and groups"
-   ],
-   "updatedAt": "2026-11-12T17:18:22Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #53114 by @cushdog is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/53114",
-    "https://github.com/nextcloud/documentation/pull/13119"
-   ]
-  },
-  {
-   "number": 11393,
-   "title": "Indicate users default quota",
-   "url": "https://github.com/nextcloud/server/issues/11393",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "3. to review",
-    "papercut",
-    "feature: users and groups"
-   ],
-   "updatedAt": "2024-02-01T19:45:11Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/11393",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 12126,
-   "title": "Email server - SMTP test fails to detect typos in the \"from\" address",
-   "url": "https://github.com/nextcloud/server/issues/12126",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: settings",
-    "feature: emails"
-   ],
-   "updatedAt": "2020-03-10T08:11:55Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/12126",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 12171,
-   "title": "Password protection for link shares should suggest autogenerated passwords",
-   "url": "https://github.com/nextcloud/server/issues/12171",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "design",
-    "2. developing",
-    "feature: sharing",
-    "overview",
-    "client: 💻 desktop",
-    "client: 🤖🍏 mobile",
-    "needs review"
-   ],
-   "updatedAt": "2024-11-07T15:31:05Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/12171",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 12225,
-   "title": "Cleanup Server.php (aliases & services)",
-   "url": "https://github.com/nextcloud/server/issues/12225",
-   "labels": [
-    "good first issue",
-    "1. to develop",
-    "technical debt"
-   ],
-   "updatedAt": "2023-09-14T13:57:12Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/12225",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 12590,
-   "title": "visual feedback if a note attached to a share was send successfully to the recipient",
-   "url": "https://github.com/nextcloud/server/issues/12590",
-   "labels": [
-    "enhancement",
-    "design",
-    "good first issue",
-    "1. to develop",
-    "feature: sharing"
-   ],
-   "updatedAt": "2021-05-20T12:29:15Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/12590",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 13087,
-   "title": "Settings navigation: selected category out of viewable range after select",
-   "url": "https://github.com/nextcloud/server/issues/13087",
-   "labels": [
-    "enhancement",
-    "design",
-    "good first issue",
-    "1. to develop",
-    "feature: settings"
-   ],
-   "updatedAt": "2021-05-27T07:42:04Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @christophehenry 2860 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/13087#issuecomment-453979674",
-    "https://github.com/nextcloud/server/issues/13087",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 13255,
-   "title": "Move core apps backgroudjobs to OCP",
-   "url": "https://github.com/nextcloud/server/issues/13255",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "overview",
-    "technical debt"
-   ],
-   "updatedAt": "2026-03-19T08:31:27Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/13255",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 13557,
    "title": "Embed images when sending HTML E-Mail",
    "url": "https://github.com/nextcloud/server/issues/13557",
@@ -543,13 +126,12 @@
     "feature: emails",
     "feature: caldav"
    ],
-   "updatedAt": "2025-01-23T12:59:11Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-11-28T07:25:56Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "PR #48686 by @gillesF78 is already open against this issue",
+   "reason": "PR #17187 by @brad2014 is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/48686",
     "https://github.com/nextcloud/server/issues/17187"
    ]
   },
@@ -577,233 +159,6 @@
    ]
   },
   {
-   "number": 14379,
-   "title": "Use HTML details where appropiate",
-   "url": "https://github.com/nextcloud/server/issues/14379",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "design",
-    "good first issue",
-    "1. to develop",
-    "feature: accessibility"
-   ],
-   "updatedAt": "2020-08-21T12:57:37Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/14379",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 14411,
-   "title": "Trigger password reset email from user management",
-   "url": "https://github.com/nextcloud/server/issues/14411",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "security",
-    "feature: authentication",
-    "feature: users and groups"
-   ],
-   "updatedAt": "2026-09-25T23:39:49Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @tmmmemcee 48 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/14411#issuecomment-5841133534",
-    "https://github.com/nextcloud/server/issues/14411",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 14447,
-   "title": "Allow to get CookieJar in IClientService",
-   "url": "https://github.com/nextcloud/server/issues/14447",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "technical debt",
-    "performance 🚀"
-   ],
-   "updatedAt": "2024-10-18T18:04:05Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @liamjack 2405 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/14447#issuecomment-612622106",
-    "https://github.com/nextcloud/server/issues/14447",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 15770,
-   "title": "Easy registration of new accounts",
-   "url": "https://github.com/nextcloud/server/issues/15770",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "2. developing",
-    "feature: authentication",
-    "feature: users and groups"
-   ],
-   "updatedAt": "2024-10-18T18:41:25Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @fifkis 2590 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/15770#issuecomment-540724822",
-    "https://github.com/nextcloud/server/issues/15770",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 17554,
-   "title": "Expand CalDAVRemoveEmptyValue.php to fix additional 'Unsupported VALUE parameter for DTEND property' errors that cause sync issues",
-   "url": "https://github.com/nextcloud/server/issues/17554",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: dav",
-    "feature: caldav"
-   ],
-   "updatedAt": "2026-09-15T16:55:31Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 18552,
-   "title": "Add \"no free space checking\" in external storages configuration",
-   "url": "https://github.com/nextcloud/server/issues/18552",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: external storage",
-    "feature: files"
-   ],
-   "updatedAt": "2025-03-17T22:04:05Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #3471 by @MorrisJobke is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/3471"
-   ]
-  },
-  {
-   "number": 18875,
-   "title": "Emptycontent view for \"Others with access\" section",
-   "url": "https://github.com/nextcloud/server/issues/18875",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: sharing"
-   ],
-   "updatedAt": "2023-06-26T03:44:39Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/18875",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 18946,
-   "title": "Maintenance mode should disable data directory check",
-   "url": "https://github.com/nextcloud/server/issues/18946",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: install and update",
-    "feature: occ"
-   ],
-   "updatedAt": "2024-10-10T21:50:16Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/18946",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 20223,
-   "title": "Bad usability of \"file is locked\" message in upload",
-   "url": "https://github.com/nextcloud/server/issues/20223",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: dav",
-    "feature: files",
-    "feature: activity and notification",
-    "feature: locking",
-    "26-feedback",
-    "needs review"
-   ],
-   "updatedAt": "2026-07-23T15:46:40Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/20223",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 20945,
-   "title": "Allow calendars to be shared without adding the (creator) label to the name.",
-   "url": "https://github.com/nextcloud/server/issues/20945",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: sharing",
-    "feature: dav",
-    "papercut",
-    "feature: caldav"
-   ],
-   "updatedAt": "2025-12-17T14:35:01Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/20945",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 22951,
    "title": "Color management support",
    "url": "https://github.com/nextcloud/server/issues/22951",
@@ -824,264 +179,6 @@
    ]
   },
   {
-   "number": 23172,
-   "title": "Option to disable showing system email in avatars' contacts menu",
-   "url": "https://github.com/nextcloud/server/issues/23172",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: contacts menu",
-    "privacy"
-   ],
-   "updatedAt": "2023-10-24T19:38:00Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/23172",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 24056,
-   "title": "Unified search - search in current app by default",
-   "url": "https://github.com/nextcloud/server/issues/24056",
-   "labels": [
-    "enhancement",
-    "design",
-    "good first issue",
-    "1. to develop",
-    "feature: search",
-    "performance 🚀"
-   ],
-   "updatedAt": "2025-03-17T22:10:33Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/24056#issuecomment-1697044803",
-    "https://github.com/nextcloud/server/issues/24056",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 24141,
-   "title": "[sharebymail] Before password validation, clean pasted password with whitespace before/after and \\",
-   "url": "https://github.com/nextcloud/server/issues/24141",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: sharing",
-    "feature: emails",
-    "needs review"
-   ],
-   "updatedAt": "2024-11-07T15:30:17Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @stavoxnetworks 2188 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/24141#issuecomment-727713926",
-    "https://github.com/nextcloud/server/issues/24141",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 24300,
-   "title": "occ config:system:set should return a different output when unchanged",
-   "url": "https://github.com/nextcloud/server/issues/24300",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: occ"
-   ],
-   "updatedAt": "2025-08-11T17:40:03Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #65235 by @whoalin1 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/65235"
-   ]
-  },
-  {
-   "number": 26345,
-   "title": "l10n: [user_ldap] Extract \"%\" from text string",
-   "url": "https://github.com/nextcloud/server/issues/26345",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: ldap",
-    "papercut",
-    "feature: language/translations (l10n/i18n)"
-   ],
-   "updatedAt": "2026-09-15T17:09:11Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #65237 by @whoalin1 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/65237",
-    "https://github.com/nextcloud/server/pull/64370"
-   ]
-  },
-  {
-   "number": 26632,
-   "title": "Group deletion should delete shares",
-   "url": "https://github.com/nextcloud/server/issues/26632",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: sharing",
-    "feature: users and groups",
-    "26-feedback"
-   ],
-   "updatedAt": "2025-06-30T08:09:21Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "already assigned to @ChairBorn",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/26632",
-    "https://github.com/nextcloud/server/issues/26632#issuecomment-2830916094"
-   ]
-  },
-  {
-   "number": 27029,
-   "title": "`occ` output not quiet when it should be, exit code not proper",
-   "url": "https://github.com/nextcloud/server/issues/27029",
-   "labels": [
-    "bug",
-    "good first issue",
-    "3. to review",
-    "feature: occ",
-    "25-feedback"
-   ],
-   "updatedAt": "2024-11-20T20:15:41Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #49412 by @joshtrichards is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/49412"
-   ]
-  },
-  {
-   "number": 27030,
-   "title": "Add support for output format to `occ files:scan`",
-   "url": "https://github.com/nextcloud/server/issues/27030",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: occ",
-    "25-feedback"
-   ],
-   "updatedAt": "2024-11-20T19:08:35Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/27030",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 27031,
-   "title": "`occ files:scan` misinterprets wrong path as username",
-   "url": "https://github.com/nextcloud/server/issues/27031",
-   "labels": [
-    "bug",
-    "good first issue",
-    "3. to review",
-    "papercut",
-    "feature: occ",
-    "25-feedback"
-   ],
-   "updatedAt": "2024-11-20T20:16:03Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #49412 by @joshtrichards is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/49412"
-   ]
-  },
-  {
-   "number": 28640,
-   "title": "Support SVG Favicons",
-   "url": "https://github.com/nextcloud/server/issues/28640",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: theming"
-   ],
-   "updatedAt": "2025-12-20T17:43:57Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @hariprabhu571 327 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/28640",
-    "https://github.com/nextcloud/server/issues/28640#issuecomment-3677988046",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 28875,
-   "title": "Check for 4-byte UTF-8 support before migrating to MySQL/MariaDB",
-   "url": "https://github.com/nextcloud/server/issues/28875",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: occ",
-    "feature: database"
-   ],
-   "updatedAt": "2026-10-20T08:31:40Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #65721 by @DevKaurav-14 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/65721"
-   ]
-  },
-  {
-   "number": 29583,
-   "title": "`Cannot write into 'config' directory` misleading when an upgrade is needed",
-   "url": "https://github.com/nextcloud/server/issues/29583",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: install and update",
-    "25-feedback"
-   ],
-   "updatedAt": "2026-09-21T00:47:28Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #65234 by @whoalin1 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/65234"
-   ]
-  },
-  {
    "number": 30282,
    "title": "WebDAV external storage times out when browsing or syncing large files",
    "url": "https://github.com/nextcloud/server/issues/30282",
@@ -1094,103 +191,37 @@
     "needs review",
     "hotspot: file transfers"
    ],
-   "updatedAt": "2026-09-14T01:39:48Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "PR #26266 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/26266",
-    "https://github.com/nextcloud/server/pull/33087",
-    "https://github.com/nextcloud/server/issues/30282",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 32989,
-   "title": "FreeBusy shows appointments of deleted calendars",
-   "url": "https://github.com/nextcloud/server/issues/32989",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: caldav",
-    "26-feedback"
-   ],
-   "updatedAt": "2026-07-29T11:44:01Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-01T20:05:36Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "PR #62667 by @ndo84bw is already open against this issue",
+   "reason": "PR #66759 by @DerDreschner is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/62667"
+    "https://github.com/nextcloud/server/pull/66759",
+    "https://github.com/nextcloud/server/pull/26266",
+    "https://github.com/nextcloud/server/pull/33087"
    ]
   },
   {
-   "number": 34414,
-   "title": "[Bug]: Clicking administration settings doesn't auto-scroll to admin settings menu section if there are lots of categories or screen is short",
-   "url": "https://github.com/nextcloud/server/issues/34414",
+   "number": 36414,
+   "title": "Unified search shows “Load more” when no results remain",
+   "url": "https://github.com/nextcloud/server/issues/36414",
    "labels": [
     "bug",
     "good first issue",
     "1. to develop",
-    "feature: settings",
+    "feature: search",
+    "25-feedback",
     "26-feedback"
    ],
-   "updatedAt": "2026-10-22T07:37:21Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-02T14:35:26Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "reservations",
-   "reason": "2 stale claims, the most recent by @guitarmanchan911-byte 22 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
+   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/34414",
-    "https://github.com/nextcloud/server/issues/34414#issuecomment-6335406786",
+    "https://github.com/nextcloud/server/issues/36414",
     "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 34555,
-   "title": "Migrations generated via occ fail psalm validation",
-   "url": "https://github.com/nextcloud/server/issues/34555",
-   "labels": [
-    "good first issue",
-    "1. to develop",
-    "feature: install and update",
-    "technical debt",
-    "needs review"
-   ],
-   "updatedAt": "2024-09-08T01:13:49Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/34555",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 36233,
-   "title": "Set Start of Week, 12/24 hour, Celsius/Fahrenheit, etc. Separately",
-   "url": "https://github.com/nextcloud/server/issues/36233",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "0. Needs triage",
-    "feature: settings",
-    "feature: language/translations (l10n/i18n)"
-   ],
-   "updatedAt": "2025-02-02T17:46:20Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/36233",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
     "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
@@ -1216,149 +247,342 @@
    ]
   },
   {
-   "number": 37045,
-   "title": "[Bug]: External Storage against BSD ftp server failing due to parsing difference",
-   "url": "https://github.com/nextcloud/server/issues/37045",
+   "number": 46878,
+   "title": "[dashboard] Greetings and avatar initials should respect consciously chosen display names",
+   "url": "https://github.com/nextcloud/server/issues/46878",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: dashboard"
+   ],
+   "updatedAt": "2026-12-02T10:31:40Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #66517 by @kristian-zendato is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/66517",
+    "https://github.com/nextcloud/server/pull/66796"
+   ]
+  },
+  {
+   "number": 46922,
+   "title": "Skip DataDirectoryProtected check if data directory is outside of webroot",
+   "url": "https://github.com/nextcloud/server/issues/46922",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: settings"
+   ],
+   "updatedAt": "2026-12-02T09:52:27Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #57238 by @Vlad-Star is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/57238"
+   ]
+  },
+  {
+   "number": 46944,
+   "title": "[Bug]: json_decode(): Passing null to parameter #1 ($json) of type string is deprecated at lib/private/Comments/Manager.php#95",
+   "url": "https://github.com/nextcloud/server/issues/46944",
    "labels": [
     "bug",
     "good first issue",
     "1. to develop",
-    "feature: external storage",
-    "25-feedback"
+    "feature: comments",
+    "29-feedback"
    ],
-   "updatedAt": "2026-08-13T06:04:05Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-02T09:52:29Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "PR #63197 by @xusnitdinov is already open against this issue",
+   "reason": "already assigned to @kesselb",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/63197"
+    "https://github.com/nextcloud/server/issues/46944"
    ]
   },
   {
-   "number": 38726,
-   "title": "Dashboard: current Date and Time widget",
-   "url": "https://github.com/nextcloud/server/issues/38726",
+   "number": 47174,
+   "title": "[Bug] (caldav): Adding attendee to existing event generates update message instead of new invitation",
+   "url": "https://github.com/nextcloud/server/issues/47174",
    "labels": [
-    "enhancement",
+    "bug",
     "good first issue",
-    "3. to review",
-    "feature: dashboard"
+    "0. Needs triage",
+    "feature: caldav",
+    "30-feedback"
    ],
-   "updatedAt": "2026-03-14T19:25:40Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-02T10:12:46Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "reservations",
-   "reason": "2 stale claims, the most recent by @its-skark 260 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/38726#issuecomment-3961317999",
-    "https://github.com/nextcloud/server/issues/38726",
+    "https://github.com/nextcloud/server/issues/47174",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 47767,
+   "title": "Batch deletion : replace \"Delete and unshare\" (weird) with \"Delete and leave share(s)\" (more relevant and clear)",
+   "url": "https://github.com/nextcloud/server/issues/47767",
+   "labels": [
+    "enhancement",
+    "design",
+    "good first issue",
+    "feature: sharing",
+    "0. Needs triage",
+    "feature: files",
+    "28-feedback",
+    "29-feedback",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T10:12:49Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/47767",
     "https://docs.nextcloud.com/server/latest/developer_manual/",
     "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
   {
-   "number": 39027,
-   "title": "Allow to hide \"hidden files\" on public shares",
-   "url": "https://github.com/nextcloud/server/issues/39027",
+   "number": 47827,
+   "title": "Migrate all remaining routes to use FrontpageRoute/ApiRoute attributes",
+   "url": "https://github.com/nextcloud/server/issues/47827",
    "labels": [
     "enhancement",
     "good first issue",
-    "feature: sharing",
+    "1. to develop"
+   ],
+   "updatedAt": "2026-12-02T10:12:51Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/47827",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 47849,
+   "title": "[Bug]: DnsPinMiddleware.php uses wrong concept of handling failed DNS responses",
+   "url": "https://github.com/nextcloud/server/issues/47849",
+   "labels": [
+    "bug",
+    "good first issue",
     "0. Needs triage",
-    "feature: files",
+    "security",
     "29-feedback"
    ],
-   "updatedAt": "2026-06-08T10:12:24Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #64085 by @fauzanfebrian is already open against this issue",
+   "updatedAt": "2026-12-02T10:12:54Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/64085"
+    "https://github.com/nextcloud/server/issues/47849",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
   {
-   "number": 39390,
-   "title": "Ask for authentication before removing 'Device & Sessions'",
-   "url": "https://github.com/nextcloud/server/issues/39390",
+   "number": 47898,
+   "title": "[Bug]: Unable to update configuration: conflict between new type (mixed) and old type (array) ",
+   "url": "https://github.com/nextcloud/server/issues/47898",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "feature: occ",
+    "29-feedback"
+   ],
+   "updatedAt": "2026-12-02T10:12:56Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/47898",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 48113,
+   "title": "New app store top section: \"Untested apps\"",
+   "url": "https://github.com/nextcloud/server/issues/48113",
    "labels": [
     "enhancement",
     "good first issue",
     "0. Needs triage",
-    "feature: authentication",
-    "feature: settings"
+    "feature: apps management"
    ],
-   "updatedAt": "2024-10-07T19:15:51Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #48168 by @lithrel is already open against this issue",
+   "updatedAt": "2026-12-02T10:12:59Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/48168"
+    "https://github.com/nextcloud/server/issues/48113",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
   {
-   "number": 40624,
-   "title": "[Bug]: Web Updater’s \"start update\" button unreachable without scroll bar",
-   "url": "https://github.com/nextcloud/server/issues/40624",
+   "number": 48242,
+   "title": "Add tooltips on server status indicators for federated sharing / tidy up Federated/Federation settings section(s)",
+   "url": "https://github.com/nextcloud/server/issues/48242",
+   "labels": [
+    "enhancement",
+    "design",
+    "good first issue",
+    "feature: federation",
+    "0. Needs triage",
+    "feature: settings"
+   ],
+   "updatedAt": "2026-12-02T10:13:02Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #22510 by @juliusknorr is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/22510"
+   ]
+  },
+  {
+   "number": 48838,
+   "title": "[Bug]: \"Search globally\" in share settings broken",
+   "url": "https://github.com/nextcloud/server/issues/48838",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: sharing",
+    "regression",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T10:13:04Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/48838",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 48873,
+   "title": "\"Account documentation\" source string (#765 in settings-1, transifex) is incorrect.",
+   "url": "https://github.com/nextcloud/server/issues/48873",
    "labels": [
     "bug",
     "design",
     "good first issue",
-    "1. to develop",
-    "feature: install and update",
-    "25-feedback"
+    "3. to review",
+    "feature: settings",
+    "feature: language/translations (l10n/i18n)",
+    "32-feedback"
    ],
-   "updatedAt": "2026-09-21T07:29:34Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-02T12:44:46Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "PR #7935 by @LittleHuba is already open against this issue",
+   "reason": "PR #67472 by @skjnldsv is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/7935"
+    "https://github.com/nextcloud/server/pull/67472"
    ]
   },
   {
-   "number": 41543,
-   "title": "Show active locale or language when either are forced rather than misleading `No locale set`",
-   "url": "https://github.com/nextcloud/server/issues/41543",
+   "number": 48910,
+   "title": "Constant behavior of sidebar on narrow displays/windows",
+   "url": "https://github.com/nextcloud/server/issues/48910",
    "labels": [
     "enhancement",
     "good first issue",
-    "1. to develop",
-    "feature: settings",
-    "feature: language/translations (l10n/i18n)",
-    "javascript"
+    "0. Needs triage"
    ],
-   "updatedAt": "2025-06-06T08:25:14Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #53364 by @arc64 is already open against this issue",
+   "updatedAt": "2026-12-02T10:34:35Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/53364"
+    "https://github.com/nextcloud/server/issues/48910",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
   {
-   "number": 46126,
-   "title": "[Bug]: Missing column in database index on query for time sensitive background jobs",
-   "url": "https://github.com/nextcloud/server/issues/46126",
+   "number": 49188,
+   "title": "Warn about datadirectory changing during installation",
+   "url": "https://github.com/nextcloud/server/issues/49188",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: install and update"
+   ],
+   "updatedAt": "2026-12-02T10:34:38Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/49188",
+    "https://docs.nextcloud.com/server/28/admin_manual/configuration_server/config_sample_php_parameters.html#datadirectory",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 49257,
+   "title": "[Bug]: Sharing with additionally added e-mail addresses not possible (bug 2)",
+   "url": "https://github.com/nextcloud/server/issues/49257",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: sharing",
+    "0. Needs triage",
+    "28-feedback"
+   ],
+   "updatedAt": "2026-12-02T10:34:40Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @artonge",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/49257"
+   ]
+  },
+  {
+   "number": 49430,
+   "title": "[Bug]: Node is not deleted from trashbin table upon permanent deletion.",
+   "url": "https://github.com/nextcloud/server/issues/49430",
    "labels": [
     "bug",
     "good first issue",
     "1. to develop",
-    "performance 🚀",
-    "29-feedback"
+    "feature: trashbin",
+    "30-feedback"
    ],
-   "updatedAt": "2024-12-16T18:46:03Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-02T10:34:44Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "PR #58191 by @QDenka is already open against this issue",
+   "reason": "PR #62981 by @joshtrichards is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/58191",
-    "https://github.com/nextcloud/server/pull/58540"
+    "https://github.com/nextcloud/server/pull/62981"
    ]
   },
   {
@@ -1373,8 +597,8 @@
     "feature: language/translations (l10n/i18n)",
     "feature: profile"
    ],
-   "updatedAt": "2026-04-29T16:38:08Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-02T10:33:50Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "reservations",
    "reason": "labelled `0. Needs triage` — scope may not be settled yet (+3 more)",
    "evidence": [
@@ -1386,47 +610,1514 @@
    ]
   },
   {
-   "number": 53249,
-   "title": "S3 external storage created via `occ files_external:create` does not detect remote file changes",
-   "url": "https://github.com/nextcloud/server/issues/53249",
+   "number": 49842,
+   "title": "[Bug]: Obsolete index jobs.job_class_index",
+   "url": "https://github.com/nextcloud/server/issues/49842",
    "labels": [
     "bug",
     "good first issue",
-    "1. to develop",
-    "feature: external storage",
-    "papercut",
-    "feature: occ",
-    "feature: object storage",
+    "3. to review",
+    "performance 🚀",
     "30-feedback"
    ],
-   "updatedAt": "2026-09-14T21:35:31Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-02T10:34:47Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "PR #64333 by @joshtrichards is already open against this issue",
+   "reason": "already assigned to @ChristophWurst",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/64333"
+    "https://github.com/nextcloud/server/issues/49842"
    ]
   },
   {
-   "number": 54878,
-   "title": "[Bug]: Display to \"999+\" when users limit is reached in Accounts",
-   "url": "https://github.com/nextcloud/server/issues/54878",
+   "number": 49875,
+   "title": "Locked files: not enough infos for end user, too much for admin",
+   "url": "https://github.com/nextcloud/server/issues/49875",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: locking",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T10:34:49Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/49875",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 49965,
+   "title": "[Bug]: Unified search triggers 2x request for the files search provider",
+   "url": "https://github.com/nextcloud/server/issues/49965",
    "labels": [
     "bug",
     "good first issue",
     "0. Needs triage",
-    "feature: users and groups",
+    "feature: search",
+    "performance 🚀",
     "31-feedback"
    ],
-   "updatedAt": "2026-11-10T23:26:48Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-02T10:34:51Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
-   "reason": "PR #57736 by @Sebastianmueller22 is already open against this issue",
+   "reason": "already assigned to @chaitanyason9",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/57736",
-    "https://github.com/nextcloud/server/pull/58398"
+    "https://github.com/nextcloud/server/issues/49965",
+    "https://github.com/nextcloud/server/issues/49965#issuecomment-2571599173"
+   ]
+  },
+  {
+   "number": 49987,
+   "title": "[Bug]: Nextcloud not resolving directory with name \"0\" and instead trying to reference subdirectory directly.",
+   "url": "https://github.com/nextcloud/server/issues/49987",
+   "labels": [
+    "bug",
+    "good first issue",
+    "2. developing",
+    "feature: filesystem",
+    "feature: external storage",
+    "30-feedback",
+    "hotspot: filenames"
+   ],
+   "updatedAt": "2026-12-02T10:34:54Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @joshtrichards",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/49987"
+   ]
+  },
+  {
+   "number": 50166,
+   "title": "show disabled status on administration settings page, if the app update notification is disabled",
+   "url": "https://github.com/nextcloud/server/issues/50166",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: install and update"
+   ],
+   "updatedAt": "2026-12-02T10:34:57Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/50166",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 50267,
+   "title": "[Bug]: Shared subfolder duplicated in trash bin",
+   "url": "https://github.com/nextcloud/server/issues/50267",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: sharing",
+    "0. Needs triage",
+    "feature: trashbin",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:22:13Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/50267",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 50279,
+   "title": "[Bug]: Some users can access webdav with their password with `token_auth_enforced` set",
+   "url": "https://github.com/nextcloud/server/issues/50279",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: ldap",
+    "feature: authentication",
+    "pending documentation",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:22:17Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #61555 by @joshtrichards is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/61555"
+   ]
+  },
+  {
+   "number": 50561,
+   "title": "Some share recipient type icons missing",
+   "url": "https://github.com/nextcloud/server/issues/50561",
+   "labels": [
+    "enhancement",
+    "design",
+    "good first issue",
+    "1. to develop",
+    "feature: sharing",
+    "feature: file sidebar",
+    "30-feedback",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:22:44Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/50561",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 50633,
+   "title": "Support disabling automatic use of TLS",
+   "url": "https://github.com/nextcloud/server/issues/50633",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: emails",
+    "dependencies"
+   ],
+   "updatedAt": "2026-12-02T11:23:05Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/50633",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 50715,
+   "title": "[Bug]: occ federation:sync-addressbooks failed with VCard object with uid already exists in this addressbook",
+   "url": "https://github.com/nextcloud/server/issues/50715",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:23:20Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/50715",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 50841,
+   "title": "“Twitter” or \"X\"’ or ”X (formerly Twitter)”",
+   "url": "https://github.com/nextcloud/server/issues/50841",
+   "labels": [
+    "good first issue",
+    "0. Needs triage",
+    "technical debt",
+    "feature: language/translations (l10n/i18n)",
+    "32-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:23:32Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "PR #739 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/docker-ci/pull/739",
+    "https://github.com/nextcloud/talk-android/pull/5931",
+    "https://github.com/nextcloud/server/issues/50841",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 50861,
+   "title": "[Bug]: Left sidepane transparency on mobile web view should be less or not at all.",
+   "url": "https://github.com/nextcloud/server/issues/50861",
+   "labels": [
+    "bug",
+    "design",
+    "good first issue",
+    "1. to develop",
+    "feature: files",
+    "papercut",
+    "accessibility",
+    "30-feedback",
+    "browser: mobile"
+   ],
+   "updatedAt": "2026-12-02T11:23:40Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/50861",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 50980,
+   "title": "[Bug]: Undefined array key 0 at ***/apps/settings/lib/Settings/Personal/PersonalInfo.php with reduce_to_languages option",
+   "url": "https://github.com/nextcloud/server/issues/50980",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "feature: settings",
+    "feature: language/translations (l10n/i18n)",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:23:51Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/50980",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 51048,
+   "title": "Chunk ` OC\\User\\BackgroundJobs\\CleanupDeletedUsers`",
+   "url": "https://github.com/nextcloud/server/issues/51048",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: users and groups",
+    "🌍 scaling"
+   ],
+   "updatedAt": "2026-12-02T11:23:56Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+3 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/51048",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 51072,
+   "title": "More precision in the usage quota bar",
+   "url": "https://github.com/nextcloud/server/issues/51072",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "1. to develop",
+    "feature: files"
+   ],
+   "updatedAt": "2026-12-02T11:23:59Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/51072",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 51183,
+   "title": "Mark extra apps in non-writable folders as non-removeable and non-updateable",
+   "url": "https://github.com/nextcloud/server/issues/51183",
+   "labels": [
+    "bug",
+    "good first issue",
+    "2. developing",
+    "feature: apps management",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:24:09Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @provokateurin",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/51183"
+   ]
+  },
+  {
+   "number": 51185,
+   "title": "[Bug]: Exception: The bucket will not be created because the name is not dns compatible ( backblaze S3 bucket)",
+   "url": "https://github.com/nextcloud/server/issues/51185",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: external storage",
+    "0. Needs triage",
+    "feature: object storage",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:24:14Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #59515 by @joshtrichards is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/59515"
+   ]
+  },
+  {
+   "number": 51476,
+   "title": "[Bug]: broken ics data leaves DAVx5 client with different results depending on who tries to sync",
+   "url": "https://github.com/nextcloud/server/issues/51476",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "feature: caldav",
+    "29-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:24:53Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/51476",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 51487,
+   "title": "Add repair step to cleanup empty appconfig entries",
+   "url": "https://github.com/nextcloud/server/issues/51487",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "1. to develop",
+    "feature: owncloud migration",
+    "32-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:25:02Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/51487",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 51635,
+   "title": "Flow: cancelling a second change in another check, toggles the first change",
+   "url": "https://github.com/nextcloud/server/issues/51635",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: workflows",
+    "32-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:25:25Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 51645,
+   "title": "[Bug]: Regression? File move operation in web UI forgets last destination folder since version 28",
+   "url": "https://github.com/nextcloud/server/issues/51645",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "28-feedback"
+   ],
+   "updatedAt": "2026-12-02T11:25:30Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/51645",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 51847,
+   "title": "Improve the reset password webpage",
+   "url": "https://github.com/nextcloud/server/issues/51847",
+   "labels": [
+    "enhancement",
+    "design",
+    "good first issue",
+    "0. Needs triage",
+    "feature: authentication"
+   ],
+   "updatedAt": "2026-12-02T11:26:16Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/51847",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 51934,
+   "title": "Allow to disable changing additional e-mail addresses",
+   "url": "https://github.com/nextcloud/server/issues/51934",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage"
+   ],
+   "updatedAt": "2026-12-02T11:26:34Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/51934",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 51980,
+   "title": "[Bug]: Log spammed with untrusted federated servers",
+   "url": "https://github.com/nextcloud/server/issues/51980",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "30-feedback",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:11:43Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/51980",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 52096,
+   "title": "Temp space setup check should confirm a reasonable amount of free space exists in all environments (not just S3)",
+   "url": "https://github.com/nextcloud/server/issues/52096",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: settings"
+   ],
+   "updatedAt": "2026-12-02T12:11:58Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #36422 by @kaffeeringe is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/36422"
+   ]
+  },
+  {
+   "number": 52097,
+   "title": "Check for sufficient free space before extracting an app",
+   "url": "https://github.com/nextcloud/server/issues/52097",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: apps management"
+   ],
+   "updatedAt": "2026-12-02T12:12:01Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/52097",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 52283,
+   "title": "[Bug]: in DecryptAll, $fileinfo returns false on files with a non-unicode filenames (possibly others?), crashes the decryption process and leaves the server in a bad state",
+   "url": "https://github.com/nextcloud/server/issues/52283",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: encryption (server-side)",
+    "0. Needs triage",
+    "hotspot: filenames",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:12:23Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/52283",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 52370,
+   "title": "[Bug]: Checksum recorded in file cache not copied when file is copied",
+   "url": "https://github.com/nextcloud/server/issues/52370",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:12:32Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/52370",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 52508,
+   "title": "change share-by-mail confirm button text from \"Save share\" to \"Send link\"",
+   "url": "https://github.com/nextcloud/server/issues/52508",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "feature: sharing",
+    "0. Needs triage"
+   ],
+   "updatedAt": "2026-12-02T12:12:44Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/52508",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 52695,
+   "title": "Is class ng-csp still needed?",
+   "url": "https://github.com/nextcloud/server/issues/52695",
+   "labels": [
+    "good first issue",
+    "0. Needs triage",
+    "technical debt"
+   ],
+   "updatedAt": "2026-12-02T12:13:02Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/52695",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 52915,
+   "title": "[Bug]: Exception when typing user id with `@` character in *External shares* field",
+   "url": "https://github.com/nextcloud/server/issues/52915",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: sharing",
+    "feature: federation",
+    "0. Needs triage",
+    "papercut",
+    "31-feedback",
+    "hotspot: account names"
+   ],
+   "updatedAt": "2026-12-02T12:13:35Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/52915",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 52954,
+   "title": "[Bug]: Delete permission is always disabled on files",
+   "url": "https://github.com/nextcloud/server/issues/52954",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: sharing",
+    "0. Needs triage",
+    "feature: files",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:13:41Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @artonge",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/52954"
+   ]
+  },
+  {
+   "number": 52974,
+   "title": "[Bug]: Sharing to a federated group returns an error on Web.",
+   "url": "https://github.com/nextcloud/server/issues/52974",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: sharing",
+    "feature: federation",
+    "0. Needs triage",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:13:51Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/52974",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 52975,
+   "title": "[Bug]: Template folder creation broken when a template cannot be copied",
+   "url": "https://github.com/nextcloud/server/issues/52975",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: templates",
+    "32-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:13:54Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/52975",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53185,
+   "title": "[Bug]: Cant add IDN hostname to federation",
+   "url": "https://github.com/nextcloud/server/issues/53185",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: federation",
+    "0. Needs triage",
+    "feature: language/translations (l10n/i18n)",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:14:29Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53185",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53324,
+   "title": "[Bug]: cron.php stops with exception: `InvalidArgumentException: fediverse`",
+   "url": "https://github.com/nextcloud/server/issues/53324",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "feature: profile",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:14:52Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53324",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53342,
+   "title": "Provide access to the Details sidebar for the current folder when inside it",
+   "url": "https://github.com/nextcloud/server/issues/53342",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: files"
+   ],
+   "updatedAt": "2026-12-02T12:14:56Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #67004 by @seecker-ionos is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/67004",
+    "https://github.com/nextcloud/server/issues/57752"
+   ]
+  },
+  {
+   "number": 53350,
+   "title": "[Bug]: Accounts missing in \"People\" filter on \"Shared with others\" page",
+   "url": "https://github.com/nextcloud/server/issues/53350",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: sharing",
+    "0. Needs triage",
+    "feature: files",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:14:59Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53350",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53360,
+   "title": "Add color code field to background color picker",
+   "url": "https://github.com/nextcloud/server/issues/53360",
+   "labels": [
+    "enhancement",
+    "design",
+    "good first issue",
+    "0. Needs triage",
+    "feature: theming",
+    "feature: settings"
+   ],
+   "updatedAt": "2026-12-02T12:15:06Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53360",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53433,
+   "title": "[Bug]: `occ files:sanitize-filenames --dry-run` out of memory fatal error",
+   "url": "https://github.com/nextcloud/server/issues/53433",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: filesystem",
+    "0. Needs triage",
+    "feature: occ",
+    "performance 🚀",
+    "hotspot: filenames",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:15:19Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53433",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53575,
+   "title": "[Bug]: A folder that has both a link share and a file request share only appears in \"shared by link\"",
+   "url": "https://github.com/nextcloud/server/issues/53575",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "32-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:15:30Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53575",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53630,
+   "title": "References/aliases for long ago deprecated `OC\\Files\\Storage\\Shared` class still needed?",
+   "url": "https://github.com/nextcloud/server/issues/53630",
+   "labels": [
+    "good first issue",
+    "0. Needs triage",
+    "technical debt",
+    "♻️ refactor"
+   ],
+   "updatedAt": "2026-12-02T13:15:42Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53630",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53668,
+   "title": "Add a dedicated DNS‐resolution health check and admin warning for DNS failures",
+   "url": "https://github.com/nextcloud/server/issues/53668",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: settings"
+   ],
+   "updatedAt": "2026-12-02T13:15:49Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53668",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53702,
+   "title": "Add repair step or OCC command to change MySQL row format",
+   "url": "https://github.com/nextcloud/server/issues/53702",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: database"
+   ],
+   "updatedAt": "2026-12-02T13:16:08Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53702",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53716,
+   "title": "[Bug]: Wrong message shown when an empty folder is accessed via Favourites",
+   "url": "https://github.com/nextcloud/server/issues/53716",
+   "labels": [
+    "bug",
+    "good first issue",
+    "low",
+    "0. Needs triage",
+    "feature: files",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:16:15Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @susnux",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53716"
+   ]
+  },
+  {
+   "number": 53765,
+   "title": "Add confirmation for removing a trusted server",
+   "url": "https://github.com/nextcloud/server/issues/53765",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "low",
+    "feature: federation",
+    "0. Needs triage",
+    "32-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:16:23Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53765",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53821,
+   "title": "Try to detect when mismatched SAPI versions (i.e. CLI versus web-side) are in-use",
+   "url": "https://github.com/nextcloud/server/issues/53821",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage",
+    "feature: settings"
+   ],
+   "updatedAt": "2026-12-02T13:16:34Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+3 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53821",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53835,
+   "title": "Encrypted previews with server-side encryption (SSE)",
+   "url": "https://github.com/nextcloud/server/issues/53835",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "medium",
+    "feature: encryption (server-side)",
+    "0. Needs triage",
+    "feature: previews and thumbnails"
+   ],
+   "updatedAt": "2026-12-02T13:16:40Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53835",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53906,
+   "title": "\"Shared with you\" is empty despite existing shares",
+   "url": "https://github.com/nextcloud/server/issues/53906",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: sharing",
+    "0. Needs triage",
+    "feature: files",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:16:54Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53906",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 53930,
+   "title": "[Bug]: Transfer Ownership is shown even when account doesn't have enough personal storage quota",
+   "url": "https://github.com/nextcloud/server/issues/53930",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:16:57Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/53930",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 54220,
+   "title": "[Bug]: IPv6 filters in flow cause excessive logging",
+   "url": "https://github.com/nextcloud/server/issues/54220",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:18:10Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/54220",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 54222,
+   "title": "[Bug]: Wrong links and image URL in email (subfolder twice)",
+   "url": "https://github.com/nextcloud/server/issues/54222",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:18:14Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/54222",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 54324,
+   "title": "[Bug]: Call to a member function getUID() on null",
+   "url": "https://github.com/nextcloud/server/issues/54324",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "0. Needs triage",
+    "feature: files",
+    "30-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:18:30Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/54324",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 54363,
+   "title": "[Bug]: \"Set status\" button on Dashboard looks different to the other elements",
+   "url": "https://github.com/nextcloud/server/issues/54363",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "papercut",
+    "feature: dashboard",
+    "32-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:18:41Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/54363",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 54446,
+   "title": "[Bug]: occ files:scan stops indexing after encountering a folder without permissions, leaving the rest of the directory unindexed",
+   "url": "https://github.com/nextcloud/server/issues/54446",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: filesystem",
+    "0. Needs triage",
+    "feature: occ",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:18:54Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/54446",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 54506,
+   "title": "[Bug]: Files shortcut to select range doesn't select last item",
+   "url": "https://github.com/nextcloud/server/issues/54506",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "feature: files",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T13:19:05Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/54506",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 54818,
+   "title": "TemplateResponse: Enforced theme not respected for `renderAs = BASE`",
+   "url": "https://github.com/nextcloud/server/issues/54818",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T12:15:35Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/54818",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 54875,
+   "title": "[Bug]: \"too many connections\" database error when restoring lots of deleted files via web ui",
+   "url": "https://github.com/nextcloud/server/issues/54875",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "feature: trashbin",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T15:08:05Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/54875",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 55160,
+   "title": "Limit logged HTTP responses size to a reasonable level in case of connection errors",
+   "url": "https://github.com/nextcloud/server/issues/55160",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage"
+   ],
+   "updatedAt": "2026-12-02T15:08:33Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/55160",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 55161,
+   "title": "Grid view cannot open folders on Local or SFTP external storage (list view works)",
+   "url": "https://github.com/nextcloud/server/issues/55161",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: external storage",
+    "0. Needs triage",
+    "feature: files",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T15:08:37Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/55161",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 55367,
+   "title": "[Bug]: German Translation in Login Screen (\"Anmelden\" for login handle/username) is confusing",
+   "url": "https://github.com/nextcloud/server/issues/55367",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "feature: authentication",
+    "feature: language/translations (l10n/i18n)",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T15:09:23Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @rakekniven",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/55367"
+   ]
+  },
+  {
+   "number": 55427,
+   "title": "Config option to disable Imagic use of SVG for Avatars",
+   "url": "https://github.com/nextcloud/server/issues/55427",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage"
+   ],
+   "updatedAt": "2026-12-02T15:09:40Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/55427",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 55638,
+   "title": "`files_external:scan` fails when an external storage returns an ETag longer than 40 characters",
+   "url": "https://github.com/nextcloud/server/issues/55638",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: filesystem",
+    "feature: external storage",
+    "feature: object storage",
+    "31-feedback",
+    "feature: database"
+   ],
+   "updatedAt": "2026-12-02T15:10:01Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/55638",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 55714,
+   "title": "LDAP group listing drops primary-group members when pagination is applied",
+   "url": "https://github.com/nextcloud/server/issues/55714",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "31-feedback"
+   ],
+   "updatedAt": "2026-12-02T15:10:12Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @hweihwang",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/55714"
+   ]
+  },
+  {
+   "number": 55950,
+   "title": "[Bug]: External Storage UI is broken: \"wrong password\" loop, JS toLowerCaseTypeError, andlazy AppConfig exception",
+   "url": "https://github.com/nextcloud/server/issues/55950",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: external storage",
+    "0. Needs triage",
+    "feature: authentication",
+    "32-feedback"
+   ],
+   "updatedAt": "2026-12-02T15:10:39Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/55950",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 56036,
+   "title": "Files Grid view shifts left by one column when lazy-loading rows during scrolling",
+   "url": "https://github.com/nextcloud/server/issues/56036",
+   "labels": [
+    "bug",
+    "good first issue",
+    "0. Needs triage",
+    "feature: files",
+    "31-feedback",
+    "browser: chrome"
+   ],
+   "updatedAt": "2026-12-02T15:10:56Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/56036",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 56041,
+   "title": "[Bug]: File validity char encoding issue",
+   "url": "https://github.com/nextcloud/server/issues/56041",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: files",
+    "hotspot: filenames",
+    "33-feedback"
+   ],
+   "updatedAt": "2026-12-02T15:11:00Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "already assigned to @skjnldsv",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/56041"
+   ]
+  },
+  {
+   "number": 56143,
+   "title": "[Bug]: File list partially missing after opening a file in viewer until scroll",
+   "url": "https://github.com/nextcloud/server/issues/56143",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: files",
+    "30-feedback",
+    "31-feedback",
+    "32-feedback"
+   ],
+   "updatedAt": "2026-12-02T15:11:19Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/56143",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 56624,
+   "title": "Add automatic BCP 47 language format detection in l10n factory",
+   "url": "https://github.com/nextcloud/server/issues/56624",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "0. Needs triage"
+   ],
+   "updatedAt": "2026-12-02T15:11:41Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "PR #55473 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/55473",
+    "https://github.com/nextcloud/server/issues/56624",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
   {
@@ -1438,8 +2129,8 @@
     "good first issue",
     "0. Needs triage"
    ],
-   "updatedAt": "2026-03-15T16:44:39Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-02T14:17:07Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
    "verdict": "discard",
    "reason": "PR #57080 by @abhinavohri is already open against this issue",
    "evidence": [
@@ -1448,130 +2139,6 @@
     "https://github.com/nextcloud/server/pull/58962",
     "https://github.com/nextcloud/server/pull/64395",
     "https://github.com/ahujadivyam/nextcloud-server/pull/1"
-   ]
-  },
-  {
-   "number": 57276,
-   "title": "Different icon for \"View in folder\" menu element",
-   "url": "https://github.com/nextcloud/server/issues/57276",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: files",
-    "papercut"
-   ],
-   "updatedAt": "2026-04-14T12:26:09Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "reservations",
-   "reason": "PR #58436 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/58436",
-    "https://github.com/nextcloud/server/issues/57276",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 58821,
-   "title": "Reject credential and other unsupported keys in `files_external:option`",
-   "url": "https://github.com/nextcloud/server/issues/58821",
-   "labels": [
-    "bug",
-    "good first issue",
-    "feature: external storage",
-    "0. Needs triage",
-    "papercut",
-    "feature: occ",
-    "32-feedback"
-   ],
-   "updatedAt": "2026-09-17T15:35:35Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #65233 by @whoalin1 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/65233"
-   ]
-  },
-  {
-   "number": 60291,
-   "title": "File search: Information Tab should contain file path",
-   "url": "https://github.com/nextcloud/server/issues/60291",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "0. Needs triage",
-    "feature: search"
-   ],
-   "updatedAt": "2026-08-19T01:49:23Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #63304 by @redsteadz is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/63304"
-   ]
-  },
-  {
-   "number": 61376,
-   "title": "Display the enabled groups for an app when occ command to list apps is used",
-   "url": "https://github.com/nextcloud/server/issues/61376",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "2. developing",
-    "feature: occ"
-   ],
-   "updatedAt": "2026-06-30T17:11:04Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #61377 by @akhil1508 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/61377",
-    "https://github.com/nextcloud/server/pull/64290"
-   ]
-  },
-  {
-   "number": 61446,
-   "title": "[Bug]: user_ldap: getDomainDNFromDN() includes `count` element from ldap_explode_dn(), producing invalid DN passed to ldap_read()",
-   "url": "https://github.com/nextcloud/server/issues/61446",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: ldap",
-    "33-feedback"
-   ],
-   "updatedAt": "2026-07-22T20:18:15Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #61479 by @joshtrichards is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/61479",
-    "https://github.com/nextcloud/server/pull/65590",
-    "https://github.com/php/php-src/pull/16092"
-   ]
-  },
-  {
-   "number": 65243,
-   "title": "Add a default limit to the results of the `occ taskprocessing:list` command",
-   "url": "https://github.com/nextcloud/server/issues/65243",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "feature: TaskProcessing"
-   ],
-   "updatedAt": "2026-10-07T06:13:41Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #66131 by @AndreIsraelAO is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/66131"
    ]
   },
   {
@@ -1597,24 +2164,233 @@
    ]
   },
   {
-   "number": 65814,
-   "title": "[Bug]: External links lose openfile parameter value",
-   "url": "https://github.com/nextcloud/server/issues/65814",
+   "number": 67425,
+   "title": "config.sample.php: sqlite.journal_mode example doesn't match the default, preview_format undocumented",
+   "url": "https://github.com/nextcloud/server/issues/67425",
+   "labels": [
+    "good first issue",
+    "technical debt"
+   ],
+   "updatedAt": "2026-12-02T09:52:59Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "the files this issue points at total 228 KB (largest: config.sample.php 111 KB, config.sample.php 111 KB, Imaginary.php 6 KB) — whatever the difficulty label says, this is not a small change (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/blob/HEAD/config/config.sample.php",
+    "https://github.com/nextcloud/server/blob/HEAD/lib/private/Preview/Imaginary.php",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 67440,
+   "title": "Unified search \"in folder\" filter also matches sibling folders and treats _ and % as wildcards",
+   "url": "https://github.com/nextcloud/server/issues/67440",
    "labels": [
     "bug",
     "good first issue",
-    "1. to develop",
-    "35-feedback"
+    "feature: search"
    ],
-   "updatedAt": "2026-11-05T10:37:32Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "PR #65997 by @sundeep8967 is already open against this issue",
+   "updatedAt": "2026-12-02T10:29:20Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/65997",
-    "https://github.com/dh1011/server/pull/1",
-    "https://github.com/nextcloud/server/pull/66309"
+    "https://github.com/nextcloud/server/issues/67440",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 67451,
+   "title": "Deleting a group stores the \"exclude groups from sharing\" list as a JSON object",
+   "url": "https://github.com/nextcloud/server/issues/67451",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: sharing"
+   ],
+   "updatedAt": "2026-12-02T11:32:50Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "the files this issue points at total 189 KB (largest: ManagerTest.php 189 KB) — whatever the difficulty label says, this is not a small change (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/blob/HEAD/tests/lib/Share20/ManagerTest.php",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 67452,
+   "title": "occ dav:clear-calendar-unshares lists all calendar shares instead of the unshares it deletes",
+   "url": "https://github.com/nextcloud/server/issues/67452",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: occ",
+    "feature: caldav"
+   ],
+   "updatedAt": "2026-12-02T11:32:53Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/67452",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 67455,
+   "title": "Theming: SVG logo dimensions are not detected for viewBox values with negative or decimal offsets",
+   "url": "https://github.com/nextcloud/server/issues/67455",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: theming"
+   ],
+   "updatedAt": "2026-12-02T11:33:02Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 67456,
+   "title": "Sharing avatar icons build the avatar URL without encoding the user id",
+   "url": "https://github.com/nextcloud/server/issues/67456",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: sharing"
+   ],
+   "updatedAt": "2026-12-02T12:00:21Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #67462 by @rdxrahul12 is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/67462"
+   ]
+  },
+  {
+   "number": 67457,
+   "title": "Subscription registry always logs \"users: 0\" for a negative user count",
+   "url": "https://github.com/nextcloud/server/issues/67457",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: logging"
+   ],
+   "updatedAt": "2026-12-02T11:33:06Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 67458,
+   "title": "Document lexicon.default.userconfig and lexicon.default.userconfig.enforced in config.sample.php",
+   "url": "https://github.com/nextcloud/server/issues/67458",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "pending documentation"
+   ],
+   "updatedAt": "2026-12-02T13:12:26Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "@asxxb claimed it today",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/67458#issuecomment-7346423607"
+   ]
+  },
+  {
+   "number": 67465,
+   "title": "occ encryption:scan:legacy-format and encryption:drop-legacy-filekey skip all users after the first affected one",
+   "url": "https://github.com/nextcloud/server/issues/67465",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: encryption (server-side)"
+   ],
+   "updatedAt": "2026-12-02T12:47:59Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #67473 by @rdxrahul12 is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/67473"
+   ]
+  },
+  {
+   "number": 67469,
+   "title": "VersionStorageMoveListener logs \"Undefined array key\" before its null check",
+   "url": "https://github.com/nextcloud/server/issues/67469",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: versions"
+   ],
+   "updatedAt": "2026-12-02T12:30:55Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "PR #67471 by @rdxrahul12 is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/67471"
+   ]
+  },
+  {
+   "number": 67482,
+   "title": "Workflow engine uses the cached event list without checking its type",
+   "url": "https://github.com/nextcloud/server/issues/67482",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: workflows"
+   ],
+   "updatedAt": "2026-12-02T13:22:05Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 67494,
+   "title": "PHP upload limits setup check warns about unlimited max_execution_time / max_input_time",
+   "url": "https://github.com/nextcloud/server/issues/67494",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: settings"
+   ],
+   "updatedAt": "2026-12-02T15:21:56Z",
+   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/67494",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   }
  ]
