@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 106999,
  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
- "visitedAt": "2026-12-01T19:29:15.106Z",
+ "visitedAt": "2026-12-03T18:14:24.608Z",
  "issues": [
   {
    "number": 473,
@@ -715,24 +715,6 @@
    ]
   },
   {
-   "number": 2986,
-   "title": "Allow BYOK for internal llm Proxies / ollama  (do not block private IPs)",
-   "url": "https://github.com/nexu-io/open-design/issues/2986",
-   "labels": [
-    "bug",
-    "help wanted",
-    "priority:p1"
-   ],
-   "updatedAt": "2026-10-05T10:09:58Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @wyf027",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/issues/2986"
-   ]
-  },
-  {
    "number": 3174,
    "title": "Make @ mention results consistent between typing @ and clicking the @ button",
    "url": "https://github.com/nexu-io/open-design/issues/3174",
@@ -1078,24 +1060,6 @@
    ]
   },
   {
-   "number": 5948,
-   "title": "feat(runtime): Grok Build streaming-json + design artifact handoff",
-   "url": "https://github.com/nexu-io/open-design/issues/5948",
-   "labels": [
-    "enhancement",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-03T00:29:18Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #5951 by @DoGMaTiiC is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/5951",
-    "https://github.com/nexu-io/open-design/pull/5952"
-   ]
-  },
-  {
    "number": 5982,
    "title": "[Feature]: native .deb packaging target for tools-pack linux build",
    "url": "https://github.com/nexu-io/open-design/issues/5982",
@@ -1223,6 +1187,28 @@
    ]
   },
   {
+   "number": 6462,
+   "title": "[Bug]: Floating node:24-alpine base pulls Node 24.19.0, which kills the daemon with a RemoveEnvironmentCleanupHook assertion",
+   "url": "https://github.com/nexu-io/open-design/issues/6462",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-02T23:08:28Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #6467 by @jiulongche is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/6467",
+    "https://github.com/nexu-io/open-design/pull/9759",
+    "https://github.com/MattiasGees/nixos-config/pull/47",
+    "https://github.com/CostardRouge/temoin/pull/13",
+    "https://github.com/jarethmt/asmltr/pull/120",
+    "https://github.com/fosrl/pangolin/pull/3714"
+   ]
+  },
+  {
    "number": 6501,
    "title": "Cannot select API provider in the new UI design",
    "url": "https://github.com/nexu-io/open-design/issues/6501",
@@ -1310,14 +1296,14 @@
     "good first issue",
     "help wanted"
    ],
-   "updatedAt": "2026-11-30T15:34:39Z",
-   "checkedAt": "2026-12-01T19:29:15.106Z",
+   "updatedAt": "2026-12-02T17:07:44Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
-   "reason": "already assigned to @whuang1101",
+   "reason": "already assigned to @maxmilian",
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/issues/7014",
-    "https://github.com/nexu-io/open-design/issues/7014#issuecomment-7283211339"
+    "https://github.com/nexu-io/open-design/issues/7014#issuecomment-7352552750"
    ]
   },
   {
@@ -1410,23 +1396,6 @@
    ]
   },
   {
-   "number": 7604,
-   "title": "Deck thumbnail rail always shows slide 1 for reveal.js-based decks (getComputedStyle can't see ancestor-driven hiding)",
-   "url": "https://github.com/nexu-io/open-design/issues/7604",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-01T00:29:54Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #7606 by @mixxer is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/7606"
-   ]
-  },
-  {
    "number": 7624,
    "title": "opencode runs die on a permission prompt: OD probes for a flag opencode dropped",
    "url": "https://github.com/nexu-io/open-design/issues/7624",
@@ -1516,23 +1485,6 @@
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/pull/7875"
-   ]
-  },
-  {
-   "number": 7992,
-   "title": "[Bug]: DeepSeek Harness 0.1.5-rc.1 streams no assistant text — connection test fails with \"exit 0\"",
-   "url": "https://github.com/nexu-io/open-design/issues/7992",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-09-30T19:59:16Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #8070 by @rottenpen is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/8070"
    ]
   },
   {
@@ -1797,23 +1749,6 @@
    ]
   },
   {
-   "number": 8548,
-   "title": "[Bug]: DSH `job_output` waits longer than 10 minutes are killed by the inactivity watchdog, and the `OD_CHAT_RUN_INACTIVITY_TIMEOUT_MS` escape hatch is inert in packaged builds",
-   "url": "https://github.com/nexu-io/open-design/issues/8548",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-06T00:25:29Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #8552 by @tev6 is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/8552"
-   ]
-  },
-  {
    "number": 8572,
    "title": "Reasonix connection test persists a probe session into the user's Reasonix state home",
    "url": "https://github.com/nexu-io/open-design/issues/8572",
@@ -1831,40 +1766,6 @@
     "https://github.com/nexu-io/open-design/pull/8573",
     "https://github.com/nexu-io/open-design/pull/9484",
     "https://github.com/nexu-io/open-design/pull/9507"
-   ]
-  },
-  {
-   "number": 8575,
-   "title": "Windows: ACP model detection fails for npm-installed agents (raw spawn of .cmd shim → EINVAL), model picker falls back to stale list",
-   "url": "https://github.com/nexu-io/open-design/issues/8575",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-04T05:39:04Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #8577 by @dchaudhari7177 is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/8577"
-   ]
-  },
-  {
-   "number": 8578,
-   "title": "[Bug]: custom-image reference-image (i2i) posts JSON to /images/edits — empty \"custom image 404:\" on providers without that route (e.g. Alibaba Cloud Model Studio); add Model Studio as a supported provider",
-   "url": "https://github.com/nexu-io/open-design/issues/8578",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-07T12:21:25Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #8579 by @Shadid516 is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/8579"
    ]
   },
   {
@@ -2547,8 +2448,8 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-11-29T21:22:57Z",
-   "checkedAt": "2026-11-30T11:40:57.284Z",
+   "updatedAt": "2026-12-03T09:25:17Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
    "reason": "already assigned to @xxiaoxiong",
    "evidence": [
@@ -2631,23 +2532,6 @@
    ]
   },
   {
-   "number": 9709,
-   "title": "[Bug]: Media catalogue empty and magi-2 rejected with 400 \"unknown or unavailable model\" on a paid Go annual workspace",
-   "url": "https://github.com/nexu-io/open-design/issues/9709",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-11-30T06:18:34Z",
-   "checkedAt": "2026-11-30T11:40:57.284Z",
-   "verdict": "discard",
-   "reason": "PR #9392 by @ArkPLN is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/issues/9392"
-   ]
-  },
-  {
    "number": 9713,
    "title": "[Bug]: Video player unable to jump or slide in video play bar",
    "url": "https://github.com/nexu-io/open-design/issues/9713",
@@ -2673,8 +2557,8 @@
     "help wanted",
     "needs-product-direction"
    ],
-   "updatedAt": "2026-12-01T11:46:39Z",
-   "checkedAt": "2026-12-01T19:29:15.106Z",
+   "updatedAt": "2026-12-02T11:25:56Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
    "reason": "PR #9733 by @ptichalouf is already open against this issue",
    "evidence": [
@@ -2690,8 +2574,8 @@
     "help wanted",
     "feature"
    ],
-   "updatedAt": "2026-12-01T19:27:19Z",
-   "checkedAt": "2026-12-01T19:29:15.106Z",
+   "updatedAt": "2026-12-01T21:21:08Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
    "reason": "PR #9746 by @ptichalouf is already open against this issue",
    "evidence": [
@@ -2735,6 +2619,186 @@
     "https://github.com/nexu-io/open-design/pull/9741",
     "https://github.com/nexu-io/open-design/pull/9742",
     "https://github.com/nexu-io/open-design/pull/9743"
+   ]
+  },
+  {
+   "number": 9747,
+   "title": "[Feature]: MCP tools to read and resolve preview comments (list_comments, resolve_comment)",
+   "url": "https://github.com/nexu-io/open-design/issues/9747",
+   "labels": [
+    "help wanted",
+    "feature"
+   ],
+   "updatedAt": "2026-12-02T15:12:19Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #9748 by @merraysy is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9748"
+   ]
+  },
+  {
+   "number": 9753,
+   "title": "[Bug]: Successful video renders shown as failed due to image-only polling and stderr keyword fallback",
+   "url": "https://github.com/nexu-io/open-design/issues/9753",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-02T18:15:10Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #9755 by @Boulea7 is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9755"
+   ]
+  },
+  {
+   "number": 9757,
+   "title": "[Bug]: OpenRouter image generation hardcodes image_size \"1K\", breaking Seedream 5.5 with HTTP 400",
+   "url": "https://github.com/nexu-io/open-design/issues/9757",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-02T22:14:27Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #9758 by @Arch4060 is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9758"
+   ]
+  },
+  {
+   "number": 9768,
+   "title": "[Bug] macOS 桌面窗口无法通过拖动顶栏移动（0.27.2 和 0.27.3）",
+   "url": "https://github.com/nexu-io/open-design/issues/9768",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-03T09:04:06Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.anthropic.com/en/docs/claude-code/skills) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/9768",
+    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
+    "https://docs.anthropic.com/en/docs/claude-code/skills"
+   ]
+  },
+  {
+   "number": 9770,
+   "title": "[Bug]: Extremely slow PPT generation with Codex (GPT-6 Astra High) — no meaningful progress after 60 minutes",
+   "url": "https://github.com/nexu-io/open-design/issues/9770",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-03T10:17:37Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #6804 by @colvin777 is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/6804"
+   ]
+  },
+  {
+   "number": 9772,
+   "title": "[Bug]: Writing to a file whose name contains a space creates a hyphenated copy instead of updating the file",
+   "url": "https://github.com/nexu-io/open-design/issues/9772",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-03T15:24:11Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #9774 by @thomhurst is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9774"
+   ]
+  },
+  {
+   "number": 9775,
+   "title": "[Bug]: get_artifact silently returns the default page when given an unknown argument",
+   "url": "https://github.com/nexu-io/open-design/issues/9775",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-03T15:50:34Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #9782 by @thomhurst is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9782"
+   ]
+  },
+  {
+   "number": 9777,
+   "title": "Add pagination and a paths-only response to MCP list_files",
+   "url": "https://github.com/nexu-io/open-design/issues/9777",
+   "labels": [
+    "help wanted",
+    "feature",
+    "type/feature"
+   ],
+   "updatedAt": "2026-12-03T15:47:20Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.anthropic.com/en/docs/claude-code/skills) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/9777",
+    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
+    "https://docs.anthropic.com/en/docs/claude-code/skills"
+   ]
+  },
+  {
+   "number": 9778,
+   "title": "Offer a hard text-byte budget for MCP get_artifact, including the entry file",
+   "url": "https://github.com/nexu-io/open-design/issues/9778",
+   "labels": [
+    "help wanted",
+    "feature"
+   ],
+   "updatedAt": "2026-12-03T17:47:02Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #9783 by @Boulea7 is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9783"
+   ]
+  },
+  {
+   "number": 9780,
+   "title": "[Bug]: Newly created project ID fails to resolve for five seconds on the same MCP connection",
+   "url": "https://github.com/nexu-io/open-design/issues/9780",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-03T15:55:26Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #9781 by @thomhurst is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9781"
    ]
   }
  ]

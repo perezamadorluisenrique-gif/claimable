@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 133933,
  "description": "LLM inference in C/C++",
- "visitedAt": "2026-11-26T09:33:55.196Z",
+ "visitedAt": "2026-12-03T18:14:24.608Z",
  "issues": [
   {
    "number": 231,
@@ -171,10 +171,10 @@
     "good first issue",
     "breaking change"
    ],
-   "updatedAt": "2026-04-27T04:11:04Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
+   "updatedAt": "2026-12-01T04:51:24Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "reservations",
-   "reason": "PR #540 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
+   "reason": "PR #540 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
    "evidence": [
     "https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/huggingface/huggingface.js/pull/540",
@@ -182,8 +182,7 @@
     "https://github.com/ggml-org/llama.cpp/issues/3957#issuecomment-4144152294",
     "https://github.com/ggml-org/llama.cpp/issues/3957",
     "https://github.com/ggml-org/llama.cpp/blob/HEAD/README.md",
-    "https://github.com/ggml-org/llama.cpp/wiki/Modules",
-    "https://github.com/ggml-org/llama.cpp/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/ggml-org/llama.cpp/wiki/Modules"
    ]
   },
   {
@@ -585,8 +584,8 @@
     "enhancement",
     "good first issue"
    ],
-   "updatedAt": "2026-11-15T16:48:47Z",
-   "checkedAt": "2026-11-19T03:33:09.404Z",
+   "updatedAt": "2026-11-28T08:51:53Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
    "reason": "PR #819 by @loci-dev is already open against this issue",
    "evidence": [

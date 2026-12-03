@@ -4,7 +4,7 @@
  "language": "C#",
  "stars": 20771,
  "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.",
- "visitedAt": "2026-11-30T11:40:57.284Z",
+ "visitedAt": "2026-12-03T18:14:24.608Z",
  "issues": [
   {
    "number": 410,
@@ -477,6 +477,25 @@
    ]
   },
   {
+   "number": 38705,
+   "title": "Editorconfig naming convention for tuple element names",
+   "url": "https://github.com/dotnet/roslyn/issues/38705",
+   "labels": [
+    "help wanted",
+    "Area-IDE",
+    "Concept-Continuous Improvement"
+   ],
+   "updatedAt": "2026-12-01T04:06:18Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #86672 by @tmat is already open against this issue",
+   "evidence": [
+    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/dotnet/roslyn/pull/86672",
+    "https://github.com/godotengine/godot/pull/88570"
+   ]
+  },
+  {
    "number": 39615,
    "title": "CodeLens References not shown",
    "url": "https://github.com/dotnet/roslyn/issues/39615",
@@ -495,25 +514,6 @@
    "evidence": [
     "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/dotnet/roslyn/issues/39615"
-   ]
-  },
-  {
-   "number": 42018,
-   "title": "'ref var' incorrectly infers a nullable type",
-   "url": "https://github.com/dotnet/roslyn/issues/42018",
-   "labels": [
-    "help wanted",
-    "Area-Compilers",
-    "Feature - Nullable Reference Types",
-    "Regression"
-   ],
-   "updatedAt": "2026-11-15T11:20:14Z",
-   "checkedAt": "2026-11-16T02:46:09.212Z",
-   "verdict": "discard",
-   "reason": "PR #86478 by @Aykuttonpc is already open against this issue",
-   "evidence": [
-    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/roslyn/pull/86478"
    ]
   },
   {
@@ -879,6 +879,25 @@
    ]
   },
   {
+   "number": 63644,
+   "title": "Refactoring Suggestion: Change Signature for Type Parameters",
+   "url": "https://github.com/dotnet/roslyn/issues/63644",
+   "labels": [
+    "help wanted",
+    "Area-IDE"
+   ],
+   "updatedAt": "2025-11-14T17:06:00Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/dotnet/roslyn/issues/63644",
+    "https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model",
+    "https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
    "number": 64314,
    "title": "Inadequate diagnostics around defining custom async method builders.",
    "url": "https://github.com/dotnet/roslyn/issues/64314",
@@ -1072,6 +1091,25 @@
    ]
   },
   {
+   "number": 71930,
+   "title": "C# Text Editor: Options to sort fields, properties and methods",
+   "url": "https://github.com/dotnet/roslyn/issues/71930",
+   "labels": [
+    "help wanted",
+    "Area-IDE"
+   ],
+   "updatedAt": "2025-11-14T17:06:03Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "reservations",
+   "reason": "open 35 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
+   "evidence": [
+    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/dotnet/roslyn/issues/71930",
+    "https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model",
+    "https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
    "number": 72008,
    "title": "There are some unnecessary defensive copies for deconstructors and foreach with explicit implementation",
    "url": "https://github.com/dotnet/roslyn/issues/72008",
@@ -1109,24 +1147,6 @@
     "https://github.com/dotnet/roslyn/issues/72044",
     "https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model",
     "https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 72861,
-   "title": "SyntaxToken.GetNextToken is very slow for long Child/Token lists - which causes SyntaxNormalizer to be slow as well",
-   "url": "https://github.com/dotnet/roslyn/issues/72861",
-   "labels": [
-    "Bug",
-    "help wanted",
-    "Area-Compilers"
-   ],
-   "updatedAt": "2026-11-09T18:14:03Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
-   "verdict": "discard",
-   "reason": "PR #86352 by @X6M-Work is already open against this issue",
-   "evidence": [
-    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/roslyn/pull/86352"
    ]
   },
   {
@@ -1450,15 +1470,13 @@
     "help wanted",
     "Area-IDE"
    ],
-   "updatedAt": "2025-12-15T19:04:43Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-03T06:33:46Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #86702 by @Labu1 is already open against this issue",
    "evidence": [
     "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/roslyn/issues/80875",
-    "https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model",
-    "https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/dotnet/roslyn/pull/86702"
    ]
   },
   {
@@ -1593,26 +1611,6 @@
    ]
   },
   {
-   "number": 81743,
-   "title": "CS0219 not working for non-primitive types",
-   "url": "https://github.com/dotnet/roslyn/issues/81743",
-   "labels": [
-    "help wanted",
-    "Area-Compilers",
-    "Concept-Diagnostic Clarity"
-   ],
-   "updatedAt": "2026-02-24T21:44:59Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/roslyn/issues/81743",
-    "https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model",
-    "https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 82173,
    "title": "Honor BuildInParallel",
    "url": "https://github.com/dotnet/roslyn/issues/82173",
@@ -1735,14 +1733,14 @@
     "Area-Compilers",
     "Feature - Nullable Reference Types"
    ],
-   "updatedAt": "2026-03-26T10:27:36Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-12-03T15:32:29Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
-   "reason": "PR #83057 by @sabaka-chabaka is already open against this issue",
+   "reason": "already assigned to @RikkiGibson",
    "evidence": [
     "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/roslyn/pull/83057",
-    "https://github.com/dotnet/runtime/pull/125352"
+    "https://github.com/dotnet/runtime/pull/125352",
+    "https://github.com/dotnet/roslyn/issues/82919"
    ]
   },
   {
@@ -1943,10 +1941,10 @@
     "Test-Gap",
     "Feature - Collection Expressions"
    ],
-   "updatedAt": "2026-11-27T12:01:37Z",
-   "checkedAt": "2026-11-27T21:59:34.271Z",
+   "updatedAt": "2026-12-02T20:05:40Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
-   "reason": "@sabaka-chabaka claimed it 2 days ago",
+   "reason": "@sabaka-chabaka claimed it 8 days ago",
    "evidence": [
     "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/dotnet/roslyn/issues/86509#issuecomment-7173666173"

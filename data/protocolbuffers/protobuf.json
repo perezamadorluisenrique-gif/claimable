@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 72162,
  "description": "Protocol Buffers - Google's data interchange format",
- "visitedAt": "2026-11-30T11:40:57.284Z",
+ "visitedAt": "2026-12-03T18:14:24.608Z",
  "issues": [
   {
    "number": 985,
@@ -1087,6 +1087,25 @@
    "evidence": [
     "https://github.com/protocolbuffers/protobuf/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/protocolbuffers/protobuf/pull/31700"
+   ]
+  },
+  {
+   "number": 31654,
+   "title": "Python: allow building the sdist without the upb C extension (pure-Python only)",
+   "url": "https://github.com/protocolbuffers/protobuf/issues/31654",
+   "labels": [
+    "help wanted",
+    "python",
+    "packaging & distribution",
+    "untriaged",
+    "feature request"
+   ],
+   "updatedAt": "2026-12-02T10:12:26Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/protocolbuffers/protobuf/pulls?q=is%3Apr+is%3Aclosed"
    ]
   }
  ]

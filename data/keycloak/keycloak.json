@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-02T16:11:44.132Z",
+ "visitedAt": "2026-12-03T18:14:24.608Z",
  "issues": [
   {
    "number": 9769,
@@ -210,6 +210,28 @@
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54632",
     "https://github.com/keycloak/keycloak/pull/26539"
+   ]
+  },
+  {
+   "number": 26851,
+   "title": "OpenAPI: API endpoints for client/{id}/authz/resource-server/policy/ are undocumented",
+   "url": "https://github.com/keycloak/keycloak/issues/26851",
+   "labels": [
+    "area/authorization-services",
+    "kind/bug",
+    "area/admin/api",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-03T14:37:39Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #26867 by @999eagle is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/26867"
    ]
   },
   {
@@ -820,28 +842,6 @@
    ]
   },
   {
-   "number": 49205,
-   "title": "Token Exchange fails if another provider is disabled",
-   "url": "https://github.com/keycloak/keycloak/issues/49205",
-   "labels": [
-    "kind/bug",
-    "area/token-exchange",
-    "help wanted",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-08T16:26:08Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53756 by @ybai08 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53756"
-   ]
-  },
-  {
    "number": 49552,
    "title": "Remove usage of AsyncResponse from SamlService",
    "url": "https://github.com/keycloak/keycloak/issues/49552",
@@ -1324,28 +1324,6 @@
    ]
   },
   {
-   "number": 53249,
-   "title": "Brute force failure counter is not reset on successful SAML (IdP) login, causing users to be permanently locked out",
-   "url": "https://github.com/keycloak/keycloak/issues/53249",
-   "labels": [
-    "area/saml",
-    "kind/bug",
-    "help wanted",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-07T23:54:30Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53724 by @JBoogieman is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53724"
-   ]
-  },
-  {
    "number": 53270,
    "title": "notEmail password policy compares against the username during registration",
    "url": "https://github.com/keycloak/keycloak/issues/53270",
@@ -1474,28 +1452,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54314"
-   ]
-  },
-  {
-   "number": 53700,
-   "title": "Removing federated, disabled and read-only user from group fails with read-only error",
-   "url": "https://github.com/keycloak/keycloak/issues/53700",
-   "labels": [
-    "kind/bug",
-    "area/ldap",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-10-09T08:56:15Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53785 by @abhiyadav79 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53785"
    ]
   },
   {
@@ -2190,8 +2146,8 @@
     "area/organizations",
     "status/labeled-by-bot"
    ],
-   "updatedAt": "2026-11-13T19:58:25Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-12-03T08:32:27Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
    "reason": "PR #55135 by @Hakaou is already open against this issue",
    "evidence": [
@@ -2236,13 +2192,14 @@
     "priority/normal",
     "area/organizations"
    ],
-   "updatedAt": "2026-12-02T12:13:10Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-03T08:53:36Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
    "reason": "PR #55252 by @vivekksk is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55252"
+    "https://github.com/keycloak/keycloak/pull/55252",
+    "https://github.com/keycloak/keycloak/pull/55775"
    ]
   },
   {
@@ -2281,12 +2238,11 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-11-27T17:03:10Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "updatedAt": "2026-12-03T16:58:29Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
    "reason": "PR #55631 by @tkyjovsk is already open against this issue",
    "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55631",
     "https://github.com/keycloak/keycloak/pull/55635"
@@ -2356,6 +2312,51 @@
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55428"
+   ]
+  },
+  {
+   "number": 55452,
+   "title": "Creating an organization subgroup drops its description and attributes",
+   "url": "https://github.com/keycloak/keycloak/issues/55452",
+   "labels": [
+    "kind/bug",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "area/organizations",
+    "status/labeled-by-bot"
+   ],
+   "updatedAt": "2026-12-03T08:34:23Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #55453 by @vukkt is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/55453"
+   ]
+  },
+  {
+   "number": 55550,
+   "title": "Operator uses a compatibility Job Pod’s exit status without checking its owner UID",
+   "url": "https://github.com/keycloak/keycloak/issues/55550",
+   "labels": [
+    "kind/bug",
+    "help wanted",
+    "team/cloud-native",
+    "area/operator",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-03T13:16:39Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #55756 by @shawkins is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/55756"
    ]
   },
   {

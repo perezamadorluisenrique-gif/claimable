@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 105362,
  "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
- "visitedAt": "2026-11-26T09:33:55.196Z",
+ "visitedAt": "2026-12-03T18:14:24.608Z",
  "issues": [
   {
    "number": 351,
@@ -470,26 +470,6 @@
    ]
   },
   {
-   "number": 4359,
-   "title": "CreatePseudoConsole doesn't handle sockets correctly",
-   "url": "https://github.com/microsoft/terminal/issues/4359",
-   "labels": [
-    "Help Wanted",
-    "Product-Conpty",
-    "Issue-Bug",
-    "Priority-1",
-    "Area-Quality"
-   ],
-   "updatedAt": "2025-11-01T21:09:18Z",
-   "checkedAt": "2026-11-26T09:33:55.196Z",
-   "verdict": "discard",
-   "reason": "PR #16779 by @testforstephen is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/16779"
-   ]
-  },
-  {
    "number": 4717,
    "title": "Add title to split window",
    "url": "https://github.com/microsoft/terminal/issues/4717",
@@ -596,30 +576,6 @@
    ]
   },
   {
-   "number": 6654,
-   "title": "Bring \"Open in Windows Terminal\" for Right Click on Drive Letter",
-   "url": "https://github.com/microsoft/terminal/issues/6654",
-   "labels": [
-    "Help Wanted",
-    "Issue-Bug",
-    "Product-Terminal",
-    "Priority-2",
-    "Area-ShellExtension"
-   ],
-   "updatedAt": "2025-11-17T15:17:39Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "PR #9510 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/pull/9510",
-    "https://github.com/microsoft/terminal/issues/6654",
-    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
    "number": 6779,
    "title": "Support fonts and fonts attributes through inline escape sequences like mintty and vte52",
    "url": "https://github.com/microsoft/terminal/issues/6779",
@@ -694,39 +650,14 @@
     "Product-Terminal",
     "In-PR"
    ],
-   "updatedAt": "2026-11-24T19:37:42Z",
-   "checkedAt": "2026-11-26T09:33:55.196Z",
+   "updatedAt": "2026-12-03T16:49:48Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
    "reason": "PR #20014 by @carlos-zamora is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/pull/20014",
     "https://github.com/hpi-swa/smalltalkCI/pull/469"
-   ]
-  },
-  {
-   "number": 8264,
-   "title": "Doesn't detect pwsh installed in custom directory from Scoop",
-   "url": "https://github.com/microsoft/terminal/issues/8264",
-   "labels": [
-    "Help Wanted",
-    "Area-Settings",
-    "Product-Terminal",
-    "Issue-Task",
-    "In-PR",
-    "good first issue"
-   ],
-   "updatedAt": "2026-08-21T18:01:43Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @Adesh4477 177 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/8264#issuecomment-4485257761",
-    "https://github.com/microsoft/terminal/issues/8264",
-    "https://github.com/lukesampson/scoop/wiki/Quick-Start#installing-scoop-to-custom-directory",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -841,6 +772,28 @@
     "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
     "https://github.com/microsoft/terminal/blob/HEAD/README.md",
     "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
+   "number": 9600,
+   "title": "Epic: Battery Saver Mode",
+   "url": "https://github.com/microsoft/terminal/issues/9600",
+   "labels": [
+    "Help Wanted",
+    "Product-Terminal",
+    "In-PR",
+    "Area-Quality",
+    "Issue-Scenario"
+   ],
+   "updatedAt": "2026-12-03T01:24:38Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #21012 by @lhecker is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/pull/21012",
+    "https://github.com/microsoft/terminal/pull/21013",
+    "https://github.com/microsoft/terminal/pull/15923"
    ]
   },
   {
@@ -1215,6 +1168,29 @@
    ]
   },
   {
+   "number": 12576,
+   "title": "previous tab does not receive keyboard input after closing setting tab with middle mouse button",
+   "url": "https://github.com/microsoft/terminal/issues/12576",
+   "labels": [
+    "Help Wanted",
+    "Issue-Bug",
+    "Product-Terminal",
+    "Priority-3",
+    "Area-SettingsUI"
+   ],
+   "updatedAt": "2026-12-03T16:30:38Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/issues/12576",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
    "number": 12594,
    "title": "Quake Mode should remember its size",
    "url": "https://github.com/microsoft/terminal/issues/12594",
@@ -1234,6 +1210,30 @@
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/pull/19580",
     "https://github.com/alxdolphin/herminal/pull/1"
+   ]
+  },
+  {
+   "number": 12882,
+   "title": "Double tooltip when hovering cursor over \"Close\" window button",
+   "url": "https://github.com/microsoft/terminal/issues/12882",
+   "labels": [
+    "Help Wanted",
+    "Issue-Bug",
+    "Product-Terminal",
+    "In-PR",
+    "Priority-3",
+    "Area-Windowing"
+   ],
+   "updatedAt": "2026-11-27T08:24:23Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/issues/12882",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1303,28 +1303,6 @@
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/issues/3486"
-   ]
-  },
-  {
-   "number": 13217,
-   "title": "Show info message box when terminal is paused",
-   "url": "https://github.com/microsoft/terminal/issues/13217",
-   "labels": [
-    "Issue-Feature",
-    "Help Wanted",
-    "Area-TerminalControl",
-    "Product-Terminal"
-   ],
-   "updatedAt": "2025-11-07T20:35:58Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/13217",
-    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1439,6 +1417,48 @@
    ]
   },
   {
+   "number": 14479,
+   "title": "Corrupted last error after deprecated/unsupported API calls",
+   "url": "https://github.com/microsoft/terminal/issues/14479",
+   "labels": [
+    "Product-Conhost",
+    "Help Wanted",
+    "Area-Server",
+    "Issue-Bug",
+    "In-PR",
+    "Priority-3"
+   ],
+   "updatedAt": "2026-12-01T07:18:03Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #21000 by @dheerajc8073 is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/pull/21000"
+   ]
+  },
+  {
+   "number": 14575,
+   "title": "Support control sequences for title stacking",
+   "url": "https://github.com/microsoft/terminal/issues/14575",
+   "labels": [
+    "Product-Conhost",
+    "Help Wanted",
+    "Area-VT",
+    "Issue-Task",
+    "In-PR"
+   ],
+   "updatedAt": "2026-12-03T02:32:10Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #21015 by @darrellchee is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/pull/21015",
+    "https://github.com/ipython/ipython/pull/14480"
+   ]
+  },
+  {
    "number": 14687,
    "title": "wt new-tab open near current tab",
    "url": "https://github.com/microsoft/terminal/issues/14687",
@@ -1499,30 +1519,6 @@
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/issues/18122",
     "https://github.com/microsoft/terminal/issues/4637"
-   ]
-  },
-  {
-   "number": 14861,
-   "title": "start wt.exe with parameter fails in administrator mode",
-   "url": "https://github.com/microsoft/terminal/issues/14861",
-   "labels": [
-    "Help Wanted",
-    "Issue-Bug",
-    "Product-Terminal",
-    "Priority-2",
-    "Area-Commandline"
-   ],
-   "updatedAt": "2026-11-24T19:08:50Z",
-   "checkedAt": "2026-11-26T09:33:55.196Z",
-   "verdict": "reservations",
-   "reason": "PR #20939 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/pull/20939",
-    "https://github.com/microsoft/terminal/issues/14861",
-    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1593,6 +1589,47 @@
    ]
   },
   {
+   "number": 15390,
+   "title": "REP of SP characters produces incorrect results",
+   "url": "https://github.com/microsoft/terminal/issues/15390",
+   "labels": [
+    "Help Wanted",
+    "Area-Output",
+    "Issue-Bug",
+    "Product-Terminal",
+    "In-PR"
+   ],
+   "updatedAt": "2026-12-02T01:58:24Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #20999 by @darrellchee is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/pull/20999",
+    "https://github.com/microsoft/terminal/pull/15541"
+   ]
+  },
+  {
+   "number": 15726,
+   "title": "the Terminal's system menu (alt+space) doesn't have keyboard accelerators",
+   "url": "https://github.com/microsoft/terminal/issues/15726",
+   "labels": [
+    "Help Wanted",
+    "Issue-Bug",
+    "Product-Terminal",
+    "In-PR",
+    "Area-Windowing"
+   ],
+   "updatedAt": "2026-12-02T11:27:23Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #21007 by @KevinWiblin is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/pull/21007"
+   ]
+  },
+  {
    "number": 15763,
    "title": "window of a windows terminal is appending to the end of windows stack",
    "url": "https://github.com/microsoft/terminal/issues/15763",
@@ -1632,27 +1669,6 @@
     "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
     "https://github.com/microsoft/terminal/blob/HEAD/README.md",
     "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
-   "number": 16060,
-   "title": "Add a parameter for `--closeOnExit`",
-   "url": "https://github.com/microsoft/terminal/issues/16060",
-   "labels": [
-    "Help Wanted",
-    "Product-Terminal",
-    "Issue-Task",
-    "In-PR",
-    "Area-Commandline"
-   ],
-   "updatedAt": "2025-12-02T17:24:50Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "discard",
-   "reason": "already assigned to @htcfreek",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/16060",
-    "https://github.com/microsoft/terminal/issues/16060#issuecomment-1765129517"
    ]
   },
   {
@@ -1942,25 +1958,6 @@
    ]
   },
   {
-   "number": 19538,
-   "title": "Add 'new tab' menu item to window system menu when tab strip is hidden",
-   "url": "https://github.com/microsoft/terminal/issues/19538",
-   "labels": [
-    "Issue-Feature",
-    "Help Wanted",
-    "Area-UserInterface",
-    "Product-Terminal"
-   ],
-   "updatedAt": "2025-11-12T20:41:04Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "discard",
-   "reason": "PR #20034 by @etbala is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/pull/20034"
-   ]
-  },
-  {
    "number": 19555,
    "title": "Add support for includes in SSH profile generator",
    "url": "https://github.com/microsoft/terminal/issues/19555",
@@ -2003,27 +2000,6 @@
     "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
     "https://github.com/microsoft/terminal/blob/HEAD/README.md",
     "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
-   "number": 19625,
-   "title": "VT margins are meant to be tracked separately for each page",
-   "url": "https://github.com/microsoft/terminal/issues/19625",
-   "labels": [
-    "Product-Conhost",
-    "Help Wanted",
-    "Area-VT",
-    "Issue-Bug",
-    "Product-Terminal",
-    "Priority-2"
-   ],
-   "updatedAt": "2025-12-10T20:24:50Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "discard",
-   "reason": "PR #20523 by @maoyouaa is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/pull/20523"
    ]
   },
   {
@@ -2261,6 +2237,27 @@
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/pull/20563",
     "https://github.com/microsoft/terminal/pull/20564"
+   ]
+  },
+  {
+   "number": 20984,
+   "title": "Add an option to enable DirectWrite DWRITE_RENDERING_MODE_NATURAL_SYMMETRIC (2D anti-aliasing)",
+   "url": "https://github.com/microsoft/terminal/issues/20984",
+   "labels": [
+    "Help Wanted",
+    "Area-Rendering",
+    "Product-Terminal",
+    "Issue-Task"
+   ],
+   "updatedAt": "2026-11-30T16:40:55Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   }
  ]

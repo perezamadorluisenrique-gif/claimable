@@ -4,7 +4,7 @@
  "language": "Ruby",
  "stars": 13780,
  "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
- "visitedAt": "2026-11-29T19:17:45.827Z",
+ "visitedAt": "2026-12-03T18:14:24.608Z",
  "issues": [
   {
    "number": 3924,
@@ -13,8 +13,8 @@
    "labels": [
     "Help Wanted"
    ],
-   "updatedAt": "2026-11-09T16:34:04Z",
-   "checkedAt": "2026-11-13T08:02:18.780Z",
+   "updatedAt": "2026-12-01T12:55:34Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "reservations",
    "reason": "PR #3915 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+16 more)",
    "evidence": [
@@ -28,6 +28,23 @@
     "https://github.com/github-linguist/linguist/pull/3973",
     "https://github.com/leanprover/vscode-lean/pull/121",
     "https://github.com/github-linguist/linguist/pull/4546"
+   ]
+  },
+  {
+   "number": 4727,
+   "title": "Handlebars identified as Harbour",
+   "url": "https://github.com/github-linguist/linguist/issues/4727",
+   "labels": [
+    "Misidentified Language",
+    "Good First Issue"
+   ],
+   "updatedAt": "2022-11-24T12:00:57Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "PR #7064 by @lildude is already open against this issue",
+   "evidence": [
+    "https://github.com/github-linguist/linguist/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/github-linguist/linguist/pull/7064"
    ]
   },
   {
@@ -237,6 +254,25 @@
    "evidence": [
     "https://github.com/github-linguist/linguist/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/github-linguist/linguist/issues/6083",
+    "https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md",
+    "https://docs.github.com/github/site-policy/github-terms-of-service#6-contributions-under-repository-license"
+   ]
+  },
+  {
+   "number": 6136,
+   "title": "Add DuckyScript",
+   "url": "https://github.com/github-linguist/linguist/issues/6136",
+   "labels": [
+    "Add Language",
+    "Good First Issue"
+   ],
+   "updatedAt": "2022-10-25T18:58:54Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "reservations",
+   "reason": "open 50 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
+   "evidence": [
+    "https://github.com/github-linguist/linguist/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/github-linguist/linguist/issues/6136",
     "https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md",
     "https://docs.github.com/github/site-policy/github-terms-of-service#6-contributions-under-repository-license"
    ]
@@ -807,23 +843,6 @@
     "https://github.com/github-linguist/linguist/issues/6852",
     "https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md",
     "https://docs.github.com/github/site-policy/github-terms-of-service#6-contributions-under-repository-license"
-   ]
-  },
-  {
-   "number": 6857,
-   "title": "Add Skript",
-   "url": "https://github.com/github-linguist/linguist/issues/6857",
-   "labels": [
-    "Add Language",
-    "Good First Issue"
-   ],
-   "updatedAt": "2024-05-28T15:42:08Z",
-   "checkedAt": "2026-11-13T08:02:18.780Z",
-   "verdict": "discard",
-   "reason": "PR #8054 by @RohanDaCoder is already open against this issue",
-   "evidence": [
-    "https://github.com/github-linguist/linguist/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/github-linguist/linguist/pull/8054"
    ]
   },
   {
@@ -1832,23 +1851,6 @@
     "https://github.com/github-linguist/linguist/issues/7950",
     "https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md",
     "https://docs.github.com/github/site-policy/github-terms-of-service#6-contributions-under-repository-license"
-   ]
-  },
-  {
-   "number": 8013,
-   "title": "PL/I language support",
-   "url": "https://github.com/github-linguist/linguist/issues/8013",
-   "labels": [
-    "Add Language",
-    "Good First Issue"
-   ],
-   "updatedAt": "2026-06-10T18:40:05Z",
-   "checkedAt": "2026-11-13T08:02:18.780Z",
-   "verdict": "discard",
-   "reason": "PR #8249 by @Portll is already open against this issue",
-   "evidence": [
-    "https://github.com/github-linguist/linguist/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/github-linguist/linguist/pull/8249"
    ]
   },
   {

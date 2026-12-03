@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 40559,
  "description": "A libre lightweight streaming front-end for Android.",
- "visitedAt": "2026-11-30T11:40:57.284Z",
+ "visitedAt": "2026-12-03T18:14:24.608Z",
  "issues": [
   {
    "number": 105,
@@ -721,24 +721,6 @@
     "https://github.com/TeamNewPipe/NewPipe/issues/6665",
     "https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe",
     "https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 6747,
-   "title": "The text cuts off in chapters view in landscape mode",
-   "url": "https://github.com/TeamNewPipe/NewPipe/issues/6747",
-   "labels": [
-    "bug",
-    "good first issue",
-    "GUI"
-   ],
-   "updatedAt": "2026-11-24T23:41:05Z",
-   "checkedAt": "2026-11-25T15:39:28.337Z",
-   "verdict": "discard",
-   "reason": "PR #13979 by @singulardot is already open against this issue",
-   "evidence": [
-    "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/TeamNewPipe/NewPipe/pull/13979"
    ]
   },
   {
@@ -1821,6 +1803,27 @@
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/TeamNewPipe/NewPipe/issues/14065",
     "https://github.com/TeamNewPipe/NewPipe/issues/14065#issuecomment-7099719481"
+   ]
+  },
+  {
+   "number": 14090,
+   "title": "[YouTube] double (Auto-generated) on Subtitles Unnecessarily",
+   "url": "https://github.com/TeamNewPipe/NewPipe/issues/14090",
+   "labels": [
+    "bug",
+    "YouTube",
+    "good first issue",
+    "subtitles"
+   ],
+   "updatedAt": "2026-12-02T04:17:57Z",
+   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/TeamNewPipe/NewPipe/issues/14090",
+    "https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe",
+    "https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   }
  ]
