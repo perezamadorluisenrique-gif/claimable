@@ -4,7 +4,7 @@
  "language": "JavaScript",
  "stars": 52411,
  "description": "Prettier is an opinionated code formatter.",
- "visitedAt": "2026-12-01T02:14:09.053Z",
+ "visitedAt": "2026-12-04T09:43:53.415Z",
  "issues": [
   {
    "number": 265,
@@ -239,8 +239,8 @@
     "help wanted",
     "area:ignore"
    ],
-   "updatedAt": "2026-09-19T18:45:32Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-01T22:20:19Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "discard",
    "reason": "PR #8926 by @chaitan94 is already open against this issue",
    "evidence": [
@@ -813,21 +813,20 @@
    ]
   },
   {
-   "number": 20513,
-   "title": "[css] space seperated <url-modifier> within url() gets collapsed.",
-   "url": "https://github.com/prettier/prettier/issues/20513",
+   "number": 20608,
+   "title": "Markdown: reference definition labels are decoded, breaking the link (regression in 3.9.0)",
+   "url": "https://github.com/prettier/prettier/issues/20608",
    "labels": [
     "help wanted",
-    "lang:css/scss/less"
+    "lang:markdown"
    ],
-   "updatedAt": "2026-11-26T14:26:43Z",
-   "checkedAt": "2026-11-27T21:59:34.271Z",
+   "updatedAt": "2026-12-03T08:10:16Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "discard",
-   "reason": "PR #20514 by @xixi-box is already open against this issue",
+   "reason": "PR #20609 by @yuyongyan29-dev is already open against this issue",
    "evidence": [
     "https://github.com/prettier/prettier/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/prettier/prettier/pull/20514",
-    "https://github.com/prettier/prettier/pull/20622"
+    "https://github.com/prettier/prettier/pull/20609"
    ]
   }
  ]

@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-01T02:14:09.053Z",
+ "visitedAt": "2026-12-04T09:43:53.415Z",
  "issues": [
   {
    "number": 7175,
@@ -16,22 +16,6 @@
    ],
    "updatedAt": "2026-11-12T08:29:39Z",
    "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 7921,
-   "title": "cmd/compile, bytes: bootstrap array causes bytes.Buffer to always be heap-allocated",
-   "url": "https://github.com/golang/go/issues/7921",
-   "labels": [
-    "help wanted",
-    "NeedsFix"
-   ],
-   "updatedAt": "2026-09-17T03:13:17Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -247,23 +231,6 @@
    ]
   },
   {
-   "number": 31369,
-   "title": "x/crypto/ssh: implement zlib@openssh.com compression",
-   "url": "https://github.com/golang/go/issues/31369",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "FeatureRequest"
-   ],
-   "updatedAt": "2026-09-15T08:41:54Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 31514,
    "title": "compress/flate: implement partial flush",
    "url": "https://github.com/golang/go/issues/31514",
@@ -383,6 +350,23 @@
    ]
   },
   {
+   "number": 36285,
+   "title": "crypto/tls: improve server-side (lack of) renegotiation docs and error message",
+   "url": "https://github.com/golang/go/issues/36285",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-01T11:29:21Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 36801,
    "title": "x/review/git-codereview: skip tests that require \"gofmt\" binary when it's not available",
    "url": "https://github.com/golang/go/issues/36801",
@@ -436,17 +420,67 @@
    ]
   },
   {
-   "number": 45395,
-   "title": "doc: explain when to use -ldflags=-extar when cross-compiling",
-   "url": "https://github.com/golang/go/issues/45395",
+   "number": 39627,
+   "title": "x/pkgsite: support launchpad.net in source.ModuleInfo",
+   "url": "https://github.com/golang/go/issues/39627",
+   "labels": [
+    "help wanted",
+    "NeedsFix",
+    "pkgsite"
+   ],
+   "updatedAt": "2026-12-02T23:54:09Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 40329,
+   "title": "regexp: Expand rules are confusing",
+   "url": "https://github.com/golang/go/issues/40329",
    "labels": [
     "Documentation",
     "help wanted",
-    "NeedsFix",
-    "cgo"
+    "NeedsFix"
    ],
-   "updatedAt": "2026-09-20T22:15:24Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-03T09:21:39Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 42239,
+   "title": "testing: document -test.benchmem and ReportAllocs output format",
+   "url": "https://github.com/golang/go/issues/42239",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-04T09:00:33Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 44508,
+   "title": "cmd/internal/moddeps: confusing error message when difference is due to a \"replace\" directive",
+   "url": "https://github.com/golang/go/issues/44508",
+   "labels": [
+    "Testing",
+    "help wanted",
+    "NeedsInvestigation"
+   ],
+   "updatedAt": "2026-12-01T11:54:32Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -547,6 +581,22 @@
    ]
   },
   {
+   "number": 53858,
+   "title": "net/textproto: swallows errors returned by underlying reader",
+   "url": "https://github.com/golang/go/issues/53858",
+   "labels": [
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-01T07:09:43Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 53914,
    "title": "go/types: improve documentation on `*types.Named` identity",
    "url": "https://github.com/golang/go/issues/53914",
@@ -581,6 +631,22 @@
    ]
   },
   {
+   "number": 56392,
+   "title": "time: Parsing of GMT+XX offsets is broken",
+   "url": "https://github.com/golang/go/issues/56392",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation"
+   ],
+   "updatedAt": "2026-12-01T11:54:31Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 56574,
    "title": "cmd/pprof: TestDisasm failures",
    "url": "https://github.com/golang/go/issues/56574",
@@ -591,42 +657,6 @@
     "compiler/runtime"
    ],
    "updatedAt": "2026-11-02T21:18:31Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 56853,
-   "title": "cmd/cgo: cgo \"//export\" usage missing crucial info",
-   "url": "https://github.com/golang/go/issues/56853",
-   "labels": [
-    "Documentation",
-    "help wanted",
-    "NeedsFix",
-    "cgo"
-   ],
-   "updatedAt": "2026-09-15T09:24:53Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 57663,
-   "title": "net: “Name Resolution” documentation does not describe default behavior on Windows",
-   "url": "https://github.com/golang/go/issues/57663",
-   "labels": [
-    "Documentation",
-    "help wanted",
-    "OS-Windows",
-    "NeedsFix"
-   ],
-   "updatedAt": "2026-09-20T08:53:46Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
@@ -812,23 +842,6 @@
    ]
   },
   {
-   "number": 64535,
-   "title": "cmd/link: test timeouts",
-   "url": "https://github.com/golang/go/issues/64535",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation",
-    "compiler/runtime"
-   ],
-   "updatedAt": "2026-09-13T19:56:57Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 66715,
    "title": "x/pkgsite: missing transparency in gopher plane image",
    "url": "https://github.com/golang/go/issues/66715",
@@ -990,24 +1003,6 @@
    ]
   },
   {
-   "number": 70975,
-   "title": "x/tools/gopls: report if accepting a completion item will result in auto-import",
-   "url": "https://github.com/golang/go/issues/70975",
-   "labels": [
-    "help wanted",
-    "FeatureRequest",
-    "gopls",
-    "Tools"
-   ],
-   "updatedAt": "2026-09-14T15:12:27Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 72138,
    "title": "runtime:cpu1: TestPreemptionAfterSyscall/10µs failures",
    "url": "https://github.com/golang/go/issues/72138",
@@ -1154,24 +1149,6 @@
    ]
   },
   {
-   "number": 74759,
-   "title": "x/tools/gopls: improve documentation for working with template files",
-   "url": "https://github.com/golang/go/issues/74759",
-   "labels": [
-    "Documentation",
-    "help wanted",
-    "gopls",
-    "Tools"
-   ],
-   "updatedAt": "2026-11-02T06:28:39Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 75441,
    "title": "runtime, cmd/compile: increase tmpStringBufSize",
    "url": "https://github.com/golang/go/issues/75441",
@@ -1285,12 +1262,13 @@
    "url": "https://github.com/golang/go/issues/77212",
    "labels": [
     "help wanted",
+    "NeedsDecision",
     "FeatureRequest",
     "gopls",
     "Tools"
    ],
-   "updatedAt": "2026-11-21T19:01:08Z",
-   "checkedAt": "2026-11-22T21:48:48.472Z",
+   "updatedAt": "2026-12-01T21:56:25Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1428,8 +1406,8 @@
     "help wanted",
     "NeedsInvestigation"
    ],
-   "updatedAt": "2026-09-18T13:46:23Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-02T02:49:04Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1756,6 +1734,24 @@
    ],
    "updatedAt": "2026-11-20T21:52:28Z",
    "checkedAt": "2026-11-21T18:00:03.889Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83614,
+   "title": "x/tools/gopls: hover: show compile-time interface asserts",
+   "url": "https://github.com/golang/go/issues/83614",
+   "labels": [
+    "help wanted",
+    "FeatureRequest",
+    "gopls",
+    "Tools"
+   ],
+   "updatedAt": "2026-12-03T19:13:33Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 86093,
  "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
- "visitedAt": "2026-12-01T02:14:09.053Z",
+ "visitedAt": "2026-12-04T09:43:53.415Z",
  "issues": [
   {
    "number": 294,
@@ -555,10 +555,10 @@
     "priority:low",
     "area:cli"
    ],
-   "updatedAt": "2026-11-01T12:35:26Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-12-01T13:11:58Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "reservations",
-   "reason": "only 22% of recently closed PRs were merged — most contributions get rejected or abandoned here",
+   "reason": "only 28% of recently closed PRs were merged — most contributions get rejected or abandoned here",
    "evidence": [
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
@@ -631,27 +631,6 @@
     "https://github.com/rtk-ai/rtk/issues/1994",
     "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
-   ]
-  },
-  {
-   "number": 2136,
-   "title": "Feature Request: Support for Grok Build CLI",
-   "url": "https://github.com/rtk-ai/rtk/issues/2136",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "priority:low",
-    "area:cli",
-    "needs-info"
-   ],
-   "updatedAt": "2026-09-24T02:47:20Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #4074 by @jamescazzetta is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/4074"
    ]
   },
   {
@@ -764,6 +743,26 @@
     "https://github.com/rtk-ai/rtk/issues/2385#issuecomment-4682485532",
     "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
+   ]
+  },
+  {
+   "number": 2420,
+   "title": "rtk test shows only the last 5 output lines (not failures) for unrecognized runners",
+   "url": "https://github.com/rtk-ai/rtk/issues/2420",
+   "labels": [
+    "bug",
+    "help wanted",
+    "priority:high",
+    "area:cli"
+   ],
+   "updatedAt": "2026-12-03T12:40:48Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "verdict": "discard",
+   "reason": "PR #2683 by @guyoron1 is already open against this issue",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/pull/2683"
    ]
   },
   {
@@ -4072,16 +4071,14 @@
     "area:cli",
     "priority:medium"
    ],
-   "updatedAt": "2026-11-09T01:44:41Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "reservations",
-   "reason": "only 22% of recently closed PRs were merged — most contributions get rejected or abandoned here",
+   "updatedAt": "2026-12-01T03:01:01Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "verdict": "discard",
+   "reason": "PR #5372 by @ZYZ666-RGB is already open against this issue",
    "evidence": [
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/issues/5049",
-    "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
+    "https://github.com/rtk-ai/rtk/pull/5372"
    ]
   },
   {
@@ -4176,14 +4173,15 @@
     "area:cli",
     "priority:medium"
    ],
-   "updatedAt": "2026-11-16T00:41:25Z",
-   "checkedAt": "2026-11-16T02:46:09.212Z",
+   "updatedAt": "2026-12-01T08:30:03Z",
+   "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "discard",
-   "reason": "PR #4850 by @TechWizard9999 is already open against this issue",
+   "reason": "PR #5371 by @ZYZ666-RGB is already open against this issue",
    "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/4850",
-    "https://github.com/rtk-ai/rtk/pull/5125"
+    "https://github.com/rtk-ai/rtk/pull/5371",
+    "https://github.com/rtk-ai/rtk/pull/4850"
    ]
   },
   {
