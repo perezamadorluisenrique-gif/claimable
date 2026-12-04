@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 105362,
  "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
- "visitedAt": "2026-12-03T18:14:24.608Z",
+ "visitedAt": "2026-12-04T19:08:37.156Z",
  "issues": [
   {
    "number": 351,
@@ -556,26 +556,6 @@
    ]
   },
   {
-   "number": 6056,
-   "title": "Cannot scroll buffer in Terminal with inbox telnet client",
-   "url": "https://github.com/microsoft/terminal/issues/6056",
-   "labels": [
-    "Help Wanted",
-    "Product-Conpty",
-    "Area-Output",
-    "Issue-Bug",
-    "Priority-2"
-   ],
-   "updatedAt": "2025-12-15T14:33:33Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "discard",
-   "reason": "PR #13392 by @DHowett is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/13392"
-   ]
-  },
-  {
    "number": 6779,
    "title": "Support fonts and fonts attributes through inline escape sequences like mintty and vte52",
    "url": "https://github.com/microsoft/terminal/issues/6779",
@@ -1026,6 +1006,27 @@
    ]
   },
   {
+   "number": 11608,
+   "title": "The info bar shows up on nonzero exit codes even with ` \"closeOnExit\": \"always\"`",
+   "url": "https://github.com/microsoft/terminal/issues/11608",
+   "labels": [
+    "Help Wanted",
+    "Issue-Bug",
+    "Area-UserInterface",
+    "Product-Terminal",
+    "In-PR",
+    "Priority-2"
+   ],
+   "updatedAt": "2026-12-04T14:23:27Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "verdict": "discard",
+   "reason": "PR #21023 by @KevinWiblin is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/pull/21023"
+   ]
+  },
+  {
    "number": 11630,
    "title": "Allow search by Name in the Actions dialog.",
    "url": "https://github.com/microsoft/terminal/issues/11630",
@@ -1350,6 +1351,29 @@
    ]
   },
   {
+   "number": 13731,
+   "title": "Drop down menu of Settings->Startup->Default profile doesn't close with mouse click",
+   "url": "https://github.com/microsoft/terminal/issues/13731",
+   "labels": [
+    "Help Wanted",
+    "Issue-Bug",
+    "Product-Terminal",
+    "Priority-3",
+    "Area-SettingsUI"
+   ],
+   "updatedAt": "2026-12-03T18:21:31Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/issues/13731",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
    "number": 13792,
    "title": "Send different key codes for `Tab` and `Ctrl+I` (READ: support `modifyOtherKeys`)",
    "url": "https://github.com/microsoft/terminal/issues/13792",
@@ -1607,26 +1631,6 @@
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/pull/20999",
     "https://github.com/microsoft/terminal/pull/15541"
-   ]
-  },
-  {
-   "number": 15726,
-   "title": "the Terminal's system menu (alt+space) doesn't have keyboard accelerators",
-   "url": "https://github.com/microsoft/terminal/issues/15726",
-   "labels": [
-    "Help Wanted",
-    "Issue-Bug",
-    "Product-Terminal",
-    "In-PR",
-    "Area-Windowing"
-   ],
-   "updatedAt": "2026-12-02T11:27:23Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #21007 by @KevinWiblin is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/pull/21007"
    ]
   },
   {

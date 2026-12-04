@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 40559,
  "description": "A libre lightweight streaming front-end for Android.",
- "visitedAt": "2026-12-03T18:14:24.608Z",
+ "visitedAt": "2026-12-04T19:08:37.156Z",
  "issues": [
   {
    "number": 105,
@@ -1738,8 +1738,8 @@
     "player",
     "UX"
    ],
-   "updatedAt": "2026-11-26T14:33:25Z",
-   "checkedAt": "2026-11-26T19:39:38.522Z",
+   "updatedAt": "2026-12-04T12:24:44Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
    "verdict": "discard",
    "reason": "already assigned to @sakshichitnis27",
    "evidence": [
@@ -1803,27 +1803,6 @@
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/TeamNewPipe/NewPipe/issues/14065",
     "https://github.com/TeamNewPipe/NewPipe/issues/14065#issuecomment-7099719481"
-   ]
-  },
-  {
-   "number": 14090,
-   "title": "[YouTube] double (Auto-generated) on Subtitles Unnecessarily",
-   "url": "https://github.com/TeamNewPipe/NewPipe/issues/14090",
-   "labels": [
-    "bug",
-    "YouTube",
-    "good first issue",
-    "subtitles"
-   ],
-   "updatedAt": "2026-12-02T04:17:57Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/TeamNewPipe/NewPipe/issues/14090",
-    "https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe",
-    "https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   }
  ]

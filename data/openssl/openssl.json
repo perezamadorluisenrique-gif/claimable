@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-03T18:14:24.608Z",
+ "visitedAt": "2026-12-04T19:08:37.156Z",
  "issues": [
   {
    "number": 6709,
@@ -758,8 +758,8 @@
     "branch: 4.0",
     "branch: 4.1"
    ],
-   "updatedAt": "2026-12-02T15:30:10Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-04T17:32:17Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1073,8 +1073,8 @@
     "help wanted",
     "triaged: feature"
    ],
-   "updatedAt": "2026-12-02T15:00:07Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-03T19:26:04Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1320,31 +1320,15 @@
    ]
   },
   {
-   "number": 30791,
-   "title": "SSLv3 is no longer supported, but referenced in many public headers, api output and documentation",
-   "url": "https://github.com/openssl/openssl/issues/30791",
+   "number": 31553,
+   "title": "EC_GROUP_set_generator() accepts singular curves — no discriminant validation",
+   "url": "https://github.com/openssl/openssl/issues/31553",
    "labels": [
     "help wanted",
     "triaged: feature"
    ],
-   "updatedAt": "2026-11-30T15:03:32Z",
-   "checkedAt": "2026-12-01T02:14:09.053Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 30990,
-   "title": "Improve CMP client-side debugging: optional console cutput of CSR Contents",
-   "url": "https://github.com/openssl/openssl/issues/30990",
-   "labels": [
-    "help wanted",
-    "triaged: feature"
-   ],
-   "updatedAt": "2026-11-30T14:59:36Z",
-   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "updatedAt": "2026-12-04T18:08:24Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1509,6 +1493,27 @@
    ],
    "updatedAt": "2026-12-02T21:10:00Z",
    "checkedAt": "2026-12-03T18:14:24.608Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 33334,
+   "title": "pkcs7: eight pk7_lib.c functions dereference absent OPTIONAL content, crashing openssl smime -resign",
+   "url": "https://github.com/openssl/openssl/issues/33334",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 3.6",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-04T12:22:55Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

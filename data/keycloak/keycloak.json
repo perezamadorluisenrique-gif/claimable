@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-03T18:14:24.608Z",
+ "visitedAt": "2026-12-04T19:08:37.156Z",
  "issues": [
   {
    "number": 9769,
@@ -284,28 +284,6 @@
     "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
     "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
     "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 29782,
-   "title": "Provide Content Security Policy to prevent embedding of iframes on unauhorized origins",
-   "url": "https://github.com/keycloak/keycloak/issues/29782",
-   "labels": [
-    "area/oidc",
-    "priority/important",
-    "area/adapter/javascript",
-    "help wanted",
-    "team/core-authn",
-    "kind/weakness"
-   ],
-   "updatedAt": "2026-10-09T09:42:35Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #30759 by @oculos is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/30759",
-    "https://github.com/keycloak/keycloak/issues/16277"
    ]
   },
   {
@@ -638,27 +616,6 @@
     "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
     "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
     "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 42449,
-   "title": "`oidc-hardcoded-role-mapper` doesn't expand composite roles",
-   "url": "https://github.com/keycloak/keycloak/issues/42449",
-   "labels": [
-    "area/oidc",
-    "kind/enhancement",
-    "help wanted",
-    "team/core-clients",
-    "priority/low",
-    "status/auto-bump"
-   ],
-   "updatedAt": "2026-10-10T00:30:20Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53821 by @ybai08 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53821"
    ]
   },
   {
@@ -1212,6 +1169,28 @@
    ]
   },
   {
+   "number": 52578,
+   "title": "SecureRedirectUrisEnforcerExecutor enforces PostLogoutRedirectURIs only on CRUD operations",
+   "url": "https://github.com/keycloak/keycloak/issues/52578",
+   "labels": [
+    "area/oidc",
+    "kind/bug",
+    "help wanted",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-protocols"
+   ],
+   "updatedAt": "2026-12-04T11:56:59Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "verdict": "discard",
+   "reason": "PR #55704 by @Praiztl is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/55704"
+   ]
+  },
+  {
    "number": 52725,
    "title": "OTPFormAuthenticator succeeds with credential type 'otp', but the terminal LOGIN event does not retain it; WebAuthn does.",
    "url": "https://github.com/keycloak/keycloak/issues/52725",
@@ -1452,29 +1431,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54314"
-   ]
-  },
-  {
-   "number": 53744,
-   "title": "kc.sh build output is not reproducible",
-   "url": "https://github.com/keycloak/keycloak/issues/53744",
-   "labels": [
-    "kind/bug",
-    "area/dist/quarkus",
-    "help wanted",
-    "team/cloud-native",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump"
-   ],
-   "updatedAt": "2026-10-12T10:30:34Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53745 by @martinohansen is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53745",
-    "https://github.com/quarkusio/quarkus/pull/56948"
    ]
   },
   {
@@ -1795,6 +1751,28 @@
    ]
   },
   {
+   "number": 54444,
+   "title": "User Session Count Limiter (\"Terminate oldest session\") loses the Level of Authentication of the new session",
+   "url": "https://github.com/keycloak/keycloak/issues/54444",
+   "labels": [
+    "area/authentication",
+    "kind/bug",
+    "help wanted",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-authn"
+   ],
+   "updatedAt": "2026-12-04T16:00:01Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "verdict": "discard",
+   "reason": "PR #54841 by @Stella050408 is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/54841"
+   ]
+  },
+  {
    "number": 54481,
    "title": "Generate OTP - Non-localizable error message “Device already exists with the same name”",
    "url": "https://github.com/keycloak/keycloak/issues/54481",
@@ -1944,8 +1922,8 @@
     "priority/normal",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-11-30T10:06:33Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-04T11:52:23Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
    "verdict": "discard",
    "reason": "PR #55677 by @Praiztl is already open against this issue",
    "evidence": [
@@ -2043,6 +2021,50 @@
    ]
   },
   {
+   "number": 54943,
+   "title": "Passkey error on the first broker login re-authentication page drops the prefilled username and shows the registration link",
+   "url": "https://github.com/keycloak/keycloak/issues/54943",
+   "labels": [
+    "kind/bug",
+    "help wanted",
+    "area/authentication/webauthn",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-authn"
+   ],
+   "updatedAt": "2026-12-04T15:55:37Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "verdict": "discard",
+   "reason": "PR #55077 by @Yunaido is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/55077"
+   ]
+  },
+  {
+   "number": 54953,
+   "title": "When Keycloak generates a location for a HTTP 302 query parameter auth_session_id is not signed Base64 encoded",
+   "url": "https://github.com/keycloak/keycloak/issues/54953",
+   "labels": [
+    "area/authentication",
+    "kind/bug",
+    "help wanted",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-authn"
+   ],
+   "updatedAt": "2026-12-04T15:50:38Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "verdict": "discard",
+   "reason": "PR #55137 by @krishhgg is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/55137"
+   ]
+  },
+  {
    "number": 55023,
    "title": "persian language is missing font and styling",
    "url": "https://github.com/keycloak/keycloak/issues/55023",
@@ -2107,29 +2129,6 @@
     "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
     "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
     "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 55093,
-   "title": "Long IDP names do not wrap in Keycloak login buttons",
-   "url": "https://github.com/keycloak/keycloak/issues/55093",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "area/login/ui",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-authn",
-    "backport/26.8"
-   ],
-   "updatedAt": "2026-11-16T08:58:17Z",
-   "checkedAt": "2026-11-17T04:31:55.832Z",
-   "verdict": "discard",
-   "reason": "PR #55095 by @rawagner is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55095"
    ]
   },
   {
@@ -2395,13 +2394,13 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-01T14:32:41Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-04T12:45:05Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
    "verdict": "discard",
-   "reason": "already assigned to @martin-kanis",
+   "reason": "PR #55810 by @edewit is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/55695"
+    "https://github.com/keycloak/keycloak/pull/55810"
    ]
   }
  ]

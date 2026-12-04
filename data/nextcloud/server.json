@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-12-03T18:14:24.608Z",
+ "visitedAt": "2026-12-04T19:08:37.156Z",
  "issues": [
   {
    "number": 1127,
@@ -1914,13 +1914,35 @@
     "feature: caldav",
     "35-feedback"
    ],
-   "updatedAt": "2026-12-03T14:52:45Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "updatedAt": "2026-12-04T06:38:30Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
    "verdict": "discard",
    "reason": "PR #67557 by @susnux is already open against this issue",
    "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/issues/67557"
+   ]
+  },
+  {
+   "number": 65090,
+   "title": "[Bug]: F-34 Files: a cancelled directory fetch is logged as an error and can leave an error state behind",
+   "url": "https://github.com/nextcloud/server/issues/65090",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "35-feedback"
+   ],
+   "updatedAt": "2026-12-03T19:27:37Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "verdict": "discard",
+   "reason": "@H1lbert-kt claimed it yesterday",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/65090",
+    "https://github.com/nextcloud/server/issues/65090#issuecomment-7389730266"
    ]
   },
   {
@@ -1985,43 +2007,23 @@
    ]
   },
   {
-   "number": 67470,
-   "title": "The UI offers Teams when the Teams app is disabled: a \"Filter by team\" button in the contacts menu and \"Type names or teams\" in the sharing input",
-   "url": "https://github.com/nextcloud/server/issues/67470",
-   "labels": [
-    "good first issue",
-    "1. to develop",
-    "35-feedback"
-   ],
-   "updatedAt": "2026-12-03T12:49:07Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "3 paths named in the issue do not exist on `server`'s default branch — that is unlisted work: contactsmenu/teams, dist/core-main.js, dist/8891-8891.js (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/67470",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 67482,
-   "title": "Workflow engine uses the cached event list without checking its type",
-   "url": "https://github.com/nextcloud/server/issues/67482",
+   "number": 67307,
+   "title": "[Bug]: Group list search for group admins treats the query as a regular expression",
+   "url": "https://github.com/nextcloud/server/issues/67307",
    "labels": [
     "bug",
     "good first issue",
     "1. to develop",
-    "feature: workflows"
+    "feature: users and groups"
    ],
-   "updatedAt": "2026-12-03T12:49:29Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-04T06:59:20Z",
+   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "verdict": "discard",
+   "reason": "already assigned to @pringelmann",
    "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+    "https://github.com/nextcloud/server/issues/67307"
    ]
   },
   {
