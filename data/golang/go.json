@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-04T09:43:53.415Z",
+ "visitedAt": "2026-12-05T10:46:57.046Z",
  "issues": [
   {
    "number": 7175,
@@ -446,23 +446,6 @@
     "NeedsFix"
    ],
    "updatedAt": "2026-12-03T09:21:39Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 42239,
-   "title": "testing: document -test.benchmem and ReportAllocs output format",
-   "url": "https://github.com/golang/go/issues/42239",
-   "labels": [
-    "Documentation",
-    "help wanted",
-    "NeedsFix"
-   ],
-   "updatedAt": "2026-12-04T09:00:33Z",
    "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
@@ -1032,6 +1015,25 @@
    ],
    "updatedAt": "2026-10-20T08:34:01Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 73145,
+   "title": "cmd/compile: unnecessary bounds check when slicing after using `slices.Grow`",
+   "url": "https://github.com/golang/go/issues/73145",
+   "labels": [
+    "Performance",
+    "help wanted",
+    "NeedsInvestigation",
+    "compiler/runtime",
+    "BugReport"
+   ],
+   "updatedAt": "2026-12-04T20:18:28Z",
+   "checkedAt": "2026-12-05T10:46:57.046Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1750,8 +1752,8 @@
     "gopls",
     "Tools"
    ],
-   "updatedAt": "2026-12-03T19:13:33Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "updatedAt": "2026-12-04T19:52:07Z",
+   "checkedAt": "2026-12-05T10:46:57.046Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

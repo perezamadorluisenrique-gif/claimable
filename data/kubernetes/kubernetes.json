@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 128976,
  "description": "Production-Grade Container Scheduling and Management",
- "visitedAt": "2026-12-04T09:43:53.415Z",
+ "visitedAt": "2026-12-05T10:46:57.046Z",
  "issues": [
   {
    "number": 7961,
@@ -210,13 +210,17 @@
     "lifecycle/frozen",
     "needs-triage"
    ],
-   "updatedAt": "2026-12-04T08:14:59Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "already assigned to @aditya9515",
+   "updatedAt": "2026-12-04T14:14:38Z",
+   "checkedAt": "2026-12-05T10:46:57.046Z",
+   "verdict": "reservations",
+   "reason": "labelled `needs-triage` — scope may not be settled yet (+2 more)",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/kubernetes/kubernetes/issues/73986"
+    "https://github.com/kubernetes/kubernetes/issues/73986",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/README.md",
+    "https://docs.docker.com/engine",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -350,16 +354,19 @@
     "help wanted",
     "triage/accepted"
    ],
-   "updatedAt": "2026-12-04T07:41:52Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "already assigned to @aditya9515",
+   "updatedAt": "2026-12-04T14:14:40Z",
+   "checkedAt": "2026-12-05T10:46:57.046Z",
+   "verdict": "reservations",
+   "reason": "PR #3711 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/containerd/containerd/pull/3711",
     "https://github.com/containerd/containerd/pull/3753",
     "https://github.com/containerd/containerd/pull/3755",
-    "https://github.com/kubernetes/kubernetes/issues/82440"
+    "https://github.com/kubernetes/kubernetes/issues/82440",
+    "https://docs.docker.com/engine",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -374,15 +381,19 @@
     "lifecycle/frozen",
     "triage/accepted"
    ],
-   "updatedAt": "2026-12-04T08:16:30Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "already assigned to @aditya9515",
+   "updatedAt": "2026-12-04T14:14:42Z",
+   "checkedAt": "2026-12-05T10:46:57.046Z",
+   "verdict": "reservations",
+   "reason": "PR #2697 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/enhancements/pull/2697",
     "https://github.com/kubernetes/kubernetes/pull/107329",
-    "https://github.com/kubernetes/kubernetes/issues/83107"
+    "https://github.com/kubernetes/kubernetes/issues/83107",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/README.md",
+    "https://docs.docker.com/engine",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -429,28 +440,6 @@
     "https://github.com/kubernetes/test-infra/pull/23428",
     "https://github.com/kubernetes/kubernetes/issues/95086",
     "https://github.com/kubernetes/kubernetes/issues/95086#issuecomment-4698503122"
-   ]
-  },
-  {
-   "number": 95911,
-   "title": "When a new node joins the cluster - scheduler doesn't respect CSI volume limit",
-   "url": "https://github.com/kubernetes/kubernetes/issues/95911",
-   "labels": [
-    "kind/bug",
-    "sig/scheduling",
-    "sig/storage",
-    "sig/autoscaling",
-    "kind/feature",
-    "help wanted",
-    "needs-triage"
-   ],
-   "updatedAt": "2026-12-04T08:14:49Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "already assigned to @aditya9515",
-   "evidence": [
-    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/kubernetes/kubernetes/issues/95911"
    ]
   },
   {
@@ -542,14 +531,17 @@
     "lifecycle/frozen",
     "needs-triage"
    ],
-   "updatedAt": "2026-12-04T08:15:02Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "already assigned to @aditya9515",
+   "updatedAt": "2026-12-04T14:14:46Z",
+   "checkedAt": "2026-12-05T10:46:57.046Z",
+   "verdict": "reservations",
+   "reason": "labelled `needs-triage` — scope may not be settled yet (+3 more)",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/issues/103032",
-    "https://github.com/kubernetes/kubernetes/issues/103032#issuecomment-913085457"
+    "https://github.com/kubernetes/kubernetes/issues/103032#issuecomment-913085457",
+    "https://docs.docker.com/engine",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1072,6 +1064,26 @@
    ]
   },
   {
+   "number": 121432,
+   "title": "Cleanup: validation errors which are conditional on another field",
+   "url": "https://github.com/kubernetes/kubernetes/issues/121432",
+   "labels": [
+    "help wanted",
+    "sig/docs",
+    "sig/architecture",
+    "needs-triage"
+   ],
+   "updatedAt": "2025-06-25T19:05:56Z",
+   "checkedAt": "2026-12-05T10:46:57.046Z",
+   "verdict": "discard",
+   "reason": "already assigned to @kaslin",
+   "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/kubernetes/kubernetes/issues/121432",
+    "https://github.com/kubernetes/kubernetes/issues/121432#issuecomment-1944266748"
+   ]
+  },
+  {
    "number": 121641,
    "title": "CRD API can accept invalid spec that later the naming controller fails to reconcile",
    "url": "https://github.com/kubernetes/kubernetes/issues/121641",
@@ -1164,15 +1176,19 @@
     "help wanted",
     "triage/accepted"
    ],
-   "updatedAt": "2026-12-04T07:23:51Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "already assigned to @aditya9515",
+   "updatedAt": "2026-12-04T14:14:48Z",
+   "checkedAt": "2026-12-05T10:46:57.046Z",
+   "verdict": "reservations",
+   "reason": "PR #140803 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/140803",
+    "https://github.com/kubernetes/kubernetes/issues/125469#issuecomment-5676296308",
     "https://github.com/kubernetes/kubernetes/issues/125469",
-    "https://github.com/kubernetes/kubernetes/issues/125469#issuecomment-5676296308"
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/README.md",
+    "https://docs.docker.com/engine",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1208,13 +1224,17 @@
     "help wanted",
     "triage/accepted"
    ],
-   "updatedAt": "2026-12-04T08:16:40Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "already assigned to @aditya9515",
+   "updatedAt": "2026-12-04T14:14:50Z",
+   "checkedAt": "2026-12-05T10:46:57.046Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.docker.com/engine) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/kubernetes/kubernetes/issues/127264"
+    "https://github.com/kubernetes/kubernetes/issues/127264",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/README.md",
+    "https://docs.docker.com/engine",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/kubernetes/kubernetes/blob/HEAD/AGENTS.md"
    ]
   },
   {
