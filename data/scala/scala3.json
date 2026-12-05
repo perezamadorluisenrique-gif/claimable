@@ -4,7 +4,7 @@
  "language": "Scala",
  "stars": 6336,
  "description": "The Scala 3 compiler, also known as Dotty.",
- "visitedAt": "2026-11-28T13:03:40.896Z",
+ "visitedAt": "2026-12-05T19:17:14.962Z",
  "issues": [
   {
    "number": 1329,
@@ -151,23 +151,6 @@
    "evidence": [
     "https://github.com/scala/scala3/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/scala/scala3/issues/9715"
-   ]
-  },
-  {
-   "number": 9792,
-   "title": "compiletime ops could interpret non-literal arguments under algebraic laws",
-   "url": "https://github.com/scala/scala3/issues/9792",
-   "labels": [
-    "itype:bug",
-    "help wanted"
-   ],
-   "updatedAt": "2022-10-15T14:19:42Z",
-   "checkedAt": "2026-11-14T03:20:07.172Z",
-   "verdict": "discard",
-   "reason": "already assigned to @mbovel",
-   "evidence": [
-    "https://github.com/scala/scala3/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/scala/scala3/issues/9792"
    ]
   },
   {

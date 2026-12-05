@@ -4,7 +4,7 @@
  "language": "Shell",
  "stars": 27987,
  "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, determi",
- "visitedAt": "2026-12-02T16:11:44.132Z",
+ "visitedAt": "2026-12-05T19:17:14.962Z",
  "issues": [
   {
    "number": 371,
@@ -57,12 +57,14 @@
     "enhancement",
     "help wanted"
    ],
-   "updatedAt": "2026-11-21T08:01:42Z",
-   "checkedAt": "2026-11-22T06:54:40.718Z",
+   "updatedAt": "2026-12-05T15:28:27Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
    "verdict": "reservations",
-   "reason": "the files this issue points at total 45 KB (largest: SKILL.md 41 KB, perf-notes.md 4 KB) — whatever the difficulty label says, this is not a small change (+2 more)",
+   "reason": "PR #390 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
    "evidence": [
     "https://github.com/OthmanAdi/planning-with-files/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/OthmanAdi/planning-with-files/pull/390",
+    "https://github.com/OthmanAdi/planning-with-files/pull/401",
     "https://github.com/OthmanAdi/planning-with-files/issues/380",
     "https://github.com/OthmanAdi/planning-with-files/blob/HEAD/skills/planning-with-files/SKILL.md",
     "https://github.com/OthmanAdi/planning-with-files/blob/HEAD/docs/perf-notes.md",

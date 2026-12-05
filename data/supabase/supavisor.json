@@ -4,27 +4,8 @@
  "language": "Elixir",
  "stars": 2285,
  "description": "A cloud-native, multi-tenant Postgres connection pooler.",
- "visitedAt": "2026-11-28T13:03:40.896Z",
+ "visitedAt": "2026-12-05T19:17:14.962Z",
  "issues": [
-  {
-   "number": 11,
-   "title": "Github Action for automatically running pgbench",
-   "url": "https://github.com/supabase/supavisor/issues/11",
-   "labels": [
-    "enhancement",
-    "good first issue"
-   ],
-   "updatedAt": "2026-07-15T03:32:05Z",
-   "checkedAt": "2026-11-14T03:20:07.172Z",
-   "verdict": "reservations",
-   "reason": "2 stale claims, the most recent by @anujbolewar 122 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting",
-   "evidence": [
-    "https://github.com/supabase/supavisor/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/supabase/supavisor/issues/11#issuecomment-4976589585",
-    "https://github.com/supabase/supavisor/issues/11",
-    "https://github.com/supabase/supavisor/blob/HEAD/README.md"
-   ]
-  },
   {
    "number": 90,
    "title": "Subscribe to tenant database write ahead logs",
@@ -33,8 +14,8 @@
     "enhancement",
     "help wanted"
    ],
-   "updatedAt": "2023-05-16T19:02:55Z",
-   "checkedAt": "2026-11-14T03:20:07.172Z",
+   "updatedAt": "2026-12-03T18:42:01Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
    "verdict": "discard",
    "reason": "PR #300 by @jensen is already open against this issue",
    "evidence": [
@@ -69,36 +50,13 @@
     "help wanted"
    ],
    "updatedAt": "2026-05-19T00:02:26Z",
-   "checkedAt": "2026-11-28T13:03:40.896Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
     "https://github.com/supabase/supavisor/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/supabase/supavisor/issues/93",
     "https://github.com/supabase/supavisor/blob/HEAD/README.md"
-   ]
-  },
-  {
-   "number": 206,
-   "title": "Connection Pooler string does not honor options parameter with search_path",
-   "url": "https://github.com/supabase/supavisor/issues/206",
-   "labels": [
-    "bug",
-    "good first issue"
-   ],
-   "updatedAt": "2026-04-28T18:21:37Z",
-   "checkedAt": "2026-11-14T03:20:07.172Z",
-   "verdict": "reservations",
-   "reason": "PR #392 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
-   "evidence": [
-    "https://github.com/supabase/supavisor/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dawntide/workout-log/pull/392",
-    "https://github.com/executiveusa/asc3nd-frontend-website-/pull/32",
-    "https://github.com/ngowda759/Rayaramathaynk/pull/377",
-    "https://github.com/supabase/supavisor/issues/206#issuecomment-4338006275",
-    "https://github.com/supabase/supavisor/issues/206",
-    "https://github.com/supabase/supavisor/blob/HEAD/README.md",
-    "https://docs.supabase.com"
    ]
   },
   {

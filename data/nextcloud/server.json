@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-12-04T19:08:37.156Z",
+ "visitedAt": "2026-12-05T19:17:14.962Z",
  "issues": [
   {
    "number": 1127,
@@ -2274,15 +2274,13 @@
     "1. to develop",
     "feature: apps management"
    ],
-   "updatedAt": "2026-12-03T12:52:52Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-04T19:50:04Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
+   "verdict": "discard",
+   "reason": "PR #67673 by @kukanggg89 is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/67552",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+    "https://github.com/nextcloud/server/pull/67673"
    ]
   },
   {

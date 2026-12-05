@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-04T19:08:37.156Z",
+ "visitedAt": "2026-12-05T19:17:14.962Z",
  "issues": [
   {
    "number": 6709,
@@ -425,6 +425,23 @@
    ],
    "updatedAt": "2026-11-19T18:45:46Z",
    "checkedAt": "2026-11-20T03:21:26.834Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 20187,
+   "title": "spurious `X509_PUBKEY_get0()` decode error on `X509_REQ_dup` with null provider",
+   "url": "https://github.com/openssl/openssl/issues/20187",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug"
+   ],
+   "updatedAt": "2026-12-05T04:35:49Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1001,8 +1018,8 @@
     "branch: 4.0",
     "branch: 4.1"
    ],
-   "updatedAt": "2026-12-02T13:56:06Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-04T23:44:32Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1259,39 +1276,6 @@
    ],
    "updatedAt": "2026-12-01T07:56:22Z",
    "checkedAt": "2026-12-02T16:11:44.132Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 29868,
-   "title": "Cryptopolicies integration",
-   "url": "https://github.com/openssl/openssl/issues/29868",
-   "labels": [
-    "help wanted",
-    "triaged: feature"
-   ],
-   "updatedAt": "2026-11-30T15:38:47Z",
-   "checkedAt": "2026-12-01T02:14:09.053Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 29999,
-   "title": "Deprecate EVP_get_cipherbyname and EVP_get_digestbyname",
-   "url": "https://github.com/openssl/openssl/issues/29999",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: feature"
-   ],
-   "updatedAt": "2026-11-30T15:17:18Z",
-   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1639,8 +1623,8 @@
     "branch: 4.0",
     "branch: 4.1"
    ],
-   "updatedAt": "2026-11-21T08:18:53Z",
-   "checkedAt": "2026-11-21T11:09:42.899Z",
+   "updatedAt": "2026-12-05T07:15:50Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1738,22 +1722,6 @@
    ],
    "updatedAt": "2026-12-01T19:22:03Z",
    "checkedAt": "2026-12-02T16:11:44.132Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 33934,
-   "title": "Third-party QUIC API: client re-offers early_data in the second ClientHello after a HelloRetryRequest",
-   "url": "https://github.com/openssl/openssl/issues/33934",
-   "labels": [
-    "help wanted",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-11-30T15:27:31Z",
-   "checkedAt": "2026-12-01T02:14:09.053Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1882,6 +1850,22 @@
    ],
    "updatedAt": "2026-12-01T09:28:39Z",
    "checkedAt": "2026-12-02T16:11:44.132Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34040,
+   "title": "SSL_set_bio aliasing case leaves sc->wbio as an unowned alias (use-after-free in SSL_free)",
+   "url": "https://github.com/openssl/openssl/issues/34040",
+   "labels": [
+    "help wanted",
+    "triaged: bug"
+   ],
+   "updatedAt": "2026-12-05T18:39:25Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

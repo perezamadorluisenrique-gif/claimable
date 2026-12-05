@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-04T19:08:37.156Z",
+ "visitedAt": "2026-12-05T19:17:14.962Z",
  "issues": [
   {
    "number": 9769,
@@ -106,6 +106,29 @@
     "https://github.com/keycloak/keycloak/issues/14451",
     "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
     "https://docs.microsoft.com/en-us/answers/questions/60633/azure-ad-openid-connect-post-logout-redirect-uri-w.html#answer-64473",
+    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 14455,
+   "title": "Zero downtime upgrade of keycloak",
+   "url": "https://github.com/keycloak/keycloak/issues/14455",
+   "labels": [
+    "kind/feature",
+    "area/storage",
+    "help wanted",
+    "team/core-shared",
+    "team/production-readiness"
+   ],
+   "updatedAt": "2026-12-05T10:59:58Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/14455",
+    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
+    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
     "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
    ]
   },
@@ -1120,27 +1143,6 @@
     "https://github.com/keycloak/keycloak/pull/52116",
     "https://github.com/keycloak/keycloak/pull/52117",
     "https://github.com/r-buc/keycloak/pull/1"
-   ]
-  },
-  {
-   "number": 52324,
-   "title": "URN resource indicator validation does not fully match RFC 8141",
-   "url": "https://github.com/keycloak/keycloak/issues/52324",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-12T10:30:47Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #52478 by @manduinca is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/52478"
    ]
   },
   {
@@ -2371,14 +2373,13 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-02T12:24:25Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-05T09:02:11Z",
+   "checkedAt": "2026-12-05T19:17:14.962Z",
    "verdict": "discard",
-   "reason": "already assigned to @martin-kanis, @akasakariko",
+   "reason": "PR #55825 by @akasakariko is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/55690",
-    "https://github.com/keycloak/keycloak/issues/55690#issuecomment-7311347407"
+    "https://github.com/keycloak/keycloak/pull/55825"
    ]
   },
   {
