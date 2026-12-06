@@ -4,7 +4,7 @@
  "language": "Shell",
  "stars": 17336,
  "description": "A package build system for Termux.",
- "visitedAt": "2026-11-29T02:07:45.505Z",
+ "visitedAt": "2026-12-06T10:26:34.628Z",
  "issues": [
   {
    "number": 129,
@@ -319,27 +319,6 @@
    ]
   },
   {
-   "number": 3268,
-   "title": "Apache2 service won't stop",
-   "url": "https://github.com/termux/termux-packages/issues/3268",
-   "labels": [
-    "bug report",
-    "help wanted",
-    "inactive"
-   ],
-   "updatedAt": "2025-01-02T23:27:00Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "4 paths named in the issue do not exist on `termux-packages`'s default branch — that is unlisted work: var/www/html, etc/apache2/httpd.conf, share/apache2/default-site/htdocs, var/www (+2 more)",
-   "evidence": [
-    "https://github.com/termux/termux-packages/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/termux/termux-packages/issues/3268",
-    "https://github.com/termux/termux-packages/blob/HEAD/README.md",
-    "https://github.com/termux/termux-packages/wiki.",
-    "https://github.com/termux/termux-packages/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 3503,
    "title": "Package request: rethinkdb",
    "url": "https://github.com/termux/termux-packages/issues/3503",
@@ -354,27 +333,6 @@
    "evidence": [
     "https://github.com/termux/termux-packages/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/termux/termux-packages/issues/3503",
-    "https://github.com/termux/termux-packages/blob/HEAD/README.md",
-    "https://github.com/termux/termux-packages/wiki.",
-    "https://github.com/termux/termux-packages/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 3835,
-   "title": "broken symlinks in texlive-bin",
-   "url": "https://github.com/termux/termux-packages/issues/3835",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "inactive"
-   ],
-   "updatedAt": "2023-03-09T21:49:53Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/termux/termux-packages/wiki.) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/termux/termux-packages/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/termux/termux-packages/issues/3835",
     "https://github.com/termux/termux-packages/blob/HEAD/README.md",
     "https://github.com/termux/termux-packages/wiki.",
     "https://github.com/termux/termux-packages/blob/HEAD/CONTRIBUTING.md"
@@ -616,8 +574,8 @@
     "has build issues",
     "tracker"
    ],
-   "updatedAt": "2026-10-20T16:52:09Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
+   "updatedAt": "2026-12-01T15:02:51Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "discard",
    "reason": "PR #24212 by @TomJo2000 is already open against this issue",
    "evidence": [

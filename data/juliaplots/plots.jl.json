@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1959,
  "description": "Powerful convenience for Julia visualizations and data analysis",
- "visitedAt": "2026-11-29T02:07:45.505Z",
+ "visitedAt": "2026-12-06T10:26:34.628Z",
  "issues": [
   {
    "number": 47,
@@ -363,25 +363,6 @@
    ]
   },
   {
-   "number": 3289,
-   "title": "[BUG] GR: surface ignores `clims` and shows wrong colorbar",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/3289",
-   "labels": [
-    "bug",
-    "help wanted",
-    "GR"
-   ],
-   "updatedAt": "2023-10-19T06:59:56Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/3289",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
    "number": 3485,
    "title": "[BUG] aspect_ratio=:equal not respected when saving to .tex or .tikz",
    "url": "https://github.com/JuliaPlots/Plots.jl/issues/3485",
@@ -678,14 +659,13 @@
     "good first issue",
     "PGFPlotsX"
    ],
-   "updatedAt": "2023-06-12T06:51:45Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-05T08:04:55Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "verdict": "discard",
+   "reason": "PR #5906 by @AJ0070 is already open against this issue",
    "evidence": [
     "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/4766",
-    "https://docs.juliaplots.org/stable/"
+    "https://github.com/JuliaPlots/Plots.jl/pull/5906"
    ]
   },
   {
@@ -714,13 +694,14 @@
     "enhancement",
     "good first issue"
    ],
-   "updatedAt": "2026-02-03T17:34:08Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
+   "updatedAt": "2026-12-04T04:31:33Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "discard",
    "reason": "PR #4979 by @m0rninglightmountain is already open against this issue",
    "evidence": [
     "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/pull/4979"
+    "https://github.com/JuliaPlots/Plots.jl/pull/4979",
+    "https://github.com/JuliaPlots/Plots.jl/pull/5881"
    ]
   },
   {

@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1437,
  "description": "CUDA programming in Julia.",
- "visitedAt": "2026-11-29T02:07:45.505Z",
+ "visitedAt": "2026-12-06T10:26:34.628Z",
  "issues": [
   {
    "number": 110,
@@ -16,7 +16,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:50:04Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -154,7 +154,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:48Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -189,7 +189,7 @@
     "kernels"
    ],
    "updatedAt": "2026-10-19T08:49:44Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -207,7 +207,7 @@
     "kernels"
    ],
    "updatedAt": "2026-10-19T08:49:44Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -225,7 +225,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:41Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -244,7 +244,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:35Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -270,23 +270,6 @@
     "https://github.com/JuliaGPU/CUDA.jl/issues/1424",
     "https://github.com/JuliaGPU/CUDA.jl/blob/HEAD/README.md",
     "https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-prmt"
-   ]
-  },
-  {
-   "number": 1452,
-   "title": "CUBLAS: error functions",
-   "url": "https://github.com/JuliaGPU/CUDA.jl/issues/1452",
-   "labels": [
-    "good first issue",
-    "libraries"
-   ],
-   "updatedAt": "2026-11-13T04:21:15Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "discard",
-   "reason": "@BhuvanB404 claimed it 2 days ago",
-   "evidence": [
-    "https://github.com/JuliaGPU/CUDA.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaGPU/CUDA.jl/issues/1452#issuecomment-6843837169"
    ]
   },
   {
@@ -334,7 +317,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:28Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -391,7 +374,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:15:01Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -409,7 +392,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:08Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -427,7 +410,7 @@
     "extensions"
    ],
    "updatedAt": "2026-10-19T08:49:06Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -446,7 +429,7 @@
     "upstream"
    ],
    "updatedAt": "2026-10-19T08:49:02Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -465,7 +448,7 @@
     "performance"
    ],
    "updatedAt": "2026-10-19T08:29:10Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -538,7 +521,7 @@
     "kernels"
    ],
    "updatedAt": "2026-10-19T08:25:51Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "checkedAt": "2026-12-06T10:26:34.628Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
