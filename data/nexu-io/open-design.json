@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 106999,
  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
- "visitedAt": "2026-12-05T19:17:14.962Z",
+ "visitedAt": "2026-12-06T19:18:24.562Z",
  "issues": [
   {
    "number": 473,
@@ -2747,16 +2747,13 @@
     "feature",
     "type/feature"
    ],
-   "updatedAt": "2026-12-05T05:22:12Z",
-   "checkedAt": "2026-12-05T19:17:14.962Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.anthropic.com/en/docs/claude-code/skills) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-06T09:10:45Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "verdict": "discard",
+   "reason": "PR #9805 by @Labu1 is already open against this issue",
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/issues/9777",
-    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
-    "https://docs.anthropic.com/en/docs/claude-code/skills"
+    "https://github.com/nexu-io/open-design/pull/9805"
    ]
   },
   {

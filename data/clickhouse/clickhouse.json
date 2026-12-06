@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 50862,
  "description": "ClickHouse® is a real-time analytics database management system",
- "visitedAt": "2026-11-29T10:28:36.783Z",
+ "visitedAt": "2026-12-06T19:18:24.562Z",
  "issues": [
   {
    "number": 6743,
@@ -39,7 +39,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T20:10:31Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -60,7 +60,7 @@
     "comp-ddl"
    ],
    "updatedAt": "2026-09-04T10:07:13Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -80,7 +80,7 @@
     "comp-dev-tooling"
    ],
    "updatedAt": "2026-11-19T20:45:14Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -142,7 +142,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T18:02:34Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -185,7 +185,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T17:59:12Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -206,7 +206,7 @@
     "comp-networking"
    ],
    "updatedAt": "2026-11-19T20:48:11Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -310,11 +310,11 @@
     "easy task",
     "st-need-info",
     "unexpected behaviour",
-    "comp-build-system",
-    "external"
+    "external",
+    "comp-packaging"
    ],
-   "updatedAt": "2026-09-11T16:37:48Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-12-06T00:37:58Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "discard",
    "reason": "PR #130329 by @stupnikov is already open against this issue",
    "evidence": [
@@ -353,7 +353,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T16:31:27Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -420,7 +420,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T16:19:05Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -477,11 +477,11 @@
    "labels": [
     "help wanted",
     "usability",
-    "comp-build-system",
-    "external"
+    "external",
+    "comp-packaging"
    ],
-   "updatedAt": "2026-11-02T11:34:13Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "updatedAt": "2026-12-06T00:38:17Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -501,7 +501,7 @@
     "comp-sql-syntax"
    ],
    "updatedAt": "2026-09-04T13:31:23Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -560,11 +560,11 @@
     "help wanted",
     "not planned",
     "usability",
-    "comp-build-system",
-    "external"
+    "external",
+    "comp-packaging"
    ],
-   "updatedAt": "2026-09-11T15:53:25Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-12-06T00:38:28Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "discard",
    "reason": "PR #128068 by @GeorgiaPreda is already open against this issue",
    "evidence": [
@@ -624,11 +624,11 @@
     "help wanted",
     "docker",
     "unexpected behaviour",
-    "comp-build-system",
-    "external"
+    "external",
+    "comp-packaging"
    ],
-   "updatedAt": "2026-09-11T15:39:38Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-12-06T00:38:35Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "discard",
    "reason": "PR #119009 by @Adelagric is already open against this issue",
    "evidence": [
@@ -669,7 +669,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T15:31:11Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -691,7 +691,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T15:30:50Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [

@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-05T19:17:14.962Z",
+ "visitedAt": "2026-12-06T19:18:24.562Z",
  "issues": [
   {
    "number": 9769,
@@ -1392,28 +1392,6 @@
    ]
   },
   {
-   "number": 53639,
-   "title": "Add explicit EC point-on-curve validation in ElytronEcdhEsAlgorithmProvider",
-   "url": "https://github.com/keycloak/keycloak/issues/53639",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-12T13:56:28Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53644 by @atiqur-rahman-pro is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53644"
-   ]
-  },
-  {
    "number": 53680,
    "title": "AD user federation in READ_ONLY mode: pwdLastSet=0 never produces UPDATE_PASSWORD (MSAD account control mapper)",
    "url": "https://github.com/keycloak/keycloak/issues/53680",
@@ -1433,6 +1411,29 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54314"
+   ]
+  },
+  {
+   "number": 53744,
+   "title": "kc.sh build output is not reproducible",
+   "url": "https://github.com/keycloak/keycloak/issues/53744",
+   "labels": [
+    "kind/bug",
+    "area/dist/quarkus",
+    "help wanted",
+    "team/cloud-native",
+    "priority/low",
+    "status/auto-expire",
+    "status/auto-bump"
+   ],
+   "updatedAt": "2026-12-06T15:19:22Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "verdict": "discard",
+   "reason": "PR #55836 by @warisamir is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/55836",
+    "https://github.com/quarkusio/quarkus/pull/56948"
    ]
   },
   {

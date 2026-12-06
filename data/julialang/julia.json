@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 49255,
  "description": "The Julia Programming Language",
- "visitedAt": "2026-11-29T19:17:45.827Z",
+ "visitedAt": "2026-12-06T19:18:24.562Z",
  "issues": [
   {
    "number": 130,
@@ -1938,17 +1938,14 @@
     "good first issue",
     "feature"
    ],
-   "updatedAt": "2025-08-17T15:30:52Z",
-   "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "reservations",
-   "reason": "PR #49405 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
+   "updatedAt": "2026-12-05T06:16:35Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "verdict": "discard",
+   "reason": "PR #65490 by @yuyichao is already open against this issue",
    "evidence": [
     "https://github.com/JuliaLang/julia/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaLang/julia/pull/49405",
-    "https://github.com/JuliaLang/julia/issues/49890",
-    "https://github.com/JuliaLang/julia/blob/HEAD/README.md",
-    "https://docs.julialang.org/en/v1/devdocs/backtraces/",
-    "https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/JuliaLang/julia/pull/65490",
+    "https://github.com/JuliaLang/julia/pull/49405"
    ]
   },
   {

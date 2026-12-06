@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-05T19:17:14.962Z",
+ "visitedAt": "2026-12-06T19:18:24.562Z",
  "issues": [
   {
    "number": 6709,
@@ -1363,23 +1363,6 @@
    ]
   },
   {
-   "number": 31835,
-   "title": "Provide a default include directory for provider configs",
-   "url": "https://github.com/openssl/openssl/issues/31835",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: feature"
-   ],
-   "updatedAt": "2026-12-03T14:33:12Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 31836,
    "title": "openssl x509: ML-DSA \"certificate routines:X509_TRUST_set:invalid trust\" warning",
    "url": "https://github.com/openssl/openssl/issues/31836",
@@ -1729,6 +1712,22 @@
    ]
   },
   {
+   "number": 33934,
+   "title": "Third-party QUIC API: client re-offers early_data in the second ClientHello after a HelloRetryRequest",
+   "url": "https://github.com/openssl/openssl/issues/33934",
+   "labels": [
+    "help wanted",
+    "triaged: bug"
+   ],
+   "updatedAt": "2026-12-05T19:19:35Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 33948,
    "title": "ECH client: ECHConfigLists of 1500 bytes or more are refused, and SSL_ech_get1_retry_config() returns 0 for well-formed retry_configs (RFC 9849 §4, §6.1.6)",
    "url": "https://github.com/openssl/openssl/issues/33948",
@@ -1993,8 +1992,8 @@
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-02T10:47:09Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-05T19:41:26Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 66157,
  "description": "A cross-platform, OpenGL terminal emulator.",
- "visitedAt": "2026-11-29T19:17:45.827Z",
+ "visitedAt": "2026-12-06T19:18:24.562Z",
  "issues": [
   {
    "number": 2079,
@@ -34,10 +34,10 @@
     "help wanted",
     "H - windows"
    ],
-   "updatedAt": "2026-07-14T11:08:21Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-12-03T02:17:02Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "reservations",
-   "reason": "only 20% of recently closed PRs were merged — most contributions get rejected or abandoned here",
+   "reason": "only 24% of recently closed PRs were merged — most contributions get rejected or abandoned here",
    "evidence": [
     "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Amerged",
@@ -356,26 +356,6 @@
    ]
   },
   {
-   "number": 8885,
-   "title": "How to get the current directory from a session",
-   "url": "https://github.com/alacritty/alacritty/issues/8885",
-   "labels": [
-    "help wanted",
-    "D - easy"
-   ],
-   "updatedAt": "2026-11-16T10:09:32Z",
-   "checkedAt": "2026-11-22T15:22:16.116Z",
-   "verdict": "reservations",
-   "reason": "only 22% of recently closed PRs were merged — most contributions get rejected or abandoned here (+1 more)",
-   "evidence": [
-    "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/alacritty/alacritty/issues/8885#issuecomment-6051269905",
-    "https://github.com/alacritty/alacritty/issues/8885",
-    "https://github.com/alacritty/alacritty/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 9047,
    "title": "window.resize_increments miscalculates the window size for some values of window.padding",
    "url": "https://github.com/alacritty/alacritty/issues/9047",
@@ -403,14 +383,15 @@
     "D - easy",
     "P - low"
    ],
-   "updatedAt": "2026-11-15T17:00:26Z",
-   "checkedAt": "2026-11-22T15:22:16.116Z",
+   "updatedAt": "2026-12-02T21:10:09Z",
+   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "discard",
    "reason": "PR #1 by @ump45nose is already open against this issue",
    "evidence": [
     "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ump45nose/alacritty/pull/1"
+    "https://github.com/ump45nose/alacritty/pull/1",
+    "https://github.com/alacritty/alacritty/pull/9121"
    ]
   }
  ]
