@@ -4,7 +4,7 @@
  "language": "Kotlin",
  "stars": 14203,
  "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)",
- "visitedAt": "2026-11-28T20:57:12.798Z",
+ "visitedAt": "2026-12-06T01:43:11.824Z",
  "issues": [
   {
    "number": 3042,
@@ -14,8 +14,8 @@
     "type: enhancement",
     "good first issue"
    ],
-   "updatedAt": "2026-11-19T18:19:16Z",
-   "checkedAt": "2026-11-22T15:22:16.116Z",
+   "updatedAt": "2026-12-04T22:10:57Z",
+   "checkedAt": "2026-12-06T01:43:11.824Z",
    "verdict": "discard",
    "reason": "PR #11830 by @MGRAFF2006 is already open against this issue",
    "evidence": [
@@ -52,8 +52,8 @@
     "good first issue",
     "priority: low"
    ],
-   "updatedAt": "2025-07-10T23:13:24Z",
-   "checkedAt": "2026-11-13T08:02:18.780Z",
+   "updatedAt": "2026-12-06T00:03:24Z",
+   "checkedAt": "2026-12-06T01:43:11.824Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://docs.github.com/en) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
@@ -71,13 +71,13 @@
     "good first issue",
     "priority: medium"
    ],
-   "updatedAt": "2025-03-12T11:44:35Z",
-   "checkedAt": "2026-11-13T08:02:18.780Z",
+   "updatedAt": "2026-11-30T22:51:58Z",
+   "checkedAt": "2026-12-06T01:43:11.824Z",
    "verdict": "discard",
-   "reason": "PR #11287 by @rafaeltonholo is already open against this issue",
+   "reason": "PR #11983 by @yucOx is already open against this issue",
    "evidence": [
     "https://github.com/thunderbird/thunderbird-android/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/thunderbird/thunderbird-android/issues/11287"
+    "https://github.com/thunderbird/thunderbird-android/pull/11983"
    ]
   },
   {
@@ -87,10 +87,10 @@
    "labels": [
     "good first issue"
    ],
-   "updatedAt": "2026-11-25T13:40:15Z",
-   "checkedAt": "2026-11-25T15:39:28.337Z",
+   "updatedAt": "2026-11-30T18:14:44Z",
+   "checkedAt": "2026-12-06T01:43:11.824Z",
    "verdict": "discard",
-   "reason": "@RicardoJuliano claimed it today",
+   "reason": "@RicardoJuliano claimed it 11 days ago",
    "evidence": [
     "https://github.com/thunderbird/thunderbird-android/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/thunderbird/thunderbird-android/pull/7742",
@@ -100,6 +100,7 @@
     "https://github.com/thunderbird/thunderbird-android/pull/8749",
     "https://github.com/thunderbird/thunderbird-android/pull/8753",
     "https://github.com/thunderbird/thunderbird-android/issues/7758#issuecomment-7164116786",
+    "https://github.com/thunderbird/thunderbird-android/issues/7758#issuecomment-7287560607",
     "https://github.com/thunderbird/thunderbird-android/issues/7758#issuecomment-6385787688"
    ]
   },
@@ -264,23 +265,6 @@
    "evidence": [
     "https://github.com/thunderbird/thunderbird-android/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/thunderbird/thunderbird-android/pull/11574"
-   ]
-  },
-  {
-   "number": 11818,
-   "title": "Incorrect rendering of HTML signature",
-   "url": "https://github.com/thunderbird/thunderbird-android/issues/11818",
-   "labels": [
-    "good first issue",
-    "unconfirmed"
-   ],
-   "updatedAt": "2026-11-05T18:32:53Z",
-   "checkedAt": "2026-11-13T08:02:18.780Z",
-   "verdict": "discard",
-   "reason": "PR #11882 by @dougsparling is already open against this issue",
-   "evidence": [
-    "https://github.com/thunderbird/thunderbird-android/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/thunderbird/thunderbird-android/pull/11882"
    ]
   }
  ]
