@@ -4,7 +4,7 @@
  "language": "Shell",
  "stars": 14529,
  "description": "Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades versions, modloaders, modpacks and more at startup",
- "visitedAt": "2026-12-04T19:08:37.156Z",
+ "visitedAt": "2026-12-08T02:05:34.978Z",
  "issues": [
   {
    "number": 1231,
@@ -118,26 +118,6 @@
    "evidence": [
     "https://github.com/itzg/docker-minecraft-server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/itzg/docker-minecraft-server/issues/1686",
-    "https://github.com/itzg/docker-minecraft-server/blob/HEAD/README.md",
-    "https://readthedocs.org/projects/docker-minecraft-server/badge/?version=latest"
-   ]
-  },
-  {
-   "number": 1691,
-   "title": "Don't generate generic pack checksum file when using `FORCE_GENERIC_PACK_UPDATE`",
-   "url": "https://github.com/itzg/docker-minecraft-server/issues/1691",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "hacktoberfest"
-   ],
-   "updatedAt": "2022-08-22T23:33:49Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "open 51 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
-   "evidence": [
-    "https://github.com/itzg/docker-minecraft-server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/itzg/docker-minecraft-server/issues/1691",
     "https://github.com/itzg/docker-minecraft-server/blob/HEAD/README.md",
     "https://readthedocs.org/projects/docker-minecraft-server/badge/?version=latest"
    ]

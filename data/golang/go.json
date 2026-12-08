@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-06T19:18:24.562Z",
+ "visitedAt": "2026-12-08T02:05:34.978Z",
  "issues": [
   {
    "number": 7175,
@@ -121,22 +121,6 @@
    ],
    "updatedAt": "2026-11-04T14:39:32Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 23065,
-   "title": "cmd/compile: more helpful \"is not a type\" error when variable shadows type",
-   "url": "https://github.com/golang/go/issues/23065",
-   "labels": [
-    "help wanted",
-    "NeedsFix"
-   ],
-   "updatedAt": "2026-12-06T15:37:49Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -887,6 +871,24 @@
    ],
    "updatedAt": "2026-09-30T13:28:10Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 67881,
+   "title": "runtime: `linux/s390x` `ThreadSanitizer failed to allocate 0x7e0000 (8257536) bytes at address 900000180000 (errno: 12)` in QEMU",
+   "url": "https://github.com/golang/go/issues/67881",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "arch-s390x",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-09-21T22:34:48Z",
+   "checkedAt": "2026-12-08T02:05:34.978Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1666,8 +1668,8 @@
     "NeedsInvestigation",
     "compiler/runtime"
    ],
-   "updatedAt": "2026-11-23T02:08:32Z",
-   "checkedAt": "2026-11-24T00:55:21.548Z",
+   "updatedAt": "2026-12-07T02:28:36Z",
+   "checkedAt": "2026-12-08T02:05:34.978Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1713,10 +1715,11 @@
    "title": "x/text: WHATWG legacy decoder output differs for GBK, Big5, EUC-JP, and ISO-2022-JP",
    "url": "https://github.com/golang/go/issues/83195",
    "labels": [
-    "help wanted"
+    "help wanted",
+    "NeedsInvestigation"
    ],
-   "updatedAt": "2026-11-21T20:59:21Z",
-   "checkedAt": "2026-11-22T21:48:48.472Z",
+   "updatedAt": "2026-12-06T20:44:21Z",
+   "checkedAt": "2026-12-08T02:05:34.978Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1750,8 +1753,8 @@
     "gopls",
     "Tools"
    ],
-   "updatedAt": "2026-12-04T19:52:07Z",
-   "checkedAt": "2026-12-05T10:46:57.046Z",
+   "updatedAt": "2026-12-07T15:38:47Z",
+   "checkedAt": "2026-12-08T02:05:34.978Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

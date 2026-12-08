@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-12-06T19:18:24.562Z",
+ "visitedAt": "2026-12-08T02:05:34.978Z",
  "issues": [
   {
    "number": 722,
@@ -2048,96 +2048,23 @@
    ]
   },
   {
-   "number": 42054,
-   "title": "[Bug]: Ellipsize long statuses in contacts menu",
-   "url": "https://github.com/nextcloud/server/issues/42054",
-   "labels": [
-    "bug",
-    "design",
-    "good first issue",
-    "1. to develop",
-    "papercut",
-    "feature: contacts menu",
-    "feature: status",
-    "28-feedback"
-   ],
-   "updatedAt": "2026-12-03T13:40:13Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/42054",
-    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 42072,
-   "title": "[Bug]: Contact Search: System Address Book Avatar (Image) URL issue with IMAP",
-   "url": "https://github.com/nextcloud/server/issues/42072",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: contacts menu",
-    "feature: carddav",
-    "27-feedback"
-   ],
-   "updatedAt": "2026-12-03T13:40:05Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/42072",
-    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 42197,
-   "title": "[Bug]: Version checker show current version after update in web GUI",
-   "url": "https://github.com/nextcloud/server/issues/42197",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: install and update",
-    "papercut",
-    "feature: caching",
-    "25-feedback"
-   ],
-   "updatedAt": "2026-12-03T13:39:03Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/42197",
-    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 42568,
-   "title": "Add JSON output to `user:report`",
-   "url": "https://github.com/nextcloud/server/issues/42568",
+   "number": 46878,
+   "title": "[dashboard] Greetings and avatar initials should respect consciously chosen display names",
+   "url": "https://github.com/nextcloud/server/issues/46878",
    "labels": [
     "enhancement",
     "good first issue",
-    "1. to develop",
-    "feature: occ"
+    "0. Needs triage",
+    "feature: dashboard"
    ],
-   "updatedAt": "2026-12-03T13:38:35Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "open 35 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+2 more)",
+   "updatedAt": "2026-12-07T14:52:58Z",
+   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "verdict": "discard",
+   "reason": "PR #66517 by @kristian-zendato is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/42568",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+    "https://github.com/nextcloud/server/pull/66517",
+    "https://github.com/nextcloud/server/pull/66796"
    ]
   },
   {
@@ -2206,6 +2133,71 @@
     "https://github.com/nextcloud/server/issues/60917",
     "https://docs.nextcloud.com/server/latest/developer_manual/",
     "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 61364,
+   "title": "`\"Type an email\"` placeholder still shown when no email-based external share providers available",
+   "url": "https://github.com/nextcloud/server/issues/61364",
+   "labels": [
+    "bug",
+    "design",
+    "good first issue",
+    "1. to develop",
+    "feature: sharing",
+    "papercut",
+    "33-feedback",
+    "team: Files"
+   ],
+   "updatedAt": "2026-12-06T22:03:50Z",
+   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/61364",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 61831,
+   "title": "[Bug]: occ user:profile <uid> email updates only the account property, leaving the system email address (IUser::getEMailAddress)   unchanged",
+   "url": "https://github.com/nextcloud/server/issues/61831",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: profile",
+    "34-feedback"
+   ],
+   "updatedAt": "2026-12-06T21:52:02Z",
+   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "verdict": "discard",
+   "reason": "PR #67633 by @nursoda is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/67633"
+   ]
+  },
+  {
+   "number": 62324,
+   "title": "[Bug]: CleanupBackgroundJobsJob stuck in infinite loop due to integer overflow on oc_job_runs.duration",
+   "url": "https://github.com/nextcloud/server/issues/62324",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "34-feedback"
+   ],
+   "updatedAt": "2026-12-07T09:21:32Z",
+   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "verdict": "discard",
+   "reason": "@Suman-00X claimed it yesterday",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/62324",
+    "https://github.com/nextcloud/server/issues/62324#issuecomment-7477486687"
    ]
   },
   {
