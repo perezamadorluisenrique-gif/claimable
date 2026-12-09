@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-12-08T02:05:34.978Z",
+ "visitedAt": "2026-12-09T12:49:42.289Z",
  "issues": [
   {
    "number": 722,
@@ -486,25 +486,6 @@
     "https://github.com/nextcloud/server/issues/24141",
     "https://docs.nextcloud.com/server/latest/developer_manual/",
     "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 24300,
-   "title": "occ config:system:set should return a different output when unchanged",
-   "url": "https://github.com/nextcloud/server/issues/24300",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "2. developing",
-    "feature: occ"
-   ],
-   "updatedAt": "2026-12-06T02:38:02Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
-   "verdict": "discard",
-   "reason": "PR #65235 by @whoalin1 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/65235"
    ]
   },
   {
@@ -2131,6 +2112,32 @@
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/issues/60917",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 61290,
+   "title": "Federated calendar sync deletion crashes in CalDavBackend with CachedCalendarObjectDeletedEvent TypeError",
+   "url": "https://github.com/nextcloud/server/issues/61290",
+   "labels": [
+    "bug",
+    "good first issue",
+    "feature: federation",
+    "0. Needs triage",
+    "feature: caldav",
+    "33-feedback"
+   ],
+   "updatedAt": "2026-12-09T08:45:17Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "reservations",
+   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+3 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/61290",
+    "https://github.com/nextcloud/server/blob/HEAD/apps/dav/lib/CalDAV/CalDavBackend.php",
+    "https://github.com/nextcloud/server/blob/HEAD/apps/dav/lib/CalDAV/Federation/FederatedCalendarSyncService.php",
+    "https://github.com/nextcloud/server/blob/HEAD/apps/dav/lib/BackgroundJob/FederatedCalendarPeriodicSyncJob.php",
     "https://docs.nextcloud.com/server/latest/developer_manual/",
     "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]

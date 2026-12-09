@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-08T02:05:34.978Z",
+ "visitedAt": "2026-12-09T12:49:42.289Z",
  "issues": [
   {
    "number": 8443,
@@ -383,16 +383,32 @@
    ]
   },
   {
-   "number": 20187,
-   "title": "spurious `X509_PUBKEY_get0()` decode error on `X509_REQ_dup` with null provider",
-   "url": "https://github.com/openssl/openssl/issues/20187",
+   "number": 18491,
+   "title": "Extend CMS to support CAdES beyond Baseline-B",
+   "url": "https://github.com/openssl/openssl/issues/18491",
+   "labels": [
+    "help wanted",
+    "triaged: feature"
+   ],
+   "updatedAt": "2026-12-09T11:50:46Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 20772,
+   "title": "OpenSSL emits invalid ASN.1 when an explicit text contains non-ASCII text, but no explicit tag",
+   "url": "https://github.com/openssl/openssl/issues/20772",
    "labels": [
     "branch: master",
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-05T04:35:49Z",
-   "checkedAt": "2026-12-05T19:17:14.962Z",
+   "updatedAt": "2026-12-01T10:47:35Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1007,8 +1023,8 @@
     "help wanted",
     "triaged: feature"
    ],
-   "updatedAt": "2026-12-03T19:26:04Z",
-   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "updatedAt": "2026-12-09T11:09:23Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1426,6 +1442,25 @@
    ]
   },
   {
+   "number": 33223,
+   "title": "Windows mingw64: VPAES SEH handler is emitted into non-executable .rodata",
+   "url": "https://github.com/openssl/openssl/issues/33223",
+   "labels": [
+    "branch: master",
+    "good first issue",
+    "help wanted",
+    "triaged: bug",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-10-19T09:21:06Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 33334,
    "title": "pkcs7: eight pk7_lib.c functions dereference absent OPTIONAL content, crashing openssl smime -resign",
    "url": "https://github.com/openssl/openssl/issues/33334",
@@ -1652,25 +1687,6 @@
     "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/openssl/openssl/pull/33727"
-   ]
-  },
-  {
-   "number": 33778,
-   "title": "SSL_get0_peer_scts() returns NULL when the server staples an OCSP response without SCTs",
-   "url": "https://github.com/openssl/openssl/issues/33778",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-03T07:44:30Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
    ]
   },
   {
@@ -2014,8 +2030,8 @@
     "branch: 4.0",
     "branch: 4.1"
    ],
-   "updatedAt": "2026-12-07T12:58:02Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-08T11:04:01Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -2053,8 +2069,8 @@
     "branch: 3.5",
     "branch: 4.0"
    ],
-   "updatedAt": "2026-12-07T15:24:30Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-08T16:09:52Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -2091,8 +2107,8 @@
     "branch: 4.0",
     "branch: 4.1"
    ],
-   "updatedAt": "2026-12-07T09:17:05Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-08T11:40:34Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

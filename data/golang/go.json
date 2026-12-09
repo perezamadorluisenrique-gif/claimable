@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-08T02:05:34.978Z",
+ "visitedAt": "2026-12-09T12:49:42.289Z",
  "issues": [
   {
    "number": 7175,
@@ -878,24 +878,6 @@
    ]
   },
   {
-   "number": 67881,
-   "title": "runtime: `linux/s390x` `ThreadSanitizer failed to allocate 0x7e0000 (8257536) bytes at address 900000180000 (errno: 12)` in QEMU",
-   "url": "https://github.com/golang/go/issues/67881",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation",
-    "arch-s390x",
-    "compiler/runtime"
-   ],
-   "updatedAt": "2026-09-21T22:34:48Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 69438,
    "title": "runtime: panic not generating a correct backtrace stack while crashing in cgo on ARM64 platform",
    "url": "https://github.com/golang/go/issues/69438",
@@ -1426,8 +1408,8 @@
     "NeedsFix",
     "release-blocker"
    ],
-   "updatedAt": "2026-11-26T19:07:30Z",
-   "checkedAt": "2026-11-27T12:28:44.019Z",
+   "updatedAt": "2026-12-08T17:37:36Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1668,8 +1650,25 @@
     "NeedsInvestigation",
     "compiler/runtime"
    ],
-   "updatedAt": "2026-12-07T02:28:36Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-08T22:33:28Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83151,
+   "title": "x/sys/unix: add Getattrlist and Fgetattrlist on darwin",
+   "url": "https://github.com/golang/go/issues/83151",
+   "labels": [
+    "help wanted",
+    "NeedsFix",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-12-09T07:30:59Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

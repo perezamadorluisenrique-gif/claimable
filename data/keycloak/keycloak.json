@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-08T02:05:34.978Z",
+ "visitedAt": "2026-12-09T12:49:42.289Z",
  "issues": [
   {
    "number": 9769,
@@ -462,6 +462,27 @@
    ]
   },
   {
+   "number": 38696,
+   "title": "Support for subgroups when evaluating permissions for the parent group",
+   "url": "https://github.com/keycloak/keycloak/issues/38696",
+   "labels": [
+    "kind/bug",
+    "area/admin/fine-grained-permissions",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-09T12:42:50Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "already assigned to @vramik",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/38696"
+   ]
+  },
+  {
    "number": 38854,
    "title": "Support JDBC driver com.amazonaws.secretsmanager.sql... for dynamic credentials via AWS Secrets Manager",
    "url": "https://github.com/keycloak/keycloak/issues/38854",
@@ -597,6 +618,30 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/43722#issuecomment-6412595691"
+   ]
+  },
+  {
+   "number": 44347,
+   "title": "CIBA Authentication Error Response Returns 400 Instead of 403 for access_denied",
+   "url": "https://github.com/keycloak/keycloak/issues/44347",
+   "labels": [
+    "area/oidc",
+    "kind/bug",
+    "help wanted",
+    "team/core-clients",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-09T00:36:12Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/44347",
+    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
+    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
+    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
    ]
   },
   {
@@ -1080,13 +1125,13 @@
     "priority/normal",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-11-10T10:51:46Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
+   "updatedAt": "2026-12-08T21:46:08Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
-   "reason": "PR #47765 by @tnorimat is already open against this issue",
+   "reason": "PR #55962 by @prathzzzz is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/47765"
+    "https://github.com/keycloak/keycloak/pull/55962"
    ]
   },
   {
@@ -1418,8 +1463,8 @@
     "team/core-protocols",
     "status/labeled-by-bot"
    ],
-   "updatedAt": "2026-12-07T22:49:05Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-09T02:10:01Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "PR #54397 by @The1TrueJoe is already open against this issue",
    "evidence": [
@@ -1966,16 +2011,13 @@
     "priority/normal",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-12-07T13:35:19Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-09T05:35:41Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "PR #55944 by @Chandra324 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/55309",
-    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
-    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
-    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/keycloak/keycloak/pull/55944"
    ]
   },
   {
@@ -2249,70 +2291,25 @@
    ]
   },
   {
-   "number": 55730,
-   "title": "Max Clients Limit client registration policy accepts a negative \"Max Clients Per Realm\" value",
-   "url": "https://github.com/keycloak/keycloak/issues/55730",
+   "number": 55794,
+   "title": "NPE (HTTP 500) in GET `/authentication/flows/{alias}/executions` while a sub-flow is being added to the same flow",
+   "url": "https://github.com/keycloak/keycloak/issues/55794",
    "labels": [
-    "area/oidc",
+    "area/authentication",
     "kind/bug",
     "help wanted",
     "status/auto-expire",
     "status/auto-bump",
     "priority/normal",
-    "team/core-protocols"
+    "team/core-authn"
    ],
-   "updatedAt": "2026-12-07T13:19:40Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-08T15:25:12Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
-   "reason": "PR #55820 by @Praiztl is already open against this issue",
+   "reason": "PR #55800 by @flipcyde101 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55820"
-   ]
-  },
-  {
-   "number": 55731,
-   "title": "Client scope \"Display order\" (gui.order) accepts non-integer values via the Admin API",
-   "url": "https://github.com/keycloak/keycloak/issues/55731",
-   "labels": [
-    "kind/bug",
-    "area/admin/api",
-    "help wanted",
-    "team/core-shared",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-12-07T13:58:06Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "discard",
-   "reason": "PR #55824 by @kccrcodes is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55824"
-   ]
-  },
-  {
-   "number": 55793,
-   "title": "SCIM - Sub attributes missing for complex attributes in /Schemas",
-   "url": "https://github.com/keycloak/keycloak/issues/55793",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "area/scim"
-   ],
-   "updatedAt": "2026-12-07T21:51:30Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "discard",
-   "reason": "PR #55798 by @Beehtrix is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55798"
+    "https://github.com/keycloak/keycloak/pull/55800"
    ]
   },
   {
@@ -2329,16 +2326,13 @@
     "status/auto-bump",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-12-07T14:08:25Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-09T10:57:49Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "@sksaddam007 claimed it today",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/55814",
-    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
-    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
-    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/keycloak/keycloak/issues/55814#issuecomment-7548753915"
    ]
   },
   {
@@ -2397,14 +2391,14 @@
     "status/auto-bump",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-12-07T13:10:08Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-09T12:06:45Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
-   "reason": "@amitakr0027 claimed it 2 days ago",
+   "reason": "PR #55987 by @prathzzzz is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dyokto/mustbreak/pull/11",
-    "https://github.com/keycloak/keycloak/issues/55831#issuecomment-7450412932"
+    "https://github.com/keycloak/keycloak/pull/55987",
+    "https://github.com/dyokto/mustbreak/pull/11"
    ]
   }
  ]

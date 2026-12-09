@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 128976,
  "description": "Production-Grade Container Scheduling and Management",
- "visitedAt": "2026-12-08T02:05:34.978Z",
+ "visitedAt": "2026-12-09T12:49:42.289Z",
  "issues": [
   {
    "number": 7961,
@@ -304,8 +304,8 @@
     "lifecycle/frozen",
     "triage/accepted"
    ],
-   "updatedAt": "2025-09-18T13:08:19Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-09T11:59:46Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "reservations",
    "reason": "PR #33 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+22 more)",
    "evidence": [
@@ -418,6 +418,28 @@
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/140123",
     "https://github.com/kubernetes/kubernetes/pull/117326"
+   ]
+  },
+  {
+   "number": 92911,
+   "title": "Investigate use of e2e framework's flake report",
+   "url": "https://github.com/kubernetes/kubernetes/issues/92911",
+   "labels": [
+    "kind/cleanup",
+    "kind/feature",
+    "help wanted",
+    "sig/testing",
+    "priority/important-longterm",
+    "lifecycle/frozen",
+    "area/e2e-test-framework"
+   ],
+   "updatedAt": "2026-12-08T15:41:44Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "PR #144802 by @soreavis is already open against this issue",
+   "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/kubernetes/kubernetes/pull/144802"
    ]
   },
   {
@@ -1061,26 +1083,6 @@
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/143670"
-   ]
-  },
-  {
-   "number": 121432,
-   "title": "Cleanup: validation errors which are conditional on another field",
-   "url": "https://github.com/kubernetes/kubernetes/issues/121432",
-   "labels": [
-    "help wanted",
-    "sig/docs",
-    "sig/architecture",
-    "needs-triage"
-   ],
-   "updatedAt": "2025-06-25T19:05:56Z",
-   "checkedAt": "2026-12-05T10:46:57.046Z",
-   "verdict": "discard",
-   "reason": "already assigned to @kaslin",
-   "evidence": [
-    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/kubernetes/kubernetes/issues/121432",
-    "https://github.com/kubernetes/kubernetes/issues/121432#issuecomment-1944266748"
    ]
   },
   {

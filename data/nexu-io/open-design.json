@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 106999,
  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
- "visitedAt": "2026-12-08T02:05:34.978Z",
+ "visitedAt": "2026-12-09T12:49:42.289Z",
  "issues": [
   {
    "number": 473,
@@ -990,6 +990,23 @@
    ]
   },
   {
+   "number": 5549,
+   "title": "Fix RTL layout alignment on home and workspace screens",
+   "url": "https://github.com/nexu-io/open-design/issues/5549",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-08T16:09:31Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "PR #9843 by @moamen-ui is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9843"
+   ]
+  },
+  {
    "number": 5568,
    "title": "Document Docker build resource requirements when GHCR image is not pullable",
    "url": "https://github.com/nexu-io/open-design/issues/5568",
@@ -1118,24 +1135,6 @@
    ]
   },
   {
-   "number": 6116,
-   "title": "`od conversation info` always 404s and reports it as `daemon-not-running`",
-   "url": "https://github.com/nexu-io/open-design/issues/6116",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-12T22:07:23Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #6129 by @PushkarP-404 is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/6129",
-    "https://github.com/nexu-io/open-design/pull/8669"
-   ]
-  },
-  {
    "number": 6136,
    "title": "[Bug]: packaged desktop can crash with Object has been destroyed during splash teardown",
    "url": "https://github.com/nexu-io/open-design/issues/6136",
@@ -1239,8 +1238,8 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-07T09:35:53Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-08T09:38:27Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "PR #8136 by @marcelokarval is already open against this issue",
    "evidence": [
@@ -1263,30 +1262,6 @@
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/pull/7011"
-   ]
-  },
-  {
-   "number": 6969,
-   "title": "Claude Code receives an unsupported SOCKS-only system proxy with no HTTP proxy override",
-   "url": "https://github.com/nexu-io/open-design/issues/6969",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-14T04:23:35Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "reservations",
-   "reason": "2 stale claims, the most recent by @lefarcen 54 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+3 more)",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/issues/6969#issuecomment-5772367253",
-    "https://github.com/nexu-io/open-design/blob/HEAD/apps/web/src/components/SettingsDialog.tsx",
-    "https://github.com/nexu-io/open-design/blob/HEAD/apps/daemon/src/app-config.ts",
-    "https://github.com/nexu-io/open-design/blob/HEAD/apps/daemon/src/runtimes/env.ts",
-    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
-    "https://docs.anthropic.com/en/docs/claude-code/corporate-proxy",
-    "https://github.com/nexu-io/open-design/issues/6969"
    ]
   },
   {
@@ -1386,13 +1361,14 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-10-17T01:48:52Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
+   "updatedAt": "2026-12-09T10:15:40Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "PR #8664 by @Diyoncrz18 is already open against this issue",
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/8664"
+    "https://github.com/nexu-io/open-design/pull/8664",
+    "https://github.com/nexu-io/open-design/pull/9836"
    ]
   },
   {
@@ -1801,24 +1777,6 @@
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/pull/8613"
-   ]
-  },
-  {
-   "number": 8638,
-   "title": "Compact model switcher on Home: add search; long provider-prefixed model names are indistinguishable",
-   "url": "https://github.com/nexu-io/open-design/issues/8638",
-   "labels": [
-    "enhancement",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-13T02:34:28Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #8642 by @marianif is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/8642",
-    "https://github.com/nexu-io/open-design/pull/8667"
    ]
   },
   {
@@ -2674,8 +2632,8 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-07T14:42:06Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-08T09:27:45Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "already assigned to @Kwickos",
    "evidence": [
@@ -2745,8 +2703,8 @@
     "feature",
     "type/feature"
    ],
-   "updatedAt": "2026-12-07T17:51:21Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-08T17:52:12Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "discard",
    "reason": "PR #9805 by @Labu1 is already open against this issue",
    "evidence": [
@@ -2790,6 +2748,23 @@
    ]
   },
   {
+   "number": 9816,
+   "title": "Connect the macOS app to a headless OpenDesign server over SSH",
+   "url": "https://github.com/nexu-io/open-design/issues/9816",
+   "labels": [
+    "help wanted",
+    "feature"
+   ],
+   "updatedAt": "2026-12-08T09:56:40Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "PR #5549 by @open-design-crew[bot] is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/5549"
+   ]
+  },
+  {
    "number": 9823,
    "title": "[Bug][CI]: every pull_request_target workflow fails with startup_failure since 2026-12-02 ~22:30 UTC (fork CI stuck at action_required)",
    "url": "https://github.com/nexu-io/open-design/issues/9823",
@@ -2797,8 +2772,8 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-07T17:44:43Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-08T17:42:02Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
    "verdict": "reservations",
    "reason": "4 paths named in the issue do not exist on `open-design`'s default branch — that is unlisted work: quality/plane, actions/workflows/, github/, actions/github-script@v8 (+3 more)",
    "evidence": [
@@ -2810,6 +2785,41 @@
     "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
     "https://docs.anthropic.com/en/docs/claude-code/skills"
+   ]
+  },
+  {
+   "number": 9828,
+   "title": "[Bug]: OpenCode connection test passes --pure, disabling external plugins that register models (e.g. Magpie)",
+   "url": "https://github.com/nexu-io/open-design/issues/9828",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-08T07:44:14Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "PR #9830 by @heysagnik is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9830"
+   ]
+  },
+  {
+   "number": 9847,
+   "title": "[Bug]: BYOK OpenAI-compatible runs drop /v1 from the base URL while the Settings connection test appends it",
+   "url": "https://github.com/nexu-io/open-design/issues/9847",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-09T01:37:12Z",
+   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "verdict": "discard",
+   "reason": "PR #9850 by @fancyboi999 is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9850"
    ]
   }
  ]
