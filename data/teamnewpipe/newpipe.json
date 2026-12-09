@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 40559,
  "description": "A libre lightweight streaming front-end for Android.",
- "visitedAt": "2026-12-05T19:17:14.962Z",
+ "visitedAt": "2026-12-09T00:44:43.712Z",
  "issues": [
   {
    "number": 105,
@@ -182,14 +182,35 @@
     "GUI",
     "search/sort"
    ],
-   "updatedAt": "2026-06-29T09:00:01Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
+   "updatedAt": "2026-12-06T20:29:53Z",
+   "checkedAt": "2026-12-09T00:44:43.712Z",
    "verdict": "reservations",
    "reason": "labelled `discussion` — scope may not be settled yet (+2 more)",
    "evidence": [
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/TeamNewPipe/NewPipe/issues/2251",
     "https://github.com/TeamNewPipe/NewPipe/issues/2251#issuecomment-733172202",
+    "https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe",
+    "https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 2282,
+   "title": "Feature Request: Filename include channel name and date in Download Dialog",
+   "url": "https://github.com/TeamNewPipe/NewPipe/issues/2282",
+   "labels": [
+    "feature request",
+    "help wanted",
+    "downloader",
+    "GUI"
+   ],
+   "updatedAt": "2026-12-06T20:22:30Z",
+   "checkedAt": "2026-12-09T00:44:43.712Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/TeamNewPipe/NewPipe/issues/2282",
     "https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe",
     "https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md"
    ]
@@ -465,7 +486,7 @@
   },
   {
    "number": 4952,
-   "title": "Show/Don't hide feed items when updating feed",
+   "title": "Keep subscription feed interactive during refresh and allow cancelling",
    "url": "https://github.com/TeamNewPipe/NewPipe/issues/4952",
    "labels": [
     "feature request",
@@ -474,8 +495,8 @@
     "GUI",
     "feed"
    ],
-   "updatedAt": "2026-11-15T23:58:35Z",
-   "checkedAt": "2026-11-18T14:03:59.541Z",
+   "updatedAt": "2026-12-08T17:11:23Z",
+   "checkedAt": "2026-12-09T00:44:43.712Z",
    "verdict": "discard",
    "reason": "PR #14043 by @0dminnimda is already open against this issue",
    "evidence": [
@@ -1441,8 +1462,8 @@
     "downloader",
     "player"
    ],
-   "updatedAt": "2026-05-28T09:41:26Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
+   "updatedAt": "2026-12-08T17:20:33Z",
+   "checkedAt": "2026-12-09T00:44:43.712Z",
    "verdict": "discard",
    "reason": "PR #12563 by @alimima is already open against this issue",
    "evidence": [
@@ -1775,15 +1796,17 @@
     "good first issue",
     "device/software specific"
    ],
-   "updatedAt": "2026-11-01T04:27:30Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "@RAMKUMAR0096 claimed it 13 days ago",
+   "updatedAt": "2026-12-06T21:04:09Z",
+   "checkedAt": "2026-12-09T00:44:43.712Z",
+   "verdict": "reservations",
+   "reason": "1 stale claim, the most recent by @RAMKUMAR0096 40 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+1 more)",
    "evidence": [
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/TeamNewPipe/NewPipe/issues/13866",
     "https://github.com/TeamNewPipe/NewPipe/issues/13866#issuecomment-6027944659",
-    "https://github.com/TeamNewPipe/NewPipe/issues/13866#issuecomment-6503503561"
+    "https://github.com/TeamNewPipe/NewPipe/issues/13866#issuecomment-6503503561",
+    "https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe",
+    "https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
   {
@@ -1803,6 +1826,27 @@
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/TeamNewPipe/NewPipe/issues/14065",
     "https://github.com/TeamNewPipe/NewPipe/issues/14065#issuecomment-7099719481"
+   ]
+  },
+  {
+   "number": 14096,
+   "title": "YouTube Music link that redirects to another video ID fails with \"UNPLAYABLE: This video is not available\"",
+   "url": "https://github.com/TeamNewPipe/NewPipe/issues/14096",
+   "labels": [
+    "bug",
+    "YouTube",
+    "requires extractor change",
+    "good first issue"
+   ],
+   "updatedAt": "2026-12-07T08:39:58Z",
+   "checkedAt": "2026-12-09T00:44:43.712Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/TeamNewPipe/NewPipe/issues/14096",
+    "https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe",
+    "https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   }
  ]
