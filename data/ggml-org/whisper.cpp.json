@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 55071,
  "description": "Port of OpenAI's Whisper model in C/C++",
- "visitedAt": "2026-12-03T18:14:24.608Z",
+ "visitedAt": "2026-12-10T19:44:53.681Z",
  "issues": [
   {
    "number": 64,
@@ -171,23 +171,6 @@
    "evidence": [
     "https://github.com/ggml-org/whisper.cpp/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/ggml-org/whisper.cpp/issues/89"
-   ]
-  },
-  {
-   "number": 339,
-   "title": "Lack of escaping in wts output",
-   "url": "https://github.com/ggml-org/whisper.cpp/issues/339",
-   "labels": [
-    "enhancement",
-    "good first issue"
-   ],
-   "updatedAt": "2022-12-29T12:00:08Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "discard",
-   "reason": "PR #4086 by @Aurora-NICExq is already open against this issue",
-   "evidence": [
-    "https://github.com/ggml-org/whisper.cpp/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ggml-org/whisper.cpp/pull/4086"
    ]
   },
   {

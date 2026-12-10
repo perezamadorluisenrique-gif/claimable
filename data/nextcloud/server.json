@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-12-09T12:49:42.289Z",
+ "visitedAt": "2026-12-10T19:44:53.681Z",
  "issues": [
   {
    "number": 722,
@@ -220,6 +220,27 @@
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/issues/10776"
+   ]
+  },
+  {
+   "number": 11334,
+   "title": "Allow group admins to assign any existing account to their managed groups",
+   "url": "https://github.com/nextcloud/server/issues/11334",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "1. to develop",
+    "feature: users and groups"
+   ],
+   "updatedAt": "2026-12-10T13:34:30Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "PR #53114 by @cushdog is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/53114",
+    "https://github.com/nextcloud/documentation/pull/13119"
    ]
   },
   {
@@ -1494,6 +1515,29 @@
    ]
   },
   {
+   "number": 38390,
+   "title": "Calendar Spam addressees turn up in \"Recently contacted\"",
+   "url": "https://github.com/nextcloud/server/issues/38390",
+   "labels": [
+    "bug",
+    "good first issue",
+    "3. to review",
+    "feature: dav",
+    "feature: carddav",
+    "25-feedback",
+    "feature: contacts"
+   ],
+   "updatedAt": "2026-12-10T13:34:24Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "already assigned to @ChristophWurst",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/38390"
+   ]
+  },
+  {
    "number": 38523,
    "title": "Set user status via occ CLI / API endpoint",
    "url": "https://github.com/nextcloud/server/issues/38523",
@@ -1898,137 +1942,6 @@
    ]
   },
   {
-   "number": 41203,
-   "title": "[Bug]: Calendar reminders not being sent if group name has special characters",
-   "url": "https://github.com/nextcloud/server/issues/41203",
-   "labels": [
-    "bug",
-    "good first issue",
-    "2. developing",
-    "feature: users and groups",
-    "feature: language/translations (l10n/i18n)",
-    "feature: caldav",
-    "27-feedback",
-    "hotspot: account names"
-   ],
-   "updatedAt": "2026-12-03T13:41:42Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #50868 by @matthias480 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/50868",
-    "https://github.com/nextcloud/server/pull/50867"
-   ]
-  },
-  {
-   "number": 41210,
-   "title": "[Bug]: Same Site Cookies Not Set if First Request has Cookies (412 Precondition Failed)",
-   "url": "https://github.com/nextcloud/server/issues/41210",
-   "labels": [
-    "bug",
-    "good first issue",
-    "2. developing",
-    "feature: dav",
-    "feature: caldav",
-    "feature: carddav",
-    "25-feedback"
-   ],
-   "updatedAt": "2026-12-03T13:41:37Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #44574 by @pointhi is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/44574"
-   ]
-  },
-  {
-   "number": 41313,
-   "title": "[Bug]: Inactive users are prompted to share the resource with (groupfolders)",
-   "url": "https://github.com/nextcloud/server/issues/41313",
-   "labels": [
-    "bug",
-    "good first issue",
-    "feature: sharing",
-    "0. Needs triage",
-    "feature: users and groups",
-    "27-feedback"
-   ],
-   "updatedAt": "2026-12-03T13:41:23Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/41313",
-    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 41496,
-   "title": "[Bug]: Missing login window margin",
-   "url": "https://github.com/nextcloud/server/issues/41496",
-   "labels": [
-    "bug",
-    "design",
-    "good first issue",
-    "1. to develop",
-    "feature: authentication",
-    "27-feedback"
-   ],
-   "updatedAt": "2026-12-03T13:41:00Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "open 37 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+2 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/41496",
-    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 41543,
-   "title": "Show active locale or language when either are forced rather than misleading `No locale set`",
-   "url": "https://github.com/nextcloud/server/issues/41543",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "2. developing",
-    "feature: settings",
-    "feature: language/translations (l10n/i18n)",
-    "javascript"
-   ],
-   "updatedAt": "2026-12-03T13:40:56Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #53364 by @arc64 is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/53364"
-   ]
-  },
-  {
-   "number": 41801,
-   "title": "Expose \"color primary element text\" via server capabilities",
-   "url": "https://github.com/nextcloud/server/issues/41801",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop"
-   ],
-   "updatedAt": "2026-12-03T13:40:23Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "already assigned to @nickvergessen",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/41801"
-   ]
-  },
-  {
    "number": 46878,
    "title": "[dashboard] Greetings and avatar initials should respect consciously chosen display names",
    "url": "https://github.com/nextcloud/server/issues/46878",
@@ -2046,6 +1959,27 @@
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/pull/66517",
     "https://github.com/nextcloud/server/pull/66796"
+   ]
+  },
+  {
+   "number": 47827,
+   "title": "Migrate all remaining routes to use FrontpageRoute/ApiRoute attributes",
+   "url": "https://github.com/nextcloud/server/issues/47827",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "1. to develop"
+   ],
+   "updatedAt": "2026-12-10T13:34:18Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "reservations",
+   "reason": "only 26% of recently closed PRs were merged — most contributions get rejected or abandoned here (+2 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/47827",
+    "https://docs.nextcloud.com/server/latest/developer_manual/",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
   {
@@ -2069,6 +2003,28 @@
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/pull/67769"
+   ]
+  },
+  {
+   "number": 56041,
+   "title": "[Bug]: File validity char encoding issue",
+   "url": "https://github.com/nextcloud/server/issues/56041",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: files",
+    "hotspot: filenames",
+    "33-feedback"
+   ],
+   "updatedAt": "2026-12-10T13:34:12Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "already assigned to @skjnldsv",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/56041"
    ]
   },
   {
@@ -2117,6 +2073,26 @@
    ]
   },
   {
+   "number": 61195,
+   "title": "Enforce all test suites calling parent::setUp and parent::tearDown",
+   "url": "https://github.com/nextcloud/server/issues/61195",
+   "labels": [
+    "good first issue",
+    "3. to review",
+    "php",
+    "tests"
+   ],
+   "updatedAt": "2026-12-10T13:10:43Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "PR #68047 by @solracsf is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/68047"
+   ]
+  },
+  {
    "number": 61290,
    "title": "Federated calendar sync deletion crashes in CalDavBackend with CachedCalendarObjectDeletedEvent TypeError",
    "url": "https://github.com/nextcloud/server/issues/61290",
@@ -2128,18 +2104,14 @@
     "feature: caldav",
     "33-feedback"
    ],
-   "updatedAt": "2026-12-09T08:45:17Z",
-   "checkedAt": "2026-12-09T12:49:42.289Z",
-   "verdict": "reservations",
-   "reason": "labelled `0. Needs triage` — scope may not be settled yet (+3 more)",
+   "updatedAt": "2026-12-10T09:09:54Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "PR #68053 by @davidmedeel is already open against this issue",
    "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/61290",
-    "https://github.com/nextcloud/server/blob/HEAD/apps/dav/lib/CalDAV/CalDavBackend.php",
-    "https://github.com/nextcloud/server/blob/HEAD/apps/dav/lib/CalDAV/Federation/FederatedCalendarSyncService.php",
-    "https://github.com/nextcloud/server/blob/HEAD/apps/dav/lib/BackgroundJob/FederatedCalendarPeriodicSyncJob.php",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+    "https://github.com/nextcloud/server/pull/68053"
    ]
   },
   {
@@ -2348,6 +2320,25 @@
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/issues/67307"
+   ]
+  },
+  {
+   "number": 67406,
+   "title": "Versions tab offers \"Name this version\", \"Restore version\" and \"Delete version\" to the recipient of a read-only file share: it checks `Permission.UPDATE`/`DELETE` instead of `Permission.WRITE`",
+   "url": "https://github.com/nextcloud/server/issues/67406",
+   "labels": [
+    "good first issue",
+    "1. to develop",
+    "35-feedback"
+   ],
+   "updatedAt": "2026-12-09T18:46:06Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "@CoderShanto claimed it yesterday",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/67406#issuecomment-7562054750"
    ]
   },
   {

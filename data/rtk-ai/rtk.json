@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 86093,
  "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
- "visitedAt": "2026-12-07T11:37:27.583Z",
+ "visitedAt": "2026-12-10T19:44:53.681Z",
  "issues": [
   {
    "number": 294,
@@ -166,12 +166,11 @@
     "priority:high",
     "area:cli"
    ],
-   "updatedAt": "2026-11-13T21:15:30Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-12-07T22:16:12Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #2478 by @ousamabenyounes is already open against this issue",
    "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/2478",
     "https://github.com/rtk-ai/rtk/pull/293"
@@ -751,12 +750,11 @@
     "priority:high",
     "area:cli"
    ],
-   "updatedAt": "2026-11-17T00:32:27Z",
-   "checkedAt": "2026-11-17T04:31:55.832Z",
+   "updatedAt": "2026-12-10T00:28:11Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #3577 by @hesam-oxe is already open against this issue",
    "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/3577",
     "https://github.com/rtk-ai/rtk/pull/4094",
@@ -948,16 +946,13 @@
     "priority:high",
     "area:cli"
    ],
-   "updatedAt": "2026-11-28T17:49:14Z",
-   "checkedAt": "2026-12-01T02:14:09.053Z",
-   "verdict": "reservations",
-   "reason": "only 28% of recently closed PRs were merged — most contributions get rejected or abandoned here",
+   "updatedAt": "2026-12-09T02:22:53Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "PR #5454 by @abdul-karim-mia is already open against this issue",
    "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/issues/2896",
-    "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
+    "https://github.com/rtk-ai/rtk/pull/5454"
    ]
   },
   {
@@ -2654,8 +2649,8 @@
     "area:cli",
     "priority:medium"
    ],
-   "updatedAt": "2026-12-05T02:15:42Z",
-   "checkedAt": "2026-12-07T11:37:27.583Z",
+   "updatedAt": "2026-12-10T00:54:46Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #5424 by @brainbudt is already open against this issue",
    "evidence": [

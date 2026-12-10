@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 133933,
  "description": "LLM inference in C/C++",
- "visitedAt": "2026-12-03T18:14:24.608Z",
+ "visitedAt": "2026-12-10T19:44:53.681Z",
  "issues": [
   {
    "number": 231,
@@ -442,18 +442,17 @@
     "enhancement",
     "help wanted"
    ],
-   "updatedAt": "2026-08-21T08:35:26Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
+   "updatedAt": "2026-12-08T15:05:52Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "reservations",
-   "reason": "PR #778 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
+   "reason": "PR #778 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
    "evidence": [
     "https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/huggingface/huggingface.js/pull/778",
     "https://github.com/microsoft/winget-pkgs/pull/441696",
     "https://github.com/ggml-org/llama.cpp/issues/8188",
     "https://github.com/ggml-org/llama.cpp/blob/HEAD/README.md",
-    "https://github.com/ggml-org/llama.cpp/wiki/Modules",
-    "https://github.com/ggml-org/llama.cpp/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/ggml-org/llama.cpp/wiki/Modules"
    ]
   },
   {
@@ -484,16 +483,15 @@
     "research 🔬",
     "roadmap"
    ],
-   "updatedAt": "2026-09-12T19:57:07Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
+   "updatedAt": "2026-12-09T02:13:59Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/ggml-org/llama.cpp/wiki/Modules) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "reason": "setup instructions live outside the repository (https://github.com/ggml-org/llama.cpp/wiki/Modules) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
     "https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/ggml-org/llama.cpp/issues/10453",
     "https://github.com/ggml-org/llama.cpp/blob/HEAD/README.md",
-    "https://github.com/ggml-org/llama.cpp/wiki/Modules",
-    "https://github.com/ggml-org/llama.cpp/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/ggml-org/llama.cpp/wiki/Modules"
    ]
   },
   {
@@ -584,8 +582,8 @@
     "enhancement",
     "good first issue"
    ],
-   "updatedAt": "2026-11-28T08:51:53Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "updatedAt": "2026-12-09T16:38:08Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #819 by @loci-dev is already open against this issue",
    "evidence": [
@@ -654,13 +652,12 @@
     "performance",
     "low severity"
    ],
-   "updatedAt": "2026-11-02T05:17:10Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
+   "updatedAt": "2026-12-06T06:26:57Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
-   "reason": "PR #19971 by @hobostay is already open against this issue",
+   "reason": "PR #23905 by @Iamsujithd is already open against this issue",
    "evidence": [
     "https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ggml-org/llama.cpp/pull/19971",
     "https://github.com/ggml-org/llama.cpp/pull/23905",
     "https://github.com/ggml-org/llama.cpp/pull/25261",
     "https://github.com/ggml-org/llama.cpp/pull/27031",

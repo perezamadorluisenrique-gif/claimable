@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 91851,
  "description": "An extremely fast Python package and project manager, written in Rust.",
- "visitedAt": "2026-12-03T18:14:24.608Z",
+ "visitedAt": "2026-12-10T19:44:53.681Z",
  "issues": [
   {
    "number": 411,
@@ -151,15 +151,13 @@
     "internal:testing",
     "area:windows"
    ],
-   "updatedAt": "2024-05-23T02:04:52Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "reservations",
-   "reason": "open 30 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
+   "updatedAt": "2026-12-09T15:49:47Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "PR #23648 by @AiLunSin is already open against this issue",
    "evidence": [
     "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/astral-sh/uv/issues/3709",
-    "https://github.com/astral-sh/uv/blob/HEAD/CONTRIBUTING.md",
-    "https://trio.readthedocs.io/\">Trio</a>'s"
+    "https://github.com/astral-sh/uv/pull/23648"
    ]
   },
   {
@@ -189,8 +187,8 @@
     "help wanted",
     "area:configuration"
    ],
-   "updatedAt": "2026-07-09T22:59:43Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-12-09T21:43:00Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #20310 by @09Catho is already open against this issue",
    "evidence": [
@@ -623,8 +621,8 @@
     "enhancement",
     "help wanted"
    ],
-   "updatedAt": "2026-03-02T14:35:56Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-12-05T09:04:47Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "reservations",
    "reason": "PR #10781 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
    "evidence": [
@@ -801,24 +799,6 @@
    "evidence": [
     "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/astral-sh/uv/pull/18584"
-   ]
-  },
-  {
-   "number": 12988,
-   "title": "Improve UX when `uv add` or `uv sync` are run in a directory with no `pyproject.toml`",
-   "url": "https://github.com/astral-sh/uv/issues/12988",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "area:error-messages"
-   ],
-   "updatedAt": "2026-12-01T09:29:00Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #13021 by @eduardorittner is already open against this issue",
-   "evidence": [
-    "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/astral-sh/uv/pull/13021"
    ]
   },
   {

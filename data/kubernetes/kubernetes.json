@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 128976,
  "description": "Production-Grade Container Scheduling and Management",
- "visitedAt": "2026-12-09T12:49:42.289Z",
+ "visitedAt": "2026-12-10T19:44:53.681Z",
  "issues": [
   {
    "number": 7961,
@@ -334,13 +334,14 @@
     "wg/security-audit",
     "triage/accepted"
    ],
-   "updatedAt": "2026-06-17T19:56:33Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-09T20:24:38Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #139700 by @wilmerdooley is already open against this issue",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/kubernetes/kubernetes/pull/139700"
+    "https://github.com/kubernetes/kubernetes/pull/139700",
+    "https://github.com/kubernetes/kubernetes/pull/144840"
    ]
   },
   {

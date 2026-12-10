@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-09T12:49:42.289Z",
+ "visitedAt": "2026-12-10T19:44:53.681Z",
  "issues": [
   {
    "number": 9769,
@@ -375,6 +375,26 @@
    ]
   },
   {
+   "number": 33687,
+   "title": "Forms in the admin console should strip their white-space by default",
+   "url": "https://github.com/keycloak/keycloak/issues/33687",
+   "labels": [
+    "kind/enhancement",
+    "area/admin/ui",
+    "help wanted",
+    "team/core-shared",
+    "priority/low"
+   ],
+   "updatedAt": "2026-12-09T19:23:46Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "@Kumaragurumpk2 claimed it yesterday",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/33687#issuecomment-7563057149"
+   ]
+  },
+  {
    "number": 34763,
    "title": "In User Profile attribute config, Multivalued toggle is confusing",
    "url": "https://github.com/keycloak/keycloak/issues/34763",
@@ -733,27 +753,6 @@
    ]
   },
   {
-   "number": 46575,
-   "title": "Clustered LDAP: Component update triggers concurrent KEYCLOAK_GROUP inserts causing duplicate key violations",
-   "url": "https://github.com/keycloak/keycloak/issues/46575",
-   "labels": [
-    "kind/bug",
-    "area/ldap",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-10-21T08:28:21Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54208 by @Rishavbhattarai is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54208"
-   ]
-  },
-  {
    "number": 48902,
    "title": "[OID4VCI] Pre-Authorized Code Replay",
    "url": "https://github.com/keycloak/keycloak/issues/48902",
@@ -936,6 +935,29 @@
    ]
   },
   {
+   "number": 52102,
+   "title": "Disabling a feature (e.g. organization, webauthn) does not clean up realm data that references the associated provider, causing Admin Console errors and broken login flows",
+   "url": "https://github.com/keycloak/keycloak/issues/52102",
+   "labels": [
+    "kind/bug",
+    "area/core",
+    "help wanted",
+    "team/core-shared",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-protocols"
+   ],
+   "updatedAt": "2026-12-10T00:58:10Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "PR #50458 by @knoobie is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/50458"
+   ]
+  },
+  {
    "number": 52578,
    "title": "SecureRedirectUrisEnforcerExecutor enforces PostLogoutRedirectURIs only on CRUD operations",
    "url": "https://github.com/keycloak/keycloak/issues/52578",
@@ -955,28 +977,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55704"
-   ]
-  },
-  {
-   "number": 52725,
-   "title": "OTPFormAuthenticator succeeds with credential type 'otp', but the terminal LOGIN event does not retain it; WebAuthn does.",
-   "url": "https://github.com/keycloak/keycloak/issues/52725",
-   "labels": [
-    "area/authentication",
-    "kind/bug",
-    "help wanted",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "team/core-authn"
-   ],
-   "updatedAt": "2026-10-24T21:56:55Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54318 by @atiqur-rahman-pro is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54318"
    ]
   },
   {
@@ -1067,28 +1067,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/53485"
-   ]
-  },
-  {
-   "number": 53270,
-   "title": "notEmail password policy compares against the username during registration",
-   "url": "https://github.com/keycloak/keycloak/issues/53270",
-   "labels": [
-    "area/authentication",
-    "kind/bug",
-    "help wanted",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-authn"
-   ],
-   "updatedAt": "2026-10-21T08:15:24Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53604 by @opensourcezeal is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53604"
    ]
   },
   {
@@ -1463,8 +1441,8 @@
     "team/core-protocols",
     "status/labeled-by-bot"
    ],
-   "updatedAt": "2026-12-09T02:10:01Z",
-   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "updatedAt": "2026-12-09T22:30:59Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #54397 by @The1TrueJoe is already open against this issue",
    "evidence": [
@@ -2011,8 +1989,8 @@
     "priority/normal",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-12-09T05:35:41Z",
-   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "updatedAt": "2026-12-10T14:31:17Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #55944 by @Chandra324 is already open against this issue",
    "evidence": [
@@ -2033,14 +2011,13 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-03T16:58:29Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "updatedAt": "2026-12-10T14:26:21Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #55631 by @tkyjovsk is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55631",
-    "https://github.com/keycloak/keycloak/pull/55635"
+    "https://github.com/keycloak/keycloak/pull/55631"
    ]
   },
   {
@@ -2100,13 +2077,13 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-07T18:26:07Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-10T18:50:37Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
-   "reason": "PR #55591 by @sakshichitnis27 is already open against this issue",
+   "reason": "PR #56097 by @pedroigor is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55591"
+    "https://github.com/keycloak/keycloak/pull/56097"
    ]
   },
   {
@@ -2154,28 +2131,6 @@
    ]
   },
   {
-   "number": 55590,
-   "title": "UMA permission tickets can be created for scopes not assigned to the resource",
-   "url": "https://github.com/keycloak/keycloak/issues/55590",
-   "labels": [
-    "area/authorization-services",
-    "kind/bug",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-12-07T19:43:30Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "discard",
-   "reason": "PR #55908 by @pedroigor is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55908"
-   ]
-  },
-  {
    "number": 55594,
    "title": "[CIMD] Loopback redirect URI with a registered port rejects any other port (breaks VS Code port fallback)",
    "url": "https://github.com/keycloak/keycloak/issues/55594",
@@ -2195,28 +2150,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55913"
-   ]
-  },
-  {
-   "number": 55607,
-   "title": "SCIM PATCH with a filter on emails[type eq \"work\"] is rejected, so Microsoft Entra ID cannot change a user's email or disable them",
-   "url": "https://github.com/keycloak/keycloak/issues/55607",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "area/scim"
-   ],
-   "updatedAt": "2026-12-07T21:46:26Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "discard",
-   "reason": "PR #55611 by @Prasad484 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55611"
    ]
   },
   {
@@ -2399,6 +2332,74 @@
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55987",
     "https://github.com/dyokto/mustbreak/pull/11"
+   ]
+  },
+  {
+   "number": 55855,
+   "title": "Workflows: event-based activation and restart are silently skipped on non-primary clusters with the `stateless` feature (multi-cluster)",
+   "url": "https://github.com/keycloak/keycloak/issues/55855",
+   "labels": [
+    "kind/bug",
+    "area/core",
+    "help wanted",
+    "team/core-iam",
+    "team/core-shared",
+    "status/auto-bump",
+    "priority/normal",
+    "area/workflows"
+   ],
+   "updatedAt": "2026-12-09T22:49:01Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "PR #56031 by @azizu06 is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56031"
+   ]
+  },
+  {
+   "number": 56002,
+   "title": "local-date validator accepts a valid date followed by trailing text",
+   "url": "https://github.com/keycloak/keycloak/issues/56002",
+   "labels": [
+    "kind/bug",
+    "area/user-profile",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-09T20:19:33Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "PR #56004 by @Manoj7ar is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56004"
+   ]
+  },
+  {
+   "number": 56059,
+   "title": "Selecting one realm client profile checks other profiles in the Add client profile dialog",
+   "url": "https://github.com/keycloak/keycloak/issues/56059",
+   "labels": [
+    "kind/bug",
+    "area/admin/ui",
+    "help wanted",
+    "team/core-shared",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "backport/26.8"
+   ],
+   "updatedAt": "2026-12-10T11:13:56Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "PR #56060 by @mabartos is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56060"
    ]
   }
  ]

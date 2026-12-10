@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-09T12:49:42.289Z",
+ "visitedAt": "2026-12-10T19:44:53.681Z",
  "issues": [
   {
    "number": 7175,
@@ -121,6 +121,24 @@
    ],
    "updatedAt": "2026-11-04T14:39:32Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 22274,
+   "title": "crypto/tls: implement OCSP Must-Staple",
+   "url": "https://github.com/golang/go/issues/22274",
+   "labels": [
+    "help wanted",
+    "Proposal-Accepted",
+    "NeedsFix",
+    "Proposal-Crypto"
+   ],
+   "updatedAt": "2026-12-10T05:10:43Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -367,59 +385,6 @@
    ]
   },
   {
-   "number": 36801,
-   "title": "x/review/git-codereview: skip tests that require \"gofmt\" binary when it's not available",
-   "url": "https://github.com/golang/go/issues/36801",
-   "labels": [
-    "Testing",
-    "help wanted",
-    "FixPending"
-   ],
-   "updatedAt": "2026-09-22T02:27:15Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 37552,
-   "title": "cmd/go: a /.. after a ... in an importpath pattern is confusing",
-   "url": "https://github.com/golang/go/issues/37552",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "GoCommand"
-   ],
-   "updatedAt": "2026-09-24T11:01:14Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 38244,
-   "title": "cmd/go: -buildmode=c-shared without specifying output file fails does not add .dll extension on Windows and .so extension on linux",
-   "url": "https://github.com/golang/go/issues/38244",
-   "labels": [
-    "help wanted",
-    "OS-Windows",
-    "NeedsInvestigation",
-    "GoCommand",
-    "cgo"
-   ],
-   "updatedAt": "2026-09-23T10:43:41Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 39627,
    "title": "x/pkgsite: support launchpad.net in source.ModuleInfo",
    "url": "https://github.com/golang/go/issues/39627",
@@ -641,6 +606,24 @@
    ],
    "updatedAt": "2026-11-02T21:18:31Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 57963,
+   "title": "x/tools/gopls: add analyzer that reports broken doc links",
+   "url": "https://github.com/golang/go/issues/57963",
+   "labels": [
+    "help wanted",
+    "FeatureRequest",
+    "gopls",
+    "Analysis"
+   ],
+   "updatedAt": "2026-12-10T14:28:51Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1408,8 +1391,8 @@
     "NeedsFix",
     "release-blocker"
    ],
-   "updatedAt": "2026-12-08T17:37:36Z",
-   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "updatedAt": "2026-12-10T16:32:19Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1650,8 +1633,8 @@
     "NeedsInvestigation",
     "compiler/runtime"
    ],
-   "updatedAt": "2026-12-08T22:33:28Z",
-   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "updatedAt": "2026-12-09T13:49:24Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1667,8 +1650,8 @@
     "NeedsFix",
     "compiler/runtime"
    ],
-   "updatedAt": "2026-12-09T07:30:59Z",
-   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "updatedAt": "2026-12-10T06:44:25Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1694,15 +1677,16 @@
   },
   {
    "number": 83178,
-   "title": "text/template: float32 and complex64 constants are rounded twice",
+   "title": "proposal: text/template/parse: add NumberNode.Float32 and NumberNode.Complex64",
    "url": "https://github.com/golang/go/issues/83178",
    "labels": [
     "help wanted",
+    "Proposal",
     "FixPending",
     "BugReport"
    ],
-   "updatedAt": "2026-11-27T18:30:16Z",
-   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "updatedAt": "2026-12-10T03:08:24Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1752,8 +1736,25 @@
     "gopls",
     "Tools"
    ],
-   "updatedAt": "2026-12-07T15:38:47Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-09T19:47:13Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83866,
+   "title": "x/tools/gopls: semantic token modifiers for receivers, block-local variables, package-level constants and shadowing uses",
+   "url": "https://github.com/golang/go/issues/83866",
+   "labels": [
+    "help wanted",
+    "gopls",
+    "Tools"
+   ],
+   "updatedAt": "2026-12-10T18:41:35Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

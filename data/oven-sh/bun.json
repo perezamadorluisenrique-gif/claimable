@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 96744,
  "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
- "visitedAt": "2026-12-03T18:14:24.608Z",
+ "visitedAt": "2026-12-10T19:44:53.681Z",
  "issues": [
   {
    "number": 2467,
@@ -439,15 +439,14 @@
     "console",
     "confirmed bug"
    ],
-   "updatedAt": "2026-09-05T20:37:01Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-12-06T18:34:36Z",
+   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "PR #16 by @PermaShip is already open against this issue",
    "evidence": [
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/PermaShip/bun/pull/16",
-    "https://github.com/oven-sh/bun/pull/32638",
     "https://github.com/oven-sh/bun/pull/37128",
     "https://github.com/juliopolycarpo/mangostudio/pull/769"
    ]
@@ -471,27 +470,6 @@
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/oven-sh/bun/pull/37128",
     "https://github.com/oven-sh/bun/pull/49908"
-   ]
-  },
-  {
-   "number": 21361,
-   "title": "Misleading error message \"URL must not be a blank string\" when URL is a non-string value which does not stringify to a fully valid URL with a hostname",
-   "url": "https://github.com/oven-sh/bun/issues/21361",
-   "labels": [
-    "bug",
-    "good first issue",
-    "web:fetch",
-    "confirmed bug"
-   ],
-   "updatedAt": "2026-09-19T01:21:37Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #43389 by @TastyHeadphones is already open against this issue",
-   "evidence": [
-    "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/oven-sh/bun/pull/43389",
-    "https://github.com/oven-sh/bun/pull/46528"
    ]
   },
   {
