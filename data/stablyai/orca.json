@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 121250,
  "description": "Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.",
- "visitedAt": "2026-12-02T16:11:44.132Z",
+ "visitedAt": "2026-12-10T04:12:04.472Z",
  "issues": [
   {
    "number": 8476,
@@ -72,14 +72,13 @@
     "help wanted",
     "os:Windows"
    ],
-   "updatedAt": "2026-10-23T14:22:37Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-03T10:08:44Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
    "verdict": "discard",
    "reason": "PR #13167 by @OrcaWin is already open against this issue",
    "evidence": [
     "https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/stablyai/orca/pull/13167",
-    "https://github.com/stablyai/orca/pull/27750",
     "https://github.com/stablyai/orca/pull/13207",
     "https://github.com/stablyai/orca/pull/13474",
     "https://github.com/stablyai/orca/pull/27690"
@@ -151,13 +150,15 @@
     "help wanted",
     "os:Windows"
    ],
-   "updatedAt": "2026-11-18T16:56:05Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
+   "updatedAt": "2026-12-07T15:12:54Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
    "verdict": "discard",
    "reason": "PR #23603 by @toratsugumi37 is already open against this issue",
    "evidence": [
     "https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/stablyai/orca/pull/23603"
+    "https://github.com/stablyai/orca/pull/23603",
+    "https://github.com/stablyai/orca/pull/59308",
+    "https://github.com/stablyai/orca/pull/59559"
    ]
   }
  ]

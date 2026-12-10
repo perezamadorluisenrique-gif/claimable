@@ -4,7 +4,7 @@
  "language": "Python",
  "stars": 145496,
  "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
- "visitedAt": "2026-12-02T16:11:44.132Z",
+ "visitedAt": "2026-12-10T04:12:04.472Z",
  "issues": [
   {
    "number": 3600,
@@ -29,12 +29,34 @@
     "help wanted",
     "good first issue"
    ],
-   "updatedAt": "2026-11-17T13:15:56Z",
-   "checkedAt": "2026-11-18T04:26:13.835Z",
+   "updatedAt": "2026-12-05T14:22:08Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
    "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "reason": "PR #5014 by @Yi-111-a is already open against this issue",
    "evidence": [
-    "https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+is%3Aclosed"
+    "https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/Graphify-Labs/graphify/pull/5014",
+    "https://github.com/Graphify-Labs/graphify/pull/5309",
+    "https://github.com/Graphify-Labs/graphify/pull/5802"
+   ]
+  },
+  {
+   "number": 5735,
+   "title": "Add a VB6 (classic Visual Basic 6) extractor: .frm, .bas, .cls",
+   "url": "https://github.com/Graphify-Labs/graphify/issues/5735",
+   "labels": [
+    "enhancement",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-09T18:18:13Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "verdict": "discard",
+   "reason": "PR #5795 by @Gaurav-meena95 is already open against this issue",
+   "evidence": [
+    "https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/Graphify-Labs/graphify/pull/5795"
    ]
   }
  ]

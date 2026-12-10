@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 33512,
  "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
- "visitedAt": "2026-12-06T19:18:24.562Z",
+ "visitedAt": "2026-12-10T04:12:04.472Z",
  "issues": [
   {
    "number": 2272,
@@ -79,24 +79,6 @@
     "https://github.com/alibaba/nacos/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/alibaba/nacos/issues/13535",
     "https://github.com/alibaba/nacos/issues/13535#issuecomment-5820371735"
-   ]
-  },
-  {
-   "number": 16091,
-   "title": "[Bug] Native executable fails at startup: DataSourceAutoConfiguration has no URL for MySQL or PostgreSQL builds",
-   "url": "https://github.com/alibaba/nacos/issues/16091",
-   "labels": [
-    "help wanted",
-    "kind/research"
-   ],
-   "updatedAt": "2026-12-01T05:47:31Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
-   "verdict": "discard",
-   "reason": "PR #16104 by @iyuan7 is already open against this issue",
-   "evidence": [
-    "https://github.com/alibaba/nacos/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/alibaba/nacos/pull/16104",
-    "https://github.com/nacos-group/nacos-docker/pull/532"
    ]
   }
  ]

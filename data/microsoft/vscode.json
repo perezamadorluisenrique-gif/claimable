@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 195263,
  "description": "Visual Studio Code",
- "visitedAt": "2026-12-02T16:11:44.132Z",
+ "visitedAt": "2026-12-10T04:12:04.472Z",
  "issues": [
   {
    "number": 164,
@@ -159,25 +159,6 @@
    ]
   },
   {
-   "number": 43111,
-   "title": "[css] Lab colors and other CSS Color Module Level 4 features",
-   "url": "https://github.com/microsoft/vscode/issues/43111",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "verified",
-    "css-less-scss"
-   ],
-   "updatedAt": "2026-07-13T17:23:21Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @aeschli",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/43111"
-   ]
-  },
-  {
    "number": 43671,
    "title": "\"Download Now\" button should respect the used installation method on Linux",
    "url": "https://github.com/microsoft/vscode/issues/43671",
@@ -292,45 +273,6 @@
    ]
   },
   {
-   "number": 81231,
-   "title": "Remote terminals don't resolve variables when restored on startup",
-   "url": "https://github.com/microsoft/vscode/issues/81231",
-   "labels": [
-    "bug",
-    "help wanted",
-    "remote",
-    "terminal-process"
-   ],
-   "updatedAt": "2026-07-17T14:04:36Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #318008 by @vs-code-engineering[bot] is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/318008"
-   ]
-  },
-  {
-   "number": 100225,
-   "title": "Data corruptted when pasting large JSON in the terminal (or via sendText)",
-   "url": "https://github.com/microsoft/vscode/issues/100225",
-   "labels": [
-    "bug",
-    "help wanted",
-    "macos",
-    "confirmed",
-    "terminal-input"
-   ],
-   "updatedAt": "2026-07-17T14:04:37Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #328183 by @vivekjm is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/328183"
-   ]
-  },
-  {
    "number": 100274,
    "title": "Git - Support `subst` drives",
    "url": "https://github.com/microsoft/vscode/issues/100274",
@@ -348,6 +290,24 @@
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/Sumit1993/mage-memory/pull/182",
     "https://github.com/microsoft/vscode/issues/100274"
+   ]
+  },
+  {
+   "number": 101519,
+   "title": "Git - File watcher events should respect `.gitignore`",
+   "url": "https://github.com/microsoft/vscode/issues/101519",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "git"
+   ],
+   "updatedAt": "2026-12-09T22:21:07Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "verdict": "discard",
+   "reason": "already assigned to @lszomoru",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/101519"
    ]
   },
   {
@@ -428,14 +388,13 @@
     "scm",
     "team-low-hanging"
    ],
-   "updatedAt": "2026-10-26T13:44:31Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-05T15:01:49Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
    "verdict": "discard",
-   "reason": "already assigned to @lszomoru",
+   "reason": "PR #352147 by @zaccesss is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/116755",
-    "https://github.com/microsoft/vscode/issues/116755#issuecomment-6417531552"
+    "https://github.com/microsoft/vscode/pull/352147"
    ]
   },
   {
@@ -819,25 +778,6 @@
    ]
   },
   {
-   "number": 167335,
-   "title": "Support Nushell when resolving the shell environment",
-   "url": "https://github.com/microsoft/vscode/issues/167335",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "workbench-os-integration"
-   ],
-   "updatedAt": "2026-08-13T11:12:34Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @deepak1556",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/169861",
-    "https://github.com/microsoft/vscode/issues/167335"
-   ]
-  },
-  {
    "number": 170868,
    "title": "Adapt the bash of busybox.",
    "url": "https://github.com/microsoft/vscode/issues/170868",
@@ -1149,6 +1089,24 @@
    ]
   },
   {
+   "number": 197374,
+   "title": "Markdown preview is not automatically opened when md file is opened via command-line and no VS code instance was already running",
+   "url": "https://github.com/microsoft/vscode/issues/197374",
+   "labels": [
+    "bug",
+    "help wanted",
+    "custom-editors"
+   ],
+   "updatedAt": "2026-12-09T19:15:48Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "verdict": "discard",
+   "reason": "already assigned to @mjbvz",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/197374"
+   ]
+  },
+  {
    "number": 199953,
    "title": "Aux window: should change the cursor style within the dropping area",
    "url": "https://github.com/microsoft/vscode/issues/199953",
@@ -1165,6 +1123,25 @@
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/296448"
+   ]
+  },
+  {
+   "number": 201884,
+   "title": "TabInputWebview viewType comment is inaccurate/unclear or there is a bug in viewType",
+   "url": "https://github.com/microsoft/vscode/issues/201884",
+   "labels": [
+    "bug",
+    "help wanted",
+    "api",
+    "webview"
+   ],
+   "updatedAt": "2026-12-09T04:40:02Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "verdict": "discard",
+   "reason": "PR #352696 by @lumpen-mya is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/352696"
    ]
   },
   {
@@ -1413,8 +1390,8 @@
     "help wanted",
     "git"
    ],
-   "updatedAt": "2026-10-30T19:42:57Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-09T19:40:12Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
    "verdict": "discard",
    "reason": "already assigned to @lszomoru",
    "evidence": [
@@ -1503,6 +1480,25 @@
     "https://github.com/microsoft/vscode/pull/300218",
     "https://github.com/microsoft/vscode/pull/305097",
     "https://github.com/microsoft/vscode/pull/305248"
+   ]
+  },
+  {
+   "number": 244866,
+   "title": "SCM Graph - Allow user to change the default history item reference",
+   "url": "https://github.com/microsoft/vscode/issues/244866",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "scm"
+   ],
+   "updatedAt": "2026-12-07T11:42:52Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "verdict": "discard",
+   "reason": "PR #244988 by @hecticme is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/244988",
+    "https://github.com/microsoft/vscode/pull/352356"
    ]
   },
   {
@@ -1730,8 +1726,8 @@
     "help wanted",
     "scm"
    ],
-   "updatedAt": "2026-11-29T21:54:42Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-07T08:37:10Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
    "verdict": "discard",
    "reason": "PR #351078 by @Prakhar1Ojha is already open against this issue",
    "evidence": [
@@ -1794,24 +1790,6 @@
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode-markdown-it-katex/pull/39",
     "https://github.com/microsoft/vscode/pull/269635"
-   ]
-  },
-  {
-   "number": 269812,
-   "title": "Git - Respect submodule names defined in superrepo's `.gitmodules` file",
-   "url": "https://github.com/microsoft/vscode/issues/269812",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "git"
-   ],
-   "updatedAt": "2026-07-14T18:51:37Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #269902 by @Gravifer is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/269902"
    ]
   },
   {
@@ -1910,6 +1888,27 @@
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/301018"
+   ]
+  },
+  {
+   "number": 275646,
+   "title": "Various problems with Chinese IMEs",
+   "url": "https://github.com/microsoft/vscode/issues/275646",
+   "labels": [
+    "bug",
+    "help wanted",
+    "upstream",
+    "upstream-issue-linked",
+    "terminal-input"
+   ],
+   "updatedAt": "2026-12-07T18:51:22Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "verdict": "discard",
+   "reason": "PR #320525 by @arnavnagzirkar is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/320525",
+    "https://github.com/luojiahai/code-by-wire/pull/441"
    ]
   },
   {

@@ -4,7 +4,7 @@
  "language": "Python",
  "stars": 105318,
  "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
- "visitedAt": "2026-12-02T16:11:44.132Z",
+ "visitedAt": "2026-12-10T04:12:04.472Z",
  "issues": [
   {
    "number": 6662,
@@ -340,12 +340,15 @@
     "oncall: distributed infra",
     "ptd-bot-triaged"
    ],
-   "updatedAt": "2026-10-04T01:48:03Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-03T17:53:19Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
    "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "reason": "@Anand-Velpuri claimed it 6 days ago",
    "evidence": [
-    "https://github.com/pytorch/pytorch/pulls?q=is%3Apr+is%3Aclosed"
+    "https://github.com/pytorch/pytorch/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/pytorch/pytorch/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/pytorch/pytorch/issues/89197#issuecomment-7387229237",
+    "https://github.com/pytorch/pytorch/issues/89197#issuecomment-5302734680"
    ]
   },
   {
@@ -358,12 +361,14 @@
     "triaged",
     "actionable"
    ],
-   "updatedAt": "2026-10-17T05:13:18Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-04T15:41:42Z",
+   "checkedAt": "2026-12-10T04:12:04.472Z",
    "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "reason": "PR #195028 by @Aryadeepta is already open against this issue",
    "evidence": [
-    "https://github.com/pytorch/pytorch/pulls?q=is%3Apr+is%3Aclosed"
+    "https://github.com/pytorch/pytorch/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/pytorch/pytorch/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/pytorch/pytorch/pull/195028"
    ]
   },
   {
