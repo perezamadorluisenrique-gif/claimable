@@ -4,27 +4,8 @@
  "language": "C",
  "stars": 28219,
  "description": "Zstandard - Fast real-time compression algorithm",
- "visitedAt": "2026-12-04T09:43:53.415Z",
+ "visitedAt": "2026-12-11T10:17:44.704Z",
  "issues": [
-  {
-   "number": 1878,
-   "title": "installation with MSYS2",
-   "url": "https://github.com/meta/zstd/issues/1878",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "build",
-    "long-term"
-   ],
-   "updatedAt": "2026-11-26T06:26:43Z",
-   "checkedAt": "2026-11-27T02:52:56.544Z",
-   "verdict": "discard",
-   "reason": "PR #5049 by @Cyan4973 is already open against this issue",
-   "evidence": [
-    "https://github.com/meta/zstd/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/meta/zstd/pull/5049"
-   ]
-  },
   {
    "number": 1911,
    "title": "mingw library cross-compilation",
@@ -40,27 +21,6 @@
     "https://github.com/meta/zstd/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/meta/zstd/pull/1883",
     "https://github.com/meta/zstd/issues/1911"
-   ]
-  },
-  {
-   "number": 2064,
-   "title": "zstdgrep parsing of grep options naively broken",
-   "url": "https://github.com/meta/zstd/issues/2064",
-   "labels": [
-    "bug",
-    "help wanted",
-    "long-term"
-   ],
-   "updatedAt": "2024-06-12T05:27:37Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
-   "verdict": "discard",
-   "reason": "PR #1 by @vulragrag-star is already open against this issue",
-   "evidence": [
-    "https://github.com/meta/zstd/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/vulragrag-star/zstd/pull/1",
-    "https://github.com/meta/zstd/pull/4770",
-    "https://github.com/meta/zstd/pull/2095",
-    "https://github.com/meta/zstd/pull/2135"
    ]
   },
   {

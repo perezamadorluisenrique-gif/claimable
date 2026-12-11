@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 140823,
  "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
- "visitedAt": "2026-12-04T09:43:53.415Z",
+ "visitedAt": "2026-12-11T10:17:44.704Z",
  "issues": [
   {
    "number": 97,
@@ -122,8 +122,8 @@
     "Status-In progress",
     "Product-Image Resizer"
    ],
-   "updatedAt": "2026-11-30T21:13:38Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "updatedAt": "2026-12-08T13:34:23Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
    "verdict": "discard",
    "reason": "PR #51434 by @dark13b is already open against this issue",
    "evidence": [
@@ -498,6 +498,28 @@
    ]
   },
   {
+   "number": 7010,
+   "title": "[FancyZones] detect / support unconventional dragging of Windows in some programs",
+   "url": "https://github.com/microsoft/PowerToys/issues/7010",
+   "labels": [
+    "Idea-Enhancement",
+    "Help Wanted",
+    "Product-FancyZones",
+    "Issue-DCR"
+   ],
+   "updatedAt": "2026-12-07T22:04:12Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "reservations",
+   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/7010",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
    "number": 7427,
    "title": "Replace Thread.Sleep with task.Delay",
    "url": "https://github.com/microsoft/PowerToys/issues/7427",
@@ -808,6 +830,27 @@
    ]
   },
   {
+   "number": 15032,
+   "title": "Macros/Snippets in PowerToys Run (with ability to execute)",
+   "url": "https://github.com/microsoft/PowerToys/issues/15032",
+   "labels": [
+    "Idea-Enhancement",
+    "Help Wanted",
+    "Product-PowerToys Run"
+   ],
+   "updatedAt": "2024-10-13T12:38:47Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "reservations",
+   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/15032",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
    "number": 15318,
    "title": "[PowerToys Run] Support windows app synonyms",
    "url": "https://github.com/microsoft/PowerToys/issues/15318",
@@ -883,15 +926,13 @@
     "Area-Bug Report Tool",
     "Product-General"
    ],
-   "updatedAt": "2026-04-18T15:02:52Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
-   "verdict": "reservations",
-   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "updatedAt": "2026-12-11T05:13:33Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "discard",
+   "reason": "@XNova65 claimed it today",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/16806",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
+    "https://github.com/microsoft/PowerToys/issues/16806#issuecomment-7610727116"
    ]
   },
   {
@@ -1021,6 +1062,27 @@
    ]
   },
   {
+   "number": 20065,
+   "title": "[Power Rename] use check boxes",
+   "url": "https://github.com/microsoft/PowerToys/issues/20065",
+   "labels": [
+    "Idea-Enhancement",
+    "Help Wanted",
+    "Product-PowerRename",
+    "Area-User Interface",
+    "Cost-Small",
+    "Needs-Team-Response"
+   ],
+   "updatedAt": "2024-10-13T12:15:24Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "discard",
+   "reason": "PR #23202 by @DodoOcean is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/23202"
+   ]
+  },
+  {
    "number": 20339,
    "title": "Quick Accent Other Currency Keys",
    "url": "https://github.com/microsoft/PowerToys/issues/20339",
@@ -1092,8 +1154,8 @@
     "Area-User Interface",
     "Product-File Locksmith"
    ],
-   "updatedAt": "2026-11-14T18:58:37Z",
-   "checkedAt": "2026-11-19T21:39:33.956Z",
+   "updatedAt": "2026-12-07T21:16:39Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
    "verdict": "discard",
    "reason": "PR #52146 by @Dubey404aasutosh is already open against this issue",
    "evidence": [
@@ -1145,28 +1207,6 @@
    ]
   },
   {
-   "number": 23724,
-   "title": "Add CIE LCH, Oklab and Oklch formats to Color Picker",
-   "url": "https://github.com/microsoft/PowerToys/issues/23724",
-   "labels": [
-    "Idea-Enhancement",
-    "Help Wanted",
-    "Product-Color Picker"
-   ],
-   "updatedAt": "2025-09-27T17:12:20Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
-   "verdict": "reservations",
-   "reason": "PR #38052 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/pull/38052",
-    "https://github.com/microsoft/PowerToys/issues/23724#issuecomment-2612382863",
-    "https://github.com/microsoft/PowerToys/issues/23724",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
-   ]
-  },
-  {
    "number": 24258,
    "title": "Accent color for find my mouse on mouse utilities",
    "url": "https://github.com/microsoft/PowerToys/issues/24258",
@@ -1183,30 +1223,6 @@
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/PowerToys/issues/24258",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
-   ]
-  },
-  {
-   "number": 25063,
-   "title": "[Color Picker] Long color format names are cut off, including default DECIMAL",
-   "url": "https://github.com/microsoft/PowerToys/issues/25063",
-   "labels": [
-    "Issue-Bug",
-    "Help Wanted",
-    "Product-Tweak UI Design",
-    "Status-In progress",
-    "Priority-2",
-    "Cost-Small",
-    "Product-Color Picker"
-   ],
-   "updatedAt": "2026-08-22T05:16:02Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
-   "verdict": "reservations",
-   "reason": "open 44 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/25063",
     "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
    ]
@@ -1576,27 +1592,6 @@
    ]
   },
   {
-   "number": 36491,
-   "title": "Quick Accent - Add Vietnamese language support",
-   "url": "https://github.com/microsoft/PowerToys/issues/36491",
-   "labels": [
-    "Idea-Enhancement",
-    "Help Wanted",
-    "Product-Quick Accent"
-   ],
-   "updatedAt": "2025-07-03T13:41:00Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
-   "verdict": "reservations",
-   "reason": "PR #40164 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/pull/40164",
-    "https://github.com/microsoft/PowerToys/issues/36491",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
-   ]
-  },
-  {
    "number": 38007,
    "title": "Allow X in place of * for calculator",
    "url": "https://github.com/microsoft/PowerToys/issues/38007",
@@ -1876,15 +1871,13 @@
     "Issue-Feature",
     "Product-Command Palette"
    ],
-   "updatedAt": "2026-11-16T20:52:53Z",
-   "checkedAt": "2026-11-19T21:39:33.956Z",
-   "verdict": "reservations",
-   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "updatedAt": "2026-12-10T10:56:44Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "discard",
+   "reason": "@Mahdi-Hasan claimed it yesterday",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/40379",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
+    "https://github.com/microsoft/PowerToys/issues/40379#issuecomment-7583667339"
    ]
   },
   {
@@ -2080,11 +2073,12 @@
    "labels": [
     "Issue-Bug",
     "Help Wanted",
+    "Needs-Author-Feedback",
     "Resolution-External",
     "Product-Command Palette"
    ],
-   "updatedAt": "2026-08-22T13:26:20Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
+   "updatedAt": "2026-12-07T20:41:23Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
    "verdict": "discard",
    "reason": "PR #49817 by @0utsights is already open against this issue",
    "evidence": [

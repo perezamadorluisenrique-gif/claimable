@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 27674,
  "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
- "visitedAt": "2026-12-04T09:43:53.415Z",
+ "visitedAt": "2026-12-11T10:17:44.704Z",
  "issues": [
   {
    "number": 15,
@@ -203,6 +203,45 @@
    "evidence": [
     "https://github.com/valkey-io/valkey/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/valkey-io/valkey/issues/3066",
+    "https://github.com/valkey-io/valkey/blob/HEAD/README.md",
+    "https://docs.github.com/en/github/getting-started-with-github/fork-a-repo",
+    "https://github.com/valkey-io/valkey/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 5903,
+   "title": "Document configs",
+   "url": "https://github.com/valkey-io/valkey/issues/5903",
+   "labels": [
+    "help wanted",
+    "documentation"
+   ],
+   "updatedAt": "2026-12-10T02:54:33Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "discard",
+   "reason": "already assigned to @nastena1606",
+   "evidence": [
+    "https://github.com/valkey-io/valkey/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/valkey-io/valkey-doc/pull/205",
+    "https://github.com/valkey-io/valkey-io.github.io/pull/166",
+    "https://github.com/valkey-io/valkey/issues/5903"
+   ]
+  },
+  {
+   "number": 5910,
+   "title": "Document INFO `valkey_version` and `server_name`",
+   "url": "https://github.com/valkey-io/valkey/issues/5910",
+   "labels": [
+    "help wanted",
+    "documentation"
+   ],
+   "updatedAt": "2026-12-10T02:54:58Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "reservations",
+   "reason": "open 33 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
+   "evidence": [
+    "https://github.com/valkey-io/valkey/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/valkey-io/valkey/issues/5910",
     "https://github.com/valkey-io/valkey/blob/HEAD/README.md",
     "https://docs.github.com/en/github/getting-started-with-github/fork-a-repo",
     "https://github.com/valkey-io/valkey/blob/HEAD/CONTRIBUTING.md"

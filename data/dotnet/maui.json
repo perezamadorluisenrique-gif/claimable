@@ -4,7 +4,7 @@
  "language": "C#",
  "stars": 23321,
  "description": ".NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning mobile, tablet, and desktop.",
- "visitedAt": "2026-12-04T09:43:53.415Z",
+ "visitedAt": "2026-12-11T10:17:44.704Z",
  "issues": [
   {
    "number": 605,
@@ -49,26 +49,6 @@
     "https://github.com/dotnet/maui/issues/4795",
     "https://docs.microsoft.com/dotnet/maui",
     "https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 4981,
-   "title": "DisplayPromptAsync preselect initialValue in prompt for easy overwriting",
-   "url": "https://github.com/dotnet/maui/issues/4981",
-   "labels": [
-    "t/enhancement ☀️",
-    "good first issue",
-    "proposal/open",
-    "area-controls-dialogalert",
-    "partner/syncfusion"
-   ],
-   "updatedAt": "2026-11-18T13:40:14Z",
-   "checkedAt": "2026-11-19T13:15:34.665Z",
-   "verdict": "discard",
-   "reason": "PR #40291 by @devanathan-vaithiyanathan is already open against this issue",
-   "evidence": [
-    "https://github.com/dotnet/maui/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/maui/pull/40291"
    ]
   },
   {
@@ -238,8 +218,8 @@
     "s/verified",
     "s/triaged"
    ],
-   "updatedAt": "2026-11-02T11:22:26Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
+   "updatedAt": "2026-12-05T00:09:48Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://docs.microsoft.com/dotnet/maui) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [

@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 105362,
  "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
- "visitedAt": "2026-12-08T02:05:34.978Z",
+ "visitedAt": "2026-12-11T10:17:44.704Z",
  "issues": [
   {
    "number": 351,
@@ -490,6 +490,29 @@
    ]
   },
   {
+   "number": 4922,
+   "title": "Swap panes by ID via action/wt commandline",
+   "url": "https://github.com/microsoft/terminal/issues/4922",
+   "labels": [
+    "Help Wanted",
+    "Area-UserInterface",
+    "Product-Terminal",
+    "Issue-Task"
+   ],
+   "updatedAt": "2026-12-09T16:18:04Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "reservations",
+   "reason": "PR #10638 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/pull/10638",
+    "https://github.com/microsoft/terminal/issues/4922",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
    "number": 5366,
    "title": "Media and other keys autoscroll the terminal",
    "url": "https://github.com/microsoft/terminal/issues/5366",
@@ -630,8 +653,8 @@
     "Product-Terminal",
     "In-PR"
    ],
-   "updatedAt": "2026-12-03T16:49:48Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "updatedAt": "2026-12-09T23:00:14Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
    "verdict": "discard",
    "reason": "PR #20014 by @carlos-zamora is already open against this issue",
    "evidence": [
@@ -765,15 +788,19 @@
     "Area-Quality",
     "Issue-Scenario"
    ],
-   "updatedAt": "2026-12-03T01:24:38Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #21012 by @lhecker is already open against this issue",
+   "updatedAt": "2026-12-10T01:17:11Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "reservations",
+   "reason": "PR #15923 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/pull/15923",
     "https://github.com/microsoft/terminal/pull/21012",
     "https://github.com/microsoft/terminal/pull/21013",
-    "https://github.com/microsoft/terminal/pull/15923"
+    "https://github.com/microsoft/terminal/issues/9600",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1017,8 +1044,8 @@
     "In-PR",
     "Priority-2"
    ],
-   "updatedAt": "2026-12-07T16:36:53Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-10T15:10:57Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
    "verdict": "discard",
    "reason": "PR #21023 by @KevinWiblin is already open against this issue",
    "evidence": [
@@ -1203,8 +1230,8 @@
     "Priority-3",
     "Area-Windowing"
    ],
-   "updatedAt": "2026-04-24T17:50:30Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
+   "updatedAt": "2026-12-09T11:44:29Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
    "verdict": "discard",
    "reason": "PR #19580 by @metal-gabe is already open against this issue",
    "evidence": [
@@ -1472,14 +1499,17 @@
     "Issue-Task",
     "In-PR"
    ],
-   "updatedAt": "2026-12-03T02:32:10Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #21015 by @darrellchee is already open against this issue",
+   "updatedAt": "2026-12-10T15:43:07Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "reservations",
+   "reason": "PR #14480 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/pull/21015",
-    "https://github.com/ipython/ipython/pull/14480"
+    "https://github.com/ipython/ipython/pull/14480",
+    "https://github.com/microsoft/terminal/issues/14575",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1738,30 +1768,6 @@
    ]
   },
   {
-   "number": 16906,
-   "title": "Sidebar and settings are shown at the same time",
-   "url": "https://github.com/microsoft/terminal/issues/16906",
-   "labels": [
-    "Help Wanted",
-    "Issue-Bug",
-    "Product-Terminal",
-    "In-PR",
-    "Area-SettingsUI"
-   ],
-   "updatedAt": "2025-12-21T06:32:00Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @AlejandroBlanco2001 919 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/16906#issuecomment-2096515716",
-    "https://github.com/microsoft/terminal/issues/16906",
-    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
    "number": 16912,
    "title": "Enhanced Tab Visibility: A Desire for Multiline Tabs in Terminal",
    "url": "https://github.com/microsoft/terminal/issues/16912",
@@ -1778,28 +1784,6 @@
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/issues/16912"
-   ]
-  },
-  {
-   "number": 17356,
-   "title": "Window does not stay on top when \"Always on top\" is enabled",
-   "url": "https://github.com/microsoft/terminal/issues/17356",
-   "labels": [
-    "Help Wanted",
-    "Issue-Bug",
-    "Product-Terminal",
-    "Area-Windowing"
-   ],
-   "updatedAt": "2025-12-23T16:36:54Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/17356",
-    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1936,6 +1920,27 @@
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/pull/20659",
     "https://github.com/MicrosoftDocs/terminal/pull/875"
+   ]
+  },
+  {
+   "number": 19265,
+   "title": "initialRows/initialCols should respect the first launched profile in a window, rather than the default",
+   "url": "https://github.com/microsoft/terminal/issues/19265",
+   "labels": [
+    "Help Wanted",
+    "Issue-Bug",
+    "Area-UserInterface",
+    "Product-Terminal",
+    "Priority-3",
+    "Impact-Visual"
+   ],
+   "updatedAt": "2026-12-08T12:59:26Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "verdict": "discard",
+   "reason": "@kidfjury-del claimed it 3 days ago",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/issues/19265#issuecomment-7517707367"
    ]
   },
   {
@@ -2253,10 +2258,10 @@
     "Product-Terminal",
     "Issue-Task"
    ],
-   "updatedAt": "2026-12-05T10:51:01Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-09T06:55:24Z",
+   "checkedAt": "2026-12-11T10:17:44.704Z",
    "verdict": "discard",
-   "reason": "@TaH00R claimed it 3 days ago",
+   "reason": "@TaH00R claimed it 6 days ago",
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/issues/20984#issuecomment-7436747623"
