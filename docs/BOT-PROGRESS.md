@@ -94,6 +94,11 @@ Documented, not changed: GitHub keeps only the newest waiting run per `concurren
 - `pages.yml` also runs four times a day and builds from the `index-data` branch. The main page links to the index from its footer.
 - Checked locally with axe-core 4.10.3 in Chromium at 1280 and 390 px, light and dark: no violations, no horizontal scroll.
 
+## E0 Marketplace readiness (2026-11-30)
+
+- The Marketplace lists only a root `action.yml`, one per repository, so the bot (`bot/`) needs its own repository `claimable-bot`. `scripts/build-bot-repo.js` generates it (root `action.yml`, `bot/main.ts`, the imported `src/` files, README with the new `uses:` line, LICENSE); `test/marketplace.test.ts` builds it, runs it from the new layout and checks listing fields (description at most 125 characters, valid colour, no claude link).
+- Steps for the laptop (create repo, push, release with the Marketplace box, tags here) are in `docs/MARKETPLACE.md`. Nothing is published yet.
+
 ## I2.1–I2.3 Scale to 1,000, sitemap, badge (2026-11-30)
 
 - `index/projects.json` now holds 1,000 projects (50 per language, same rules as I1.2). `build-projects.ts` gained `--pages` (search result pages of 100 per language and qualifier); the list was built from saved `gh api` search results with `--hits`. Ten of the old 300 fell out of the top 50 of their language; their stored data stops being refreshed and leaves the listing after 4 days. The new 700 enter hour by hour, so the cold start takes about a day (700 projects at roughly 30 requests each, 800 an hour). The budget test already covers 1,000 with no late visit, so 1,800 (the measured ceiling) is the next stage, after a week at 1,000.
