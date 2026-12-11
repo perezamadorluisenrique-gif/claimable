@@ -27,10 +27,10 @@ describe("project list", () => {
     assert.match(query("Go", "help-wanted-issues:>=1", "2026-08-12"), /^language:Go help-wanted/);
   });
 
-  it("the committed list has 300 unique projects across the 20 languages", () => {
+  it("the committed list has 1,000 unique projects across the 20 languages", () => {
     const list = JSON.parse(readFileSync("index/projects.json", "utf8")) as { owner: string; repo: string; language: string }[];
-    assert.equal(list.length, 300);
-    assert.equal(new Set(list.map((p) => `${p.owner}/${p.repo}`.toLowerCase())).size, 300);
+    assert.equal(list.length, 1000);
+    assert.equal(new Set(list.map((p) => `${p.owner}/${p.repo}`.toLowerCase())).size, 1000);
     assert.deepEqual([...new Set(list.map((p) => p.language))].sort(), [...LANGUAGES].sort());
   });
 });

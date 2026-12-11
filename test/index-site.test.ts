@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, readdirSync, readFileSync, statSync, writeFileS
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, it } from "node:test";
-import { buildFreeSite, listed, slug } from "../index/site.ts";
+import { approx, badge, buildFreeSite, listed, slug } from "../index/site.ts";
 import type { ProjectData } from "../index/collect.ts";
 
 const NOW = Date.parse("2026-11-10T12:00:00Z");
@@ -74,5 +74,34 @@ describe("free issues index site", () => {
     const built = buildFreeSite(site, join(site, "nothing"), NOW);
     assert.equal(built.listed, 0);
     assert.match(readFileSync(join(site, "free/index.html"), "utf8"), /No issues to show yet/);
+  });
+
+  it("writes a sitemap with every page and a license in the JSON", () => {
+    const { site, built } = build();
+    const xml = readFileSync(join(site, "free/sitemap.xml"), "utf8");
+    const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    assert.equal(locs.length, built.pages.length);
+    assert.ok(locs.includes("https://perezamadorluisenrique-gif.github.io/claimable/free/p/acme/widget/"));
+    assert.ok(locs.includes("https://perezamadorluisenrique-gif.github.io/claimable/free/"));
+    const json = JSON.parse(readFileSync(join(site, "free/issues.json"), "utf8"));
+    assert.equal(json.license, "CC-BY-4.0");
+    assert.match(json.note, /not a promise/);
+    assert.equal(json.issues.length, 1);
+  });
+
+  it("writes a badge per project with its count and the snippet on the project page", () => {
+    const { site } = build();
+    const a = readFileSync(join(site, "free/badge/acme/widget.svg"), "utf8");
+    assert.match(a, /aria-label="claimable: 1 free issue"/);
+    assert.match(readFileSync(join(site, "free/badge/other/thing.svg"), "utf8"), /0 free issues/);
+    const page = readFileSync(join(site, "free/p/acme/widget/index.html"), "utf8");
+    assert.match(page, /badge\/acme\/widget\.svg\)\]\(https:\/\/perezamadorluisenrique-gif\.github\.io\/claimable\/free\/p\/acme\/widget\//);
+  });
+
+  it("badge text is escaped and the footer figure follows the project count", () => {
+    assert.doesNotMatch(badge(3), /<script|href=/);
+    assert.match(badge(12), /12 free issues/);
+    assert.equal(approx(40), 40);
+    assert.equal(approx(1043), 1000);
   });
 });
