@@ -4,7 +4,7 @@
  "language": "C#",
  "stars": 20771,
  "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.",
- "visitedAt": "2026-12-11T10:17:44.704Z",
+ "visitedAt": "2026-12-12T19:46:43.915Z",
  "issues": [
   {
    "number": 410,
@@ -1346,6 +1346,25 @@
    ]
   },
   {
+   "number": 77142,
+   "title": "Entering in GlobalSuppressions is complicated",
+   "url": "https://github.com/dotnet/roslyn/issues/77142",
+   "labels": [
+    "help wanted",
+    "Area-IDE"
+   ],
+   "updatedAt": "2025-11-14T17:05:28Z",
+   "checkedAt": "2026-12-12T19:46:43.915Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/dotnet/roslyn/issues/77142",
+    "https://docs.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model",
+    "https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
    "number": 77180,
    "title": "When generating a single application, the native DLL can also be packaged together to achieve a true single file application",
    "url": "https://github.com/dotnet/roslyn/issues/77180",
@@ -1947,24 +1966,6 @@
    "evidence": [
     "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/dotnet/roslyn/issues/86589"
-   ]
-  },
-  {
-   "number": 86755,
-   "title": "[DisallowNull] attribute is not respected in object initializers for nullable value types",
-   "url": "https://github.com/dotnet/roslyn/issues/86755",
-   "labels": [
-    "help wanted",
-    "Area-Compilers",
-    "Feature - Nullable Reference Types"
-   ],
-   "updatedAt": "2026-12-08T12:14:31Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
-   "verdict": "discard",
-   "reason": "PR #86759 by @kurnakovv is already open against this issue",
-   "evidence": [
-    "https://github.com/dotnet/roslyn/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/roslyn/pull/86759"
    ]
   }
  ]

@@ -4,7 +4,7 @@
  "language": "Haskell",
  "stars": 12524,
  "description": "Dockerfile linter, validate inline bash, written in Haskell",
- "visitedAt": "2026-12-05T19:17:14.962Z",
+ "visitedAt": "2026-12-12T19:46:43.915Z",
  "issues": [
   {
    "number": 80,
@@ -21,25 +21,6 @@
    "evidence": [
     "https://github.com/hadolint/hadolint/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/hadolint/hadolint/issues/1240"
-   ]
-  },
-  {
-   "number": 239,
-   "title": "[DL3026] Display the allowed registries in the error message",
-   "url": "https://github.com/hadolint/hadolint/issues/239",
-   "labels": [
-    "enhancement",
-    "help wanted"
-   ],
-   "updatedAt": "2018-07-13T15:11:09Z",
-   "checkedAt": "2026-11-14T03:20:07.172Z",
-   "verdict": "reservations",
-   "reason": "open 102 months with no human comment, in a repo pushed to 26 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
-   "evidence": [
-    "https://github.com/hadolint/hadolint/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/hadolint/hadolint/issues/239",
-    "https://github.com/hadolint/hadolint/blob/HEAD/README.md",
-    "https://github.com/hadolint/hadolint/wiki/DL1001"
    ]
   },
   {
@@ -165,25 +146,6 @@
     "https://github.com/grafana/grafana-operator/pull/709",
     "https://github.com/kata-containers/kata-containers/pull/5783",
     "https://github.com/hadolint/hadolint/issues/339",
-    "https://github.com/hadolint/hadolint/wiki/DL1001"
-   ]
-  },
-  {
-   "number": 341,
-   "title": "Environment variables values are ignored when executing rules",
-   "url": "https://github.com/hadolint/hadolint/issues/341",
-   "labels": [
-    "enhancement",
-    "help wanted"
-   ],
-   "updatedAt": "2026-06-22T06:31:54Z",
-   "checkedAt": "2026-11-14T03:20:07.172Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/hadolint/hadolint/wiki/DL1001) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/hadolint/hadolint/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/hadolint/hadolint/issues/341",
-    "https://github.com/hadolint/hadolint/blob/HEAD/README.md",
     "https://github.com/hadolint/hadolint/wiki/DL1001"
    ]
   },

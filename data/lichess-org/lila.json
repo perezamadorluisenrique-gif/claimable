@@ -4,7 +4,7 @@
  "language": "Scala",
  "stars": 18964,
  "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
- "visitedAt": "2026-12-05T10:46:57.046Z",
+ "visitedAt": "2026-12-12T19:46:43.915Z",
  "issues": [
   {
    "number": 12866,
@@ -33,18 +33,15 @@
     "i18n",
     "nvui"
    ],
-   "updatedAt": "2026-10-19T06:31:56Z",
-   "checkedAt": "2026-11-13T22:40:39.276Z",
-   "verdict": "reservations",
-   "reason": "PR #17554 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
+   "updatedAt": "2026-12-07T10:33:53Z",
+   "checkedAt": "2026-12-12T19:46:43.915Z",
+   "verdict": "discard",
+   "reason": "PR #22765 by @danielvirin is already open against this issue",
    "evidence": [
     "https://github.com/lichess-org/lila/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/lichess-org/lila/pull/22765",
     "https://github.com/lichess-org/lila/pull/17554",
-    "https://github.com/lichess-org/lila/pull/19129",
-    "https://github.com/lichess-org/lila/issues/12911#issuecomment-2781399406",
-    "https://github.com/lichess-org/lila/issues/12911",
-    "https://github.com/lichess-org/lila/wiki/Lichess-Development-Onboarding",
-    "https://github.com/lichess-org/lila/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/lichess-org/lila/pull/19129"
    ]
   },
   {

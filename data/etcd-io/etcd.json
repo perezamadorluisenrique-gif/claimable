@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 52688,
  "description": "Distributed reliable key-value store for the most critical data of a distributed system",
- "visitedAt": "2026-12-09T12:49:42.289Z",
+ "visitedAt": "2026-12-12T19:46:43.915Z",
  "issues": [
   {
    "number": 10246,
@@ -265,13 +265,14 @@
     "type/feature",
     "area/robustness-testing"
    ],
-   "updatedAt": "2026-10-31T12:46:40Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-11T23:05:02Z",
+   "checkedAt": "2026-12-12T19:46:43.915Z",
    "verdict": "discard",
    "reason": "PR #22677 by @jbml is already open against this issue",
    "evidence": [
     "https://github.com/etcd-io/etcd/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/etcd-io/etcd/pull/22677"
+    "https://github.com/etcd-io/etcd/pull/22677",
+    "https://github.com/etcd-io/etcd/pull/23115"
    ]
   },
   {
