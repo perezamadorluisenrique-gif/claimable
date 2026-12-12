@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-10T19:44:53.681Z",
+ "visitedAt": "2026-12-12T04:14:41.336Z",
  "issues": [
   {
    "number": 7175,
@@ -231,24 +231,6 @@
    ]
   },
   {
-   "number": 29982,
-   "title": "sizeof: new package with constants for Int, Uint, Uintptr, Int8, Float64, etc",
-   "url": "https://github.com/golang/go/issues/29982",
-   "labels": [
-    "help wanted",
-    "Proposal",
-    "Proposal-Accepted",
-    "Proposal-Hold"
-   ],
-   "updatedAt": "2026-09-28T08:01:04Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 31514,
    "title": "compress/flate: implement partial flush",
    "url": "https://github.com/golang/go/issues/31514",
@@ -436,6 +418,23 @@
    ]
   },
   {
+   "number": 45649,
+   "title": "cmd/go: diagnose packages listed in lexically-impossible modules in vendor/modules.txt",
+   "url": "https://github.com/golang/go/issues/45649",
+   "labels": [
+    "help wanted",
+    "NeedsFix",
+    "GoCommand"
+   ],
+   "updatedAt": "2026-12-11T21:13:07Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 48349,
    "title": "cmd/go: fortran modules in go mod cache fail to compile (permission denied)",
    "url": "https://github.com/golang/go/issues/48349",
@@ -486,6 +485,25 @@
    ],
    "updatedAt": "2026-10-18T21:43:36Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 51174,
+   "title": " cmd/go: cryptic error message when git repository is reachable locally but not reachable from sum.golang.org google SaaS server",
+   "url": "https://github.com/golang/go/issues/51174",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "GoCommand",
+    "proxy.golang.org",
+    "BadErrorMessage"
+   ],
+   "updatedAt": "2026-12-11T21:13:06Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -562,6 +580,23 @@
    ]
   },
   {
+   "number": 54082,
+   "title": "x/time/rate: document the behavior of negative n",
+   "url": "https://github.com/golang/go/issues/54082",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsInvestigation"
+   ],
+   "updatedAt": "2026-12-11T20:55:11Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 54498,
    "title": "x/sys/unix: KeyctlString() panics for key types that can legally contain \"no payload at all",
    "url": "https://github.com/golang/go/issues/54498",
@@ -622,8 +657,8 @@
     "gopls",
     "Analysis"
    ],
-   "updatedAt": "2026-12-10T14:28:51Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "updatedAt": "2026-12-11T19:37:55Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -808,6 +843,23 @@
    ]
   },
   {
+   "number": 66189,
+   "title": "x/arch/arm64: asm64.Decode() can not decode CASAL instruction",
+   "url": "https://github.com/golang/go/issues/66189",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "arch-arm64"
+   ],
+   "updatedAt": "2026-12-11T20:58:18Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 66715,
    "title": "x/pkgsite: missing transparency in gopher plane image",
    "url": "https://github.com/golang/go/issues/66715",
@@ -834,25 +886,6 @@
     "compiler/runtime"
    ],
    "updatedAt": "2026-10-10T22:38:45Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 67738,
-   "title": "cmd/cgo: generated code uses aliases even in modules using Go older than 1.9",
-   "url": "https://github.com/golang/go/issues/67738",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "compiler/runtime",
-    "BugReport",
-    "cgo"
-   ],
-   "updatedAt": "2026-09-30T13:28:10Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
@@ -999,25 +1032,6 @@
    ],
    "updatedAt": "2026-12-04T20:18:28Z",
    "checkedAt": "2026-12-05T10:46:57.046Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 73640,
-   "title": "cmd/compile/internal/pgo: error parsing profile (for pgo) after scaling",
-   "url": "https://github.com/golang/go/issues/73640",
-   "labels": [
-    "Suggested",
-    "help wanted",
-    "NeedsFix",
-    "compiler/runtime",
-    "BugReport"
-   ],
-   "updatedAt": "2026-09-25T20:23:36Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1279,24 +1293,6 @@
    ]
   },
   {
-   "number": 79209,
-   "title": "runtime: TestFinalizerOrCleanupDeadlock/Finalizer/Panic failures",
-   "url": "https://github.com/golang/go/issues/79209",
-   "labels": [
-    "help wanted",
-    "compiler/runtime",
-    "FixPending",
-    "Automation"
-   ],
-   "updatedAt": "2026-09-29T00:16:02Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 80277,
    "title": "x/tools/go/analysis/passes/fieldalignment: fix reorders declaration but not unkeyed struct literals, changing behavior",
    "url": "https://github.com/golang/go/issues/80277",
@@ -1391,8 +1387,8 @@
     "NeedsFix",
     "release-blocker"
    ],
-   "updatedAt": "2026-12-10T16:32:19Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "updatedAt": "2026-12-11T21:21:57Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1753,8 +1749,8 @@
     "gopls",
     "Tools"
    ],
-   "updatedAt": "2026-12-10T18:41:35Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "updatedAt": "2026-12-11T14:47:29Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

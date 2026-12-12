@@ -4,29 +4,8 @@
  "language": "Dart",
  "stars": 78645,
  "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
- "visitedAt": "2026-12-05T01:50:48.875Z",
+ "visitedAt": "2026-12-12T04:14:41.336Z",
  "issues": [
-  {
-   "number": 1020,
-   "title": "[FR] Text link",
-   "url": "https://github.com/AppFlowy-IO/AppFlowy/issues/1020",
-   "labels": [
-    "help wanted",
-    "improvements",
-    "grid",
-    "kanban board"
-   ],
-   "updatedAt": "2026-01-13T03:40:04Z",
-   "checkedAt": "2026-11-13T16:28:29.473Z",
-   "verdict": "discard",
-   "reason": "PR #9117 by @scoleman43 is already open against this issue",
-   "evidence": [
-    "https://github.com/AppFlowy-IO/AppFlowy/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/AppFlowy-IO/AppFlowy/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/AppFlowy-IO/AppFlowy/issues/9117",
-    "https://github.com/AppFlowy-IO/AppFlowy/issues/8740"
-   ]
-  },
   {
    "number": 1989,
    "title": "[FR] import from synology ds note",
@@ -47,25 +26,6 @@
    ]
   },
   {
-   "number": 2306,
-   "title": "[FR] Create shortcuts for going back / forward a page",
-   "url": "https://github.com/AppFlowy-IO/AppFlowy/issues/2306",
-   "labels": [
-    "help wanted",
-    "shortcuts",
-    "2024"
-   ],
-   "updatedAt": "2026-08-17T20:08:59Z",
-   "checkedAt": "2026-11-13T16:28:29.473Z",
-   "verdict": "discard",
-   "reason": "PR #8983 by @YadneshTeli is already open against this issue",
-   "evidence": [
-    "https://github.com/AppFlowy-IO/AppFlowy/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/AppFlowy-IO/AppFlowy/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/AppFlowy-IO/AppFlowy/pull/8983"
-   ]
-  },
-  {
    "number": 3074,
    "title": "[FR] press Enter anywhere in the grid view to add a new row / shift + enter a new line",
    "url": "https://github.com/AppFlowy-IO/AppFlowy/issues/3074",
@@ -73,10 +33,11 @@
     "help wanted",
     "grid",
     "shortcuts",
-    "2024"
+    "2024",
+    "database"
    ],
-   "updatedAt": "2026-09-29T07:45:24Z",
-   "checkedAt": "2026-11-13T16:28:29.473Z",
+   "updatedAt": "2026-12-08T06:48:48Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
    "verdict": "reservations",
    "reason": "only 6% of recently closed PRs were merged — most contributions get rejected or abandoned here (+2 more)",
    "evidence": [

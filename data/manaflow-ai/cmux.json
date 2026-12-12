@@ -4,7 +4,7 @@
  "language": "Swift",
  "stars": 28751,
  "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
- "visitedAt": "2026-12-05T01:50:48.875Z",
+ "visitedAt": "2026-12-12T04:14:41.336Z",
  "issues": [
   {
    "number": 178,
@@ -202,6 +202,26 @@
    ]
   },
   {
+   "number": 2161,
+   "title": "Emoji can't be used in workspace name",
+   "url": "https://github.com/manaflow-ai/cmux/issues/2161",
+   "labels": [
+    "bug",
+    "help wanted",
+    "S2: major",
+    "area: workspaces",
+    "difficulty:2"
+   ],
+   "updatedAt": "2026-12-12T03:56:33Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "discard",
+   "reason": "PR #2 by @pandec is already open against this issue",
+   "evidence": [
+    "https://github.com/manaflow-ai/cmux/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/pandec/cmux/pull/2"
+   ]
+  },
+  {
    "number": 2295,
    "title": "cursor not same when display multiple window",
    "url": "https://github.com/manaflow-ai/cmux/issues/2295",
@@ -286,6 +306,30 @@
     "https://github.com/manaflow-ai/cmux/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/manaflow-ai/cmux/issues/2686",
     "https://github.com/manaflow-ai/cmux/issues/2686#issuecomment-5943192296",
+    "https://github.com/manaflow-ai/cmux/blob/HEAD/README.md",
+    "https://docs.brew.sh/Shell-Completion",
+    "https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 2691,
+   "title": "cmux can freeze for 5-10 seconds after switching back from another app",
+   "url": "https://github.com/manaflow-ai/cmux/issues/2691",
+   "labels": [
+    "bug",
+    "help wanted",
+    "S2: major",
+    "needs-triage",
+    "area: performance",
+    "difficulty:3"
+   ],
+   "updatedAt": "2026-12-06T18:42:22Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "reservations",
+   "reason": "labelled `needs-triage` — scope may not be settled yet (+1 more)",
+   "evidence": [
+    "https://github.com/manaflow-ai/cmux/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/manaflow-ai/cmux/issues/2691",
     "https://github.com/manaflow-ai/cmux/blob/HEAD/README.md",
     "https://docs.brew.sh/Shell-Completion",
     "https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md"
@@ -1792,27 +1836,6 @@
    ]
   },
   {
-   "number": 15749,
-   "title": "ssh-tmux mirror: Cmd+click on a remote file path should open the file preview (extend #13866 to remote tmux mirror panes)",
-   "url": "https://github.com/manaflow-ai/cmux/issues/15749",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "S3: minor",
-    "area: terminal",
-    "area: remote",
-    "difficulty:4"
-   ],
-   "updatedAt": "2026-11-15T22:17:05Z",
-   "checkedAt": "2026-11-20T21:09:40.714Z",
-   "verdict": "discard",
-   "reason": "PR #43963 by @mrmenon23 is already open against this issue",
-   "evidence": [
-    "https://github.com/manaflow-ai/cmux/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/manaflow-ai/cmux/pull/43963"
-   ]
-  },
-  {
    "number": 15755,
    "title": "Legacy recently-closed browser fallback loses interaction state",
    "url": "https://github.com/manaflow-ai/cmux/issues/15755",
@@ -2021,28 +2044,6 @@
     "https://github.com/manaflow-ai/cmux/pull/9912",
     "https://github.com/manaflow-ai/cmux/pull/21769",
     "https://github.com/manaflow-ai/cmux/pull/23523"
-   ]
-  },
-  {
-   "number": 16126,
-   "title": "iOS SSH tmux marker collision can hide and kill user sessions",
-   "url": "https://github.com/manaflow-ai/cmux/issues/16126",
-   "labels": [
-    "bug",
-    "help wanted",
-    "S2: major",
-    "area: remote",
-    "area: ios",
-    "difficulty:2",
-    "cmux-next"
-   ],
-   "updatedAt": "2026-11-10T04:26:09Z",
-   "checkedAt": "2026-11-13T16:28:29.473Z",
-   "verdict": "discard",
-   "reason": "PR #40163 by @hkwan16 is already open against this issue",
-   "evidence": [
-    "https://github.com/manaflow-ai/cmux/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/manaflow-ai/cmux/pull/40163"
    ]
   },
   {

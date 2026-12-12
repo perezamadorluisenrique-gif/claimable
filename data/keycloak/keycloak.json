@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-10T19:44:53.681Z",
+ "visitedAt": "2026-12-12T04:14:41.336Z",
  "issues": [
   {
    "number": 9769,
@@ -65,26 +65,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/10897#issuecomment-6513421448"
-   ]
-  },
-  {
-   "number": 11286,
-   "title": "Keycloak does not work with Docker read_only: true",
-   "url": "https://github.com/keycloak/keycloak/issues/11286",
-   "labels": [
-    "kind/enhancement",
-    "area/dist/quarkus",
-    "help wanted",
-    "team/cloud-native",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-10-26T09:25:03Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "@buketcoban claimed it 16 days ago",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/11286#issuecomment-6412589159"
    ]
   },
   {
@@ -503,6 +483,27 @@
    ]
   },
   {
+   "number": 38813,
+   "title": "Admin console \"Sessions\" screen performance degradation when large number of sessions",
+   "url": "https://github.com/keycloak/keycloak/issues/38813",
+   "labels": [
+    "kind/bug",
+    "area/core",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-11T16:54:31Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "discard",
+   "reason": "PR #56129 by @pnzrr is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56129"
+   ]
+  },
+  {
    "number": 38854,
    "title": "Support JDBC driver com.amazonaws.secretsmanager.sql... for dynamic credentials via AWS Secrets Manager",
    "url": "https://github.com/keycloak/keycloak/issues/38854",
@@ -728,6 +729,32 @@
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/45412",
     "https://github.com/keycloak/keycloak/issues/45412#issuecomment-6666582931"
+   ]
+  },
+  {
+   "number": 45582,
+   "title": "keycloak_user_events_total metric contains empty labels",
+   "url": "https://github.com/keycloak/keycloak/issues/45582",
+   "labels": [
+    "kind/bug",
+    "help wanted",
+    "team/cloud-native",
+    "team/production-readiness",
+    "status/auto-bump",
+    "priority/normal",
+    "status/reopened",
+    "area/observability",
+    "breaking-change"
+   ],
+   "updatedAt": "2026-12-11T17:16:03Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "discard",
+   "reason": "PR #47591 by @mabartos is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/47591",
+    "https://github.com/keycloak/keycloak/pull/45583",
+    "https://github.com/keycloak/keycloak/pull/47003"
    ]
   },
   {
@@ -1070,6 +1097,28 @@
    ]
   },
   {
+   "number": 53261,
+   "title": "Resource indicators: refresh of an offline token ignores the resource parameter and widens aud",
+   "url": "https://github.com/keycloak/keycloak/issues/53261",
+   "labels": [
+    "area/oidc",
+    "kind/bug",
+    "help wanted",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-protocols",
+    "status/labeled-by-bot"
+   ],
+   "updatedAt": "2026-12-11T15:33:39Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "discard",
+   "reason": "PR #53642 by @HhH666-ux is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/53642"
+   ]
+  },
+  {
    "number": 53460,
    "title": "Uncaught RuntimeException (HTTP 500) on OIDC authorization endpoint when POST uses multipart/form-data with a file part",
    "url": "https://github.com/keycloak/keycloak/issues/53460",
@@ -1338,30 +1387,6 @@
    ]
   },
   {
-   "number": 54301,
-   "title": "SecureLogoutExecutor and SecureRedirectUrisEnforcerExecutor save a profile without configuration and fail client operations with an NPE",
-   "url": "https://github.com/keycloak/keycloak/issues/54301",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "area/core",
-    "help wanted",
-    "team/core-shared",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols",
-    "status/labeled-by-bot"
-   ],
-   "updatedAt": "2026-10-26T13:23:42Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54167 by @choksi2212 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54167"
-   ]
-  },
-  {
    "number": 54323,
    "title": "[CIMD] a null client metadata document or a null redirect_uris entry fails with an NPE instead of invalid_request",
    "url": "https://github.com/keycloak/keycloak/issues/54323",
@@ -1381,27 +1406,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54358"
-   ]
-  },
-  {
-   "number": 54329,
-   "title": "FAPI 2.0 Message Signing: Duplicate `iss` claims in JARM responses cause OpenID Foundation conformance suite failures",
-   "url": "https://github.com/keycloak/keycloak/issues/54329",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-26T14:04:13Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53632 by @rstreich is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53632"
    ]
   },
   {
@@ -2358,25 +2362,25 @@
    ]
   },
   {
-   "number": 56002,
-   "title": "local-date validator accepts a valid date followed by trailing text",
-   "url": "https://github.com/keycloak/keycloak/issues/56002",
+   "number": 56021,
+   "title": "organization:* pins a user with one organization to it across token refreshes",
+   "url": "https://github.com/keycloak/keycloak/issues/56021",
    "labels": [
     "kind/bug",
-    "area/user-profile",
     "help wanted",
     "team/core-iam",
     "status/auto-expire",
     "status/auto-bump",
-    "priority/normal"
+    "priority/normal",
+    "area/organizations"
    ],
-   "updatedAt": "2026-12-09T20:19:33Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "updatedAt": "2026-12-11T11:50:24Z",
+   "checkedAt": "2026-12-12T04:14:41.336Z",
    "verdict": "discard",
-   "reason": "PR #56004 by @Manoj7ar is already open against this issue",
+   "reason": "PR #56023 by @MitchellNeedham is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/56004"
+    "https://github.com/keycloak/keycloak/pull/56023"
    ]
   },
   {
