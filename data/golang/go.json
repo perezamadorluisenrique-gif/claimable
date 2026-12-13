@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-12T04:14:41.336Z",
+ "visitedAt": "2026-12-13T08:37:12.222Z",
  "issues": [
   {
    "number": 7175,
@@ -173,24 +173,6 @@
    ],
    "updatedAt": "2026-11-28T02:10:04Z",
    "checkedAt": "2026-12-01T02:14:09.053Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 26492,
-   "title": "cmd/go: build: add -static flag",
-   "url": "https://github.com/golang/go/issues/26492",
-   "labels": [
-    "help wanted",
-    "Proposal",
-    "Proposal-Accepted",
-    "GoCommand"
-   ],
-   "updatedAt": "2026-10-03T01:40:50Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -367,6 +349,25 @@
    ]
   },
   {
+   "number": 37215,
+   "title": "x/tools/gopls: show message with link to debug server with -debug=:0",
+   "url": "https://github.com/golang/go/issues/37215",
+   "labels": [
+    "help wanted",
+    "NeedsFix",
+    "FeatureRequest",
+    "gopls",
+    "Tools"
+   ],
+   "updatedAt": "2026-12-13T04:07:34Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 39627,
    "title": "x/pkgsite: support launchpad.net in source.ModuleInfo",
    "url": "https://github.com/golang/go/issues/39627",
@@ -428,6 +429,24 @@
    ],
    "updatedAt": "2026-12-11T21:13:07Z",
    "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 48200,
+   "title": "x/tools/gopls: show full comments for constant or variable declaration",
+   "url": "https://github.com/golang/go/issues/48200",
+   "labels": [
+    "help wanted",
+    "FeatureRequest",
+    "gopls",
+    "Tools"
+   ],
+   "updatedAt": "2026-12-13T05:15:26Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -657,8 +676,8 @@
     "gopls",
     "Analysis"
    ],
-   "updatedAt": "2026-12-11T19:37:55Z",
-   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "updatedAt": "2026-12-12T08:20:51Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1396,23 +1415,6 @@
    ]
   },
   {
-   "number": 81596,
-   "title": "x/website/tour: PageUp and PageDown navigation stops working when focus is outside the tour editor",
-   "url": "https://github.com/golang/go/issues/81596",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation",
-    "website"
-   ],
-   "updatedAt": "2026-10-04T19:24:29Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 81670,
    "title": "cmd/go: versioned package doc shows unexpected doc for stdlib",
    "url": "https://github.com/golang/go/issues/81670",
@@ -1612,8 +1614,8 @@
     "NeedsInvestigation",
     "compiler/runtime"
    ],
-   "updatedAt": "2026-11-17T19:26:46Z",
-   "checkedAt": "2026-11-18T14:03:59.541Z",
+   "updatedAt": "2026-12-12T08:57:06Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

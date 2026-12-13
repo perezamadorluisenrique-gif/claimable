@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 106999,
  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
- "visitedAt": "2026-12-12T04:14:41.336Z",
+ "visitedAt": "2026-12-13T08:37:12.222Z",
  "issues": [
   {
    "number": 473,
@@ -776,24 +776,6 @@
    ]
   },
   {
-   "number": 3497,
-   "title": "Queued task cards can lose their real description and open with an empty editor",
-   "url": "https://github.com/nexu-io/open-design/issues/3497",
-   "labels": [
-    "bug",
-    "help wanted",
-    "priority:p2"
-   ],
-   "updatedAt": "2026-10-22T13:07:32Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #9011 by @BharanitharanKR is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/9011"
-   ]
-  },
-  {
    "number": 3849,
    "title": "Keep the @ mention picker anchored after switching tabs",
    "url": "https://github.com/nexu-io/open-design/issues/3849",
@@ -865,6 +847,27 @@
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/pull/9548"
+   ]
+  },
+  {
+   "number": 4270,
+   "title": "[UX Issue]: Home page input text lost when switching workspace tabs",
+   "url": "https://github.com/nexu-io/open-design/issues/4270",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-12T06:57:48Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
+   "verdict": "reservations",
+   "reason": "2 stale claims, the most recent by @YOMXXX 164 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/4270#issuecomment-4864071517",
+    "https://github.com/nexu-io/open-design/issues/4270",
+    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
+    "https://docs.anthropic.com/en/docs/claude-code/skills"
    ]
   },
   {
@@ -945,6 +948,27 @@
    ]
   },
   {
+   "number": 4796,
+   "title": "[Bug]: Kimi CLI adapter on Windows uses argv instead of stdin, causing AGENT_PROMPT_TOO_LARGE for any real prompt",
+   "url": "https://github.com/nexu-io/open-design/issues/4796",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-12T06:40:40Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
+   "verdict": "reservations",
+   "reason": "2 stale claims, the most recent by @lefarcen 165 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/4796#issuecomment-4857095809",
+    "https://github.com/nexu-io/open-design/issues/4796",
+    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
+    "https://docs.anthropic.com/en/docs/claude-code/skills"
+   ]
+  },
+  {
    "number": 5244,
    "title": "Show Open Design login entry in project details agent menu",
    "url": "https://github.com/nexu-io/open-design/issues/5244",
@@ -983,6 +1007,29 @@
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/pull/7415"
+   ]
+  },
+  {
+   "number": 5532,
+   "title": "[Bug]: (MCP) start_run drops the new prompt when resuming an OpenCode session",
+   "url": "https://github.com/nexu-io/open-design/issues/5532",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-12T06:48:58Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
+   "verdict": "reservations",
+   "reason": "1 stale claim, the most recent by @lefarcen 150 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+3 more)",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/5532#issuecomment-4990162266",
+    "https://github.com/nexu-io/open-design/blob/HEAD/apps/daemon/src/server.ts",
+    "https://github.com/nexu-io/open-design/blob/HEAD/apps/daemon/src/routes/runs.ts",
+    "https://github.com/nexu-io/open-design/blob/HEAD/apps/daemon/src/mcp.ts",
+    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
+    "https://docs.anthropic.com/en/docs/claude-code/skills"
    ]
   },
   {
@@ -1114,6 +1161,29 @@
    ]
   },
   {
+   "number": 6085,
+   "title": "Home headings fall back to random system serif — bundle Source Serif 4 (with Cyrillic) in the web app",
+   "url": "https://github.com/nexu-io/open-design/issues/6085",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-12T07:33:29Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
+   "verdict": "reservations",
+   "reason": "1 stale claim, the most recent by @lefarcen 134 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+3 more)",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/6085#issuecomment-5150596962",
+    "https://github.com/nexu-io/open-design/blob/HEAD/apps/web/src/styles/home/home-hero.css",
+    "https://github.com/nexu-io/open-design/blob/HEAD/apps/web/src/styles/home/recent-projects.css",
+    "https://github.com/nexu-io/open-design/blob/HEAD/apps/web/src/components/DesignSystemsTab.module.css",
+    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
+    "https://docs.anthropic.com/en/docs/claude-code/skills"
+   ]
+  },
+  {
    "number": 6097,
    "title": "[Bug]: Codex Slides gallery clips studio screenshots on narrow phones",
    "url": "https://github.com/nexu-io/open-design/issues/6097",
@@ -1168,23 +1238,6 @@
    ]
   },
   {
-   "number": 6394,
-   "title": "Show generated-work upsell when the first work is created",
-   "url": "https://github.com/nexu-io/open-design/issues/6394",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-22T08:40:07Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #8998 by @BharanitharanKR is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/8998"
-   ]
-  },
-  {
    "number": 6462,
    "title": "[Bug]: Floating node:24-alpine base pulls Node 24.19.0, which kills the daemon with a RemoveEnvironmentCleanupHook assertion",
    "url": "https://github.com/nexu-io/open-design/issues/6462",
@@ -1204,27 +1257,6 @@
     "https://github.com/CostardRouge/temoin/pull/13",
     "https://github.com/jarethmt/asmltr/pull/120",
     "https://github.com/fosrl/pangolin/pull/3714"
-   ]
-  },
-  {
-   "number": 6501,
-   "title": "Cannot select API provider in the new UI design",
-   "url": "https://github.com/nexu-io/open-design/issues/6501",
-   "labels": [
-    "enhancement",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-23T06:28:24Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @lefarcen 92 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/issues/6501#issuecomment-5300695959",
-    "https://github.com/nexu-io/open-design/issues/6501",
-    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
-    "https://docs.anthropic.com/en/docs/claude-code/skills"
    ]
   },
   {
@@ -1252,13 +1284,14 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-11-12T05:37:51Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
+   "updatedAt": "2026-12-12T07:36:21Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "discard",
-   "reason": "PR #7011 by @mturac is already open against this issue",
+   "reason": "already assigned to @mturac",
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/7011"
+    "https://github.com/nexu-io/open-design/issues/6804",
+    "https://github.com/nexu-io/open-design/issues/6804#issuecomment-5311542382"
    ]
   },
   {
@@ -1627,25 +1660,6 @@
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/pull/8347"
-   ]
-  },
-  {
-   "number": 8363,
-   "title": "[Bug]: Linux AppImage cannot start — web sidecar fails to load next.config.ts (ENOENT on WORKSPACE_ROOT-relative sources in packaged layout)",
-   "url": "https://github.com/nexu-io/open-design/issues/8363",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-24T05:06:45Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #8840 by @ExtraBinoss is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/8840",
-    "https://github.com/nexu-io/open-design/pull/9051",
-    "https://github.com/nexu-io/open-design/pull/8538"
    ]
   },
   {

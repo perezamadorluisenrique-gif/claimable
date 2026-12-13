@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-12T04:14:41.336Z",
+ "visitedAt": "2026-12-13T08:37:12.222Z",
  "issues": [
   {
    "number": 9769,
@@ -1366,27 +1366,6 @@
    ]
   },
   {
-   "number": 54296,
-   "title": "Resource indicators: token introspection returns `active: false` for an RFC 8707 token when the introspecting client is the resource server registered with that `resource_url`",
-   "url": "https://github.com/keycloak/keycloak/issues/54296",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-26T14:14:00Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54313 by @choksi2212 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54313"
-   ]
-  },
-  {
    "number": 54323,
    "title": "[CIMD] a null client metadata document or a null redirect_uris entry fails with an NPE instead of invalid_request",
    "url": "https://github.com/keycloak/keycloak/issues/54323",
@@ -2359,6 +2338,28 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56031"
+   ]
+  },
+  {
+   "number": 56002,
+   "title": "local-date validator accepts a valid date followed by trailing text",
+   "url": "https://github.com/keycloak/keycloak/issues/56002",
+   "labels": [
+    "kind/bug",
+    "area/user-profile",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-09T20:19:33Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
+   "verdict": "discard",
+   "reason": "PR #56004 by @Manoj7ar is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56004"
    ]
   },
   {

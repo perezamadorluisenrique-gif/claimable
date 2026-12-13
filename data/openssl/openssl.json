@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-12T04:14:41.336Z",
+ "visitedAt": "2026-12-13T08:37:12.222Z",
  "issues": [
   {
    "number": 7904,
@@ -1190,23 +1190,6 @@
    ]
   },
   {
-   "number": 31836,
-   "title": "openssl x509: ML-DSA \"certificate routines:X509_TRUST_set:invalid trust\" warning",
-   "url": "https://github.com/openssl/openssl/issues/31836",
-   "labels": [
-    "help wanted",
-    "issue: bug report",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-12-03T14:35:22Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 31859,
    "title": "Drop compat misspellings",
    "url": "https://github.com/openssl/openssl/issues/31859",
@@ -1238,6 +1221,22 @@
    ],
    "updatedAt": "2026-12-10T11:33:05Z",
    "checkedAt": "2026-12-10T19:44:53.681Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 32213,
+   "title": "OpenSSL retains consumed TLS 1.3 stage secrets",
+   "url": "https://github.com/openssl/openssl/issues/32213",
+   "labels": [
+    "help wanted",
+    "triaged: feature"
+   ],
+   "updatedAt": "2026-12-13T00:39:25Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

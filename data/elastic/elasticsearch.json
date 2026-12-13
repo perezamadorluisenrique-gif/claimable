@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 78551,
  "description": "Free and Open Source, Distributed, RESTful Search Engine",
- "visitedAt": "2026-12-10T04:12:04.472Z",
+ "visitedAt": "2026-12-13T08:37:12.222Z",
  "issues": [
   {
    "number": 4227,
@@ -1787,28 +1787,6 @@
    ]
   },
   {
-   "number": 109797,
-   "title": "`_field_caps` with `types` query parameter returns also `objects` types if it's a parent of a requested type",
-   "url": "https://github.com/elastic/elasticsearch/issues/109797",
-   "labels": [
-    ">bug",
-    "good first issue",
-    ":Search Foundations/Mapping",
-    "priority:normal",
-    "Team:Search Foundations"
-   ],
-   "updatedAt": "2026-09-01T11:46:33Z",
-   "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "discard",
-   "reason": "PR #146105 by @harsh00789 is already open against this issue",
-   "evidence": [
-    "https://github.com/elastic/elasticsearch/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/elastic/elasticsearch/pull/146105",
-    "https://github.com/elastic/elasticsearch/pull/156254",
-    "https://github.com/elastic/elasticsearch/pull/157063"
-   ]
-  },
-  {
    "number": 112812,
    "title": "Detect when copying to a non-existent field when dynamic mappings are disabled",
    "url": "https://github.com/elastic/elasticsearch/issues/112812",
@@ -1919,8 +1897,8 @@
     "Meta",
     "Team:Core/Infra"
    ],
-   "updatedAt": "2026-12-09T04:23:12Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "updatedAt": "2026-12-10T05:30:11Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "discard",
    "reason": "PR #164791 by @joshua-adams-1 is already open against this issue",
    "evidence": [

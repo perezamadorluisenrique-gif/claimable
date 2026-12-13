@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 40559,
  "description": "A libre lightweight streaming front-end for Android.",
- "visitedAt": "2026-12-10T04:12:04.472Z",
+ "visitedAt": "2026-12-13T08:37:12.222Z",
  "issues": [
   {
    "number": 105,
@@ -158,10 +158,10 @@
     "player",
     "device/software specific"
    ],
-   "updatedAt": "2025-06-18T12:21:20Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
+   "updatedAt": "2026-12-12T16:25:16Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @schnatzi 1737 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+1 more)",
+   "reason": "1 stale claim, the most recent by @schnatzi 1769 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+1 more)",
    "evidence": [
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/TeamNewPipe/NewPipe/issues/2223#issuecomment-1032415662",
@@ -745,6 +745,25 @@
    ]
   },
   {
+   "number": 6710,
+   "title": "Keyboard doesn't dismiss when the video player is expanded form the minimised state",
+   "url": "https://github.com/TeamNewPipe/NewPipe/issues/6710",
+   "labels": [
+    "bug",
+    "good first issue",
+    "GUI"
+   ],
+   "updatedAt": "2026-12-12T01:09:15Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
+   "verdict": "discard",
+   "reason": "already assigned to @yash-vks-chauhan",
+   "evidence": [
+    "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/TeamNewPipe/NewPipe/issues/6710",
+    "https://github.com/TeamNewPipe/NewPipe/issues/6710#issuecomment-7639669803"
+   ]
+  },
+  {
    "number": 7119,
    "title": "\"Play all\" fails on a channel that has an upcoming video (i.e. future premiere)",
    "url": "https://github.com/TeamNewPipe/NewPipe/issues/7119",
@@ -1316,8 +1335,8 @@
     "YouTube",
     "requires extractor change"
    ],
-   "updatedAt": "2026-11-17T13:07:41Z",
-   "checkedAt": "2026-11-18T14:03:59.541Z",
+   "updatedAt": "2026-12-12T16:40:05Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "reservations",
    "reason": "PR #170 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
    "evidence": [
@@ -1621,13 +1640,12 @@
     "playlist",
     "search/sort"
    ],
-   "updatedAt": "2026-06-22T13:18:01Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
+   "updatedAt": "2026-12-12T19:03:50Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "discard",
-   "reason": "PR #13204 by @MuriloM676 is already open against this issue",
+   "reason": "PR #1 by @0ntu is already open against this issue",
    "evidence": [
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/TeamNewPipe/NewPipe/pull/13204",
     "https://github.com/0ntu/NewPipe/pull/1"
    ]
   },
@@ -1836,15 +1854,13 @@
     "requires extractor change",
     "good first issue"
    ],
-   "updatedAt": "2026-12-09T10:20:14Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-10T06:36:03Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
+   "verdict": "discard",
+   "reason": "PR #1596 by @bhuvanvkunte-ux is already open against this issue",
    "evidence": [
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/TeamNewPipe/NewPipe/issues/14096",
-    "https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe",
-    "https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md"
+    "https://github.com/TeamNewPipe/NewPipeExtractor/pull/1596"
    ]
   }
  ]

@@ -4,7 +4,7 @@
  "language": "Haskell",
  "stars": 2969,
  "description": "Agda is a dependently typed programming language / interactive theorem prover.",
- "visitedAt": "2026-12-06T01:43:11.824Z",
+ "visitedAt": "2026-12-13T08:37:12.222Z",
  "issues": [
   {
    "number": 59,
@@ -56,8 +56,8 @@
     "ux: warnings",
     "help wanted"
    ],
-   "updatedAt": "2022-12-13T13:48:07Z",
-   "checkedAt": "2026-11-14T11:31:58.340Z",
+   "updatedAt": "2026-12-10T23:43:42Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "reservations",
    "reason": "PR #8226 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
    "evidence": [
@@ -131,10 +131,11 @@
    "labels": [
     "ux: emacs",
     "type: enhancement",
+    "ux: highlighting",
     "help wanted"
    ],
-   "updatedAt": "2018-11-09T18:16:05Z",
-   "checkedAt": "2026-11-14T11:31:58.340Z",
+   "updatedAt": "2026-12-10T19:39:29Z",
+   "checkedAt": "2026-12-13T08:37:12.222Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://readthedocs.org/projects/agda/badge/?version=latest) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
@@ -159,44 +160,6 @@
    "evidence": [
     "https://github.com/agda/agda/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/agda/agda/issues/6565"
-   ]
-  },
-  {
-   "number": 3405,
-   "title": "Allow the user to run TC computation (reflection) in the emacs mode",
-   "url": "https://github.com/agda/agda/issues/3405",
-   "labels": [
-    "type: enhancement",
-    "reflection",
-    "help wanted"
-   ],
-   "updatedAt": "2020-02-07T12:21:04Z",
-   "checkedAt": "2026-11-14T11:31:58.340Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://readthedocs.org/projects/agda/badge/?version=latest) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/agda/agda/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/agda/agda/issues/3405",
-    "https://readthedocs.org/projects/agda/badge/?version=latest"
-   ]
-  },
-  {
-   "number": 3994,
-   "title": "Emacs’ keyboard macros and Agda input method",
-   "url": "https://github.com/agda/agda/issues/3994",
-   "labels": [
-    "ux: emacs",
-    "agda-mode",
-    "help wanted"
-   ],
-   "updatedAt": "2020-01-15T15:46:22Z",
-   "checkedAt": "2026-11-14T11:31:58.340Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://readthedocs.org/projects/agda/badge/?version=latest) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/agda/agda/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/agda/agda/issues/3994",
-    "https://readthedocs.org/projects/agda/badge/?version=latest"
    ]
   },
   {
