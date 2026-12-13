@@ -98,3 +98,15 @@ Documented, not changed: GitHub keeps only the newest waiting run per `concurren
 
 - The Marketplace lists only a root `action.yml`, one per repository, so the bot (`bot/`) needs its own repository `claimable-bot`. `scripts/build-bot-repo.js` generates it (root `action.yml`, `bot/main.ts`, the imported `src/` files, README with the new `uses:` line, LICENSE); `test/marketplace.test.ts` builds it, runs it from the new layout and checks listing fields (description at most 125 characters, valid colour, no claude link).
 - Steps for the laptop (create repo, push, release with the Marketplace box, tags here) are in `docs/MARKETPLACE.md`. Nothing is published yet.
+
+## I2.1 Hand check of 50 listed issues (2026-12-12)
+
+- Sample: the 50 issues in the project file `claimable-bot/muestra-50-issues.txt`, read by hand on 2026-12-12 with `gh api` (issue, every comment, cross-referenced pull requests), and compared with the verdict and `checkedAt` stored on the `index-data` branch.
+- **Taken at the time the index checked them: 0 of 50.** The filter needs no fix and the ground truth gets no new thread.
+- Changed after the last check (the 4-day freshness rule already hides them from the site, and the next visit will catch them):
+  - `clickhouse/clickhouse#8676`: "I'd like to take this" on 2026-12-07, one day after the check (2026-12-06). The intent pattern in `src/checks/claimants.ts` matches that sentence.
+  - `clickhouse/clickhouse#6808`: closed by a maintainer on 2026-12-11 (checked 2026-12-06).
+  - `scala-native/scala-native#3303` (closed 2026-12-05, PR merged) and `slimphp/slim#3287` (closed 2026-11-28): already gone from the data.
+- Correctly discarded: `farion1231/cc-switch#3611`, open PR #10192 (verdict `discard`).
+- Read but not a claim: `pentacent/keila#109` ("is someone working on this?", a question) and `libre-tube/libretube#4685` (an old offer the author withdrew in 2024).
+- Result: the gate for growing from 1,000 to 1,800 projects is met for this sample.
