@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 100145,
  "description": "An enterprise-class UI design language and React UI library",
- "visitedAt": "2026-12-06T10:26:34.628Z",
+ "visitedAt": "2026-12-14T00:58:48.370Z",
  "issues": [
   {
    "number": 8579,
@@ -537,6 +537,24 @@
    "evidence": [
     "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/ant-design/ant-design/issues/38918",
+    "https://github.com/ant-design/ant-design/wiki/Development"
+   ]
+  },
+  {
+   "number": 40440,
+   "title": "在Windows 10 系统，2K显示器，使用系统推荐缩放 125% 下 ，浏览器缩放 100%，导致 Input 高度缩减0.4px",
+   "url": "https://github.com/ant-design/ant-design/issues/40440",
+   "labels": [
+    "help wanted",
+    "Inactive"
+   ],
+   "updatedAt": "2024-05-01T00:06:56Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/ant-design/ant-design/wiki/Development) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/ant-design/ant-design/issues/40440",
     "https://github.com/ant-design/ant-design/wiki/Development"
    ]
   },
@@ -1496,8 +1514,8 @@
     "Inactive",
     "⌨️ Accessibility"
    ],
-   "updatedAt": "2026-11-22T04:59:29Z",
-   "checkedAt": "2026-11-29T02:07:45.505Z",
+   "updatedAt": "2026-12-07T18:32:08Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "discard",
    "reason": "PR #1259 by @Tibefox is already open against this issue",
    "evidence": [
@@ -1684,25 +1702,6 @@
    "evidence": [
     "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/react-component/upload/pull/685"
-   ]
-  },
-  {
-   "number": 55854,
-   "title": "Select 选择器下拉框自动关闭",
-   "url": "https://github.com/ant-design/ant-design/issues/55854",
-   "labels": [
-    "🐛 Bug",
-    "help wanted",
-    "Inactive",
-    "6.x"
-   ],
-   "updatedAt": "2026-05-01T22:57:06Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #56987 by @HN816 is already open against this issue",
-   "evidence": [
-    "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ant-design/ant-design/pull/56987"
    ]
   },
   {

@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 59832,
  "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
- "visitedAt": "2026-12-06T19:18:24.562Z",
+ "visitedAt": "2026-12-14T00:58:48.370Z",
  "issues": [
   {
    "number": 1495,
@@ -274,25 +274,6 @@
     "https://github.com/meilisearch/meilisearch/issues/3782",
     "https://docs.rs/tracing/0.1.40/tracing/index.html#using-the-macros",
     "https://github.com/meilisearch/meilisearch/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 4379,
-   "title": "download-latest.sh: return an error when the musl C library is present on the machine",
-   "url": "https://github.com/meilisearch/meilisearch/issues/4379",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "tooling",
-    "contribution accepted"
-   ],
-   "updatedAt": "2024-02-01T11:15:22Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
-   "verdict": "discard",
-   "reason": "PR #6574 by @Joshuaisikah is already open against this issue",
-   "evidence": [
-    "https://github.com/meilisearch/meilisearch/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/meilisearch/meilisearch/pull/6574"
    ]
   },
   {
@@ -643,14 +624,13 @@
    "labels": [
     "good first issue"
    ],
-   "updatedAt": "2026-10-29T20:18:15Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-12-09T16:37:35Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "discard",
    "reason": "PR #6060 by @Adnanebds is already open against this issue",
    "evidence": [
     "https://github.com/meilisearch/meilisearch/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/meilisearch/meilisearch/pull/6060",
-    "https://github.com/meilisearch/meilisearch/pull/6581",
     "https://github.com/meilisearch/meilisearch/pull/6454"
    ]
   }

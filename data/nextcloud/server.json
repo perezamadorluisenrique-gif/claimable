@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-12-10T19:44:53.681Z",
+ "visitedAt": "2026-12-14T00:58:48.370Z",
  "issues": [
   {
    "number": 722,
@@ -2028,27 +2028,6 @@
    ]
   },
   {
-   "number": 60477,
-   "title": "[Bug]: Incorrect incompatible apps notification during Nextcloud server update from version 32.0.9 to version 33.0.3",
-   "url": "https://github.com/nextcloud/server/issues/60477",
-   "labels": [
-    "bug",
-    "good first issue",
-    "0. Needs triage",
-    "feature: install and update",
-    "33-feedback"
-   ],
-   "updatedAt": "2026-12-03T17:51:56Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #66913 by @joshtrichards is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/66913",
-    "https://github.com/nextcloud/server/pull/66927"
-   ]
-  },
-  {
    "number": 60917,
    "title": "[Bug]: Preview HTTP 500 for file-level Federated Shares - preview runs in context of federated user (NoUserException)",
    "url": "https://github.com/nextcloud/server/issues/60917",
@@ -2078,18 +2057,18 @@
    "url": "https://github.com/nextcloud/server/issues/61195",
    "labels": [
     "good first issue",
-    "3. to review",
+    "2. developing",
     "php",
     "tests"
    ],
-   "updatedAt": "2026-12-10T13:10:43Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "updatedAt": "2026-12-11T12:43:40Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "discard",
-   "reason": "PR #68047 by @solracsf is already open against this issue",
+   "reason": "already assigned to @provokateurin",
    "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/68047"
+    "https://github.com/nextcloud/server/pull/68047",
+    "https://github.com/nextcloud/server/issues/61195"
    ]
   },
   {
@@ -2104,12 +2083,11 @@
     "feature: caldav",
     "33-feedback"
    ],
-   "updatedAt": "2026-12-10T09:09:54Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "updatedAt": "2026-12-12T10:01:49Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "discard",
    "reason": "PR #68053 by @davidmedeel is already open against this issue",
    "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/pull/68053"
    ]
@@ -2293,13 +2271,14 @@
     "feature: search",
     "36-feedback"
    ],
-   "updatedAt": "2026-12-03T14:15:55Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "updatedAt": "2026-12-11T07:11:21Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "discard",
-   "reason": "PR #67586 by @susnux is already open against this issue",
+   "reason": "PR #67664 by @Beehtrix is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/67586"
+    "https://github.com/nextcloud/server/pull/67664",
+    "https://github.com/nextcloud/server/pull/68083"
    ]
   },
   {
@@ -2342,6 +2321,24 @@
    ]
   },
   {
+   "number": 67470,
+   "title": "The UI offers Teams when the Teams app is disabled: a \"Filter by team\" button in the contacts menu and \"Type names or teams\" in the sharing input",
+   "url": "https://github.com/nextcloud/server/issues/67470",
+   "labels": [
+    "good first issue",
+    "1. to develop",
+    "35-feedback"
+   ],
+   "updatedAt": "2026-12-12T06:55:30Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
+   "verdict": "discard",
+   "reason": "PR #68177 by @joaopedroplinta is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/68177"
+   ]
+  },
+  {
    "number": 67518,
    "title": "DAV activity backend treats resource and room principals as users",
    "url": "https://github.com/nextcloud/server/issues/67518",
@@ -2371,13 +2368,14 @@
     "1. to develop",
     "feature: apps management"
    ],
-   "updatedAt": "2026-12-04T19:50:04Z",
-   "checkedAt": "2026-12-05T19:17:14.962Z",
+   "updatedAt": "2026-12-11T20:56:02Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "discard",
    "reason": "PR #67673 by @kukanggg89 is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/67673"
+    "https://github.com/nextcloud/server/pull/67673",
+    "https://github.com/nextcloud/server/pull/67752"
    ]
   }
  ]

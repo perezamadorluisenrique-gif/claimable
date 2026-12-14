@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 50862,
  "description": "ClickHouse® is a real-time analytics database management system",
- "visitedAt": "2026-12-06T19:18:24.562Z",
+ "visitedAt": "2026-12-14T00:58:48.370Z",
  "issues": [
   {
    "number": 6743,
@@ -29,27 +29,6 @@
    ]
   },
   {
-   "number": 6808,
-   "title": "Add function to check if an IPv4/6 is in a list of subnets",
-   "url": "https://github.com/ClickHouse/ClickHouse/issues/6808",
-   "labels": [
-    "help wanted",
-    "feature",
-    "comp-regular-function",
-    "external"
-   ],
-   "updatedAt": "2026-09-11T20:10:31Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
-   "verdict": "viable",
-   "reason": "no blockers found — but read the thread before you start",
-   "evidence": [
-    "https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ClickHouse/ClickHouse/issues/6808",
-    "https://github.com/ClickHouse/ClickHouse/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/ClickHouse/ClickHouse/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
    "number": 8676,
    "title": "Default cluster for distributed DDL",
    "url": "https://github.com/ClickHouse/ClickHouse/issues/8676",
@@ -59,15 +38,13 @@
     "easy task",
     "comp-ddl"
    ],
-   "updatedAt": "2026-09-04T10:07:13Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
-   "verdict": "viable",
-   "reason": "no blockers found — but read the thread before you start",
+   "updatedAt": "2026-12-07T22:57:44Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
+   "verdict": "discard",
+   "reason": "@nicolaair claimed it 6 days ago",
    "evidence": [
     "https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ClickHouse/ClickHouse/issues/8676",
-    "https://github.com/ClickHouse/ClickHouse/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/ClickHouse/ClickHouse/blob/HEAD/AGENTS.md"
+    "https://github.com/ClickHouse/ClickHouse/issues/8676#issuecomment-7498799487"
    ]
   },
   {
@@ -80,7 +57,7 @@
     "comp-dev-tooling"
    ],
    "updatedAt": "2026-11-19T20:45:14Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -142,7 +119,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T18:02:34Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -185,7 +162,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T17:59:12Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -206,7 +183,7 @@
     "comp-networking"
    ],
    "updatedAt": "2026-11-19T20:48:11Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -353,7 +330,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T16:31:27Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -420,7 +397,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T16:19:05Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -481,7 +458,7 @@
     "comp-packaging"
    ],
    "updatedAt": "2026-12-06T00:38:17Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -501,7 +478,7 @@
     "comp-sql-syntax"
    ],
    "updatedAt": "2026-09-04T13:31:23Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -647,8 +624,8 @@
     "comp-sql-syntax",
     "external"
    ],
-   "updatedAt": "2026-11-28T05:37:01Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
+   "updatedAt": "2026-12-13T19:31:36Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "discard",
    "reason": "PR #133516 by @soyabean-10 is already open against this issue",
    "evidence": [
@@ -669,7 +646,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T15:31:11Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -691,7 +668,7 @@
     "external"
    ],
    "updatedAt": "2026-09-11T15:30:50Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -812,10 +789,11 @@
     "help wanted",
     "unexpected behaviour",
     "comp-postgresql",
-    "external"
+    "external",
+    "company"
    ],
-   "updatedAt": "2026-09-11T15:17:28Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-12-08T09:43:12Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "reservations",
    "reason": "the repository is too large to list in full — 'missing path' results below may be wrong",
    "evidence": [
@@ -908,26 +886,6 @@
     "https://github.com/ClickHouse/ClickHouse/pull/90859",
     "https://github.com/ClickHouse/ClickHouse/issues/90669",
     "https://github.com/ClickHouse/ClickHouse/issues/90669#issuecomment-5492413237"
-   ]
-  },
-  {
-   "number": 104305,
-   "title": "Kafka engine — zombie consumer-group sessions after ClickHouse restart block partition assignment",
-   "url": "https://github.com/ClickHouse/ClickHouse/issues/104305",
-   "labels": [
-    "help wanted",
-    "not planned",
-    "potential bug",
-    "external",
-    "comp-kafka"
-   ],
-   "updatedAt": "2026-11-23T19:31:40Z",
-   "checkedAt": "2026-11-29T10:28:36.783Z",
-   "verdict": "discard",
-   "reason": "PR #117684 by @klittlepage is already open against this issue",
-   "evidence": [
-    "https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ClickHouse/ClickHouse/pull/117684"
    ]
   },
   {

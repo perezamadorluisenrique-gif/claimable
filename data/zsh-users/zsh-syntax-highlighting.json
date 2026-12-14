@@ -4,7 +4,7 @@
  "language": "Shell",
  "stars": 23088,
  "description": "Fish shell like syntax highlighting for Zsh.",
- "visitedAt": "2026-12-06T10:26:34.628Z",
+ "visitedAt": "2026-12-14T00:58:48.370Z",
  "issues": [
   {
    "number": 210,
@@ -375,24 +375,6 @@
    ]
   },
   {
-   "number": 854,
-   "title": "Block with assignment with no command",
-   "url": "https://github.com/zsh-users/zsh-syntax-highlighting/issues/854",
-   "labels": [
-    "Bug",
-    "good first issue"
-   ],
-   "updatedAt": "2022-05-17T16:45:53Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "reservations",
-   "reason": "no push in 36 days (last: 2026-10-09)",
-   "evidence": [
-    "https://github.com/zsh-users/zsh-syntax-highlighting — pushed_at 2026-10-09T17:26:35Z",
-    "https://github.com/zsh-users/zsh-syntax-highlighting/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/zsh-users/zsh-syntax-highlighting/issues/854"
-   ]
-  },
-  {
    "number": 874,
    "title": "Jobs in command position",
    "url": "https://github.com/zsh-users/zsh-syntax-highlighting/issues/874",
@@ -450,6 +432,24 @@
     "https://github.com/zsh-users/zsh-syntax-highlighting — pushed_at 2026-10-09T17:26:35Z",
     "https://github.com/zsh-users/zsh-syntax-highlighting/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/zsh-users/zsh-syntax-highlighting/issues/902"
+   ]
+  },
+  {
+   "number": 1002,
+   "title": "Named redirections highlighted as unknown-token while being typed",
+   "url": "https://github.com/zsh-users/zsh-syntax-highlighting/issues/1002",
+   "labels": [
+    "Bug",
+    "good first issue"
+   ],
+   "updatedAt": "2026-12-10T07:29:51Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
+   "verdict": "discard",
+   "reason": "PR #1001 by @jshakes is already open against this issue",
+   "evidence": [
+    "https://github.com/zsh-users/zsh-syntax-highlighting/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/zsh-users/zsh-syntax-highlighting/pull/1001",
+    "https://github.com/zsh-users/zsh-syntax-highlighting/pull/1004"
    ]
   }
  ]

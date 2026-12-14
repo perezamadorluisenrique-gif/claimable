@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 49255,
  "description": "The Julia Programming Language",
- "visitedAt": "2026-12-06T19:18:24.562Z",
+ "visitedAt": "2026-12-14T00:58:48.370Z",
  "issues": [
   {
    "number": 130,
@@ -1536,26 +1536,6 @@
    ]
   },
   {
-   "number": 39938,
-   "title": "Add hint for MethodError on transpose/adjoint",
-   "url": "https://github.com/JuliaLang/julia/issues/39938",
-   "labels": [
-    "good first issue"
-   ],
-   "updatedAt": "2026-01-03T15:04:06Z",
-   "checkedAt": "2026-11-14T11:31:58.340Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @divyaS09 1335 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/JuliaLang/julia/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaLang/julia/issues/39938#issuecomment-1475880958",
-    "https://github.com/JuliaLang/julia/issues/39938",
-    "https://github.com/JuliaLang/julia/blob/HEAD/README.md",
-    "https://docs.julialang.org/en/v1/devdocs/backtraces/",
-    "https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 39940,
    "title": "`findprev`/`findlast` with empty search string",
    "url": "https://github.com/JuliaLang/julia/issues/39940",
@@ -1829,27 +1809,6 @@
    ]
   },
   {
-   "number": 47706,
-   "title": "Improve reinterpret docstring",
-   "url": "https://github.com/JuliaLang/julia/issues/47706",
-   "labels": [
-    "docs",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-19T16:47:21Z",
-   "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "reservations",
-   "reason": "2 stale claims, the most recent by @akshat-lakhera 27 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/JuliaLang/julia/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaLang/julia/issues/47706#issuecomment-6272371730",
-    "https://github.com/JuliaLang/julia/issues/47706",
-    "https://github.com/JuliaLang/julia/blob/HEAD/README.md",
-    "https://docs.julialang.org/en/v1/devdocs/backtraces/",
-    "https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 47786,
    "title": "Dates round/floor/ceil arguments switched",
    "url": "https://github.com/JuliaLang/julia/issues/47786",
@@ -2076,26 +2035,6 @@
     "https://github.com/JuliaLang/julia/pull/52777",
     "https://github.com/JuliaLang/julia/pull/52834",
     "https://github.com/JuliaLang/julia/pull/52825"
-   ]
-  },
-  {
-   "number": 52772,
-   "title": "`@noinline` confuses `@code_typed` reporting wrong return type when return value is unused.",
-   "url": "https://github.com/JuliaLang/julia/issues/52772",
-   "labels": [
-    "good first issue",
-    "observability"
-   ],
-   "updatedAt": "2024-05-13T22:58:26Z",
-   "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.julialang.org/en/v1/devdocs/backtraces/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/JuliaLang/julia/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaLang/julia/issues/52772",
-    "https://github.com/JuliaLang/julia/blob/HEAD/README.md",
-    "https://docs.julialang.org/en/v1/devdocs/backtraces/",
-    "https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md"
    ]
   },
   {

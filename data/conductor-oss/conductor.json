@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 32457,
  "description": "Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents",
- "visitedAt": "2026-12-06T19:18:24.562Z",
+ "visitedAt": "2026-12-14T00:58:48.370Z",
  "issues": [
   {
    "number": 123,
@@ -73,24 +73,6 @@
    "evidence": [
     "https://github.com/conductor-oss/conductor/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/conductor-oss/conductor/issues/419"
-   ]
-  },
-  {
-   "number": 1561,
-   "title": "bug: worker registration overwrites TaskDef.runtimeMetadata, breaking credential injection after restart",
-   "url": "https://github.com/conductor-oss/conductor/issues/1561",
-   "labels": [
-    "bug",
-    "good first issue",
-    "agentspan"
-   ],
-   "updatedAt": "2026-10-10T06:59:10Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
-   "verdict": "discard",
-   "reason": "PR #1743 by @harshitsharmaaaa is already open against this issue",
-   "evidence": [
-    "https://github.com/conductor-oss/conductor/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/conductor-oss/conductor/pull/1743"
    ]
   }
  ]

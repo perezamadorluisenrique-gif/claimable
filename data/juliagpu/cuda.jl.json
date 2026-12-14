@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1437,
  "description": "CUDA programming in Julia.",
- "visitedAt": "2026-12-06T10:26:34.628Z",
+ "visitedAt": "2026-12-14T00:58:48.370Z",
  "issues": [
   {
    "number": 110,
@@ -16,7 +16,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:50:04Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -42,25 +42,6 @@
     "https://github.com/JuliaGPU/CUDA.jl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/JuliaGPU/CUDA.jl/issues/215",
     "https://github.com/JuliaGPU/CUDA.jl/issues/3060",
-    "https://github.com/JuliaGPU/CUDA.jl/issues/2539"
-   ]
-  },
-  {
-   "number": 218,
-   "title": "Document kernel indexing for 2D arrays",
-   "url": "https://github.com/JuliaGPU/CUDA.jl/issues/218",
-   "labels": [
-    "documentation",
-    "good first issue",
-    "kernels"
-   ],
-   "updatedAt": "2026-10-19T08:23:33Z",
-   "checkedAt": "2026-11-14T18:08:15.201Z",
-   "verdict": "discard",
-   "reason": "PR #920 by @troyrock is already open against this issue",
-   "evidence": [
-    "https://github.com/JuliaGPU/CUDA.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaGPU/CUDA.jl/issues/920",
     "https://github.com/JuliaGPU/CUDA.jl/issues/2539"
    ]
   },
@@ -154,7 +135,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:48Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -189,7 +170,7 @@
     "kernels"
    ],
    "updatedAt": "2026-10-19T08:49:44Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -207,7 +188,7 @@
     "kernels"
    ],
    "updatedAt": "2026-10-19T08:49:44Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -225,7 +206,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:41Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -244,7 +225,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:35Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -317,7 +298,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:28Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -374,7 +355,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:15:01Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -392,7 +373,7 @@
     "libraries"
    ],
    "updatedAt": "2026-10-19T08:49:08Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -410,7 +391,7 @@
     "extensions"
    ],
    "updatedAt": "2026-10-19T08:49:06Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -429,7 +410,7 @@
     "upstream"
    ],
    "updatedAt": "2026-10-19T08:49:02Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -448,7 +429,7 @@
     "performance"
    ],
    "updatedAt": "2026-10-19T08:29:10Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -521,7 +502,7 @@
     "kernels"
    ],
    "updatedAt": "2026-10-19T08:25:51Z",
-   "checkedAt": "2026-12-06T10:26:34.628Z",
+   "checkedAt": "2026-12-14T00:58:48.370Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
