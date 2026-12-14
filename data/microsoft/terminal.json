@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 105362,
  "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
- "visitedAt": "2026-12-11T10:17:44.704Z",
+ "visitedAt": "2026-12-14T15:42:21.542Z",
  "issues": [
   {
    "number": 351,
@@ -112,31 +112,6 @@
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/pull/2373",
     "https://github.com/microsoft/terminal/issues/1320",
-    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
-   "number": 1334,
-   "title": "Support \"Key Chords\" in keybindings",
-   "url": "https://github.com/microsoft/terminal/issues/1334",
-   "labels": [
-    "Issue-Feature",
-    "Help Wanted",
-    "Area-Settings",
-    "Product-Terminal"
-   ],
-   "updatedAt": "2026-01-12T09:09:03Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "PR #2290 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/pull/2290",
-    "https://github.com/microsoft/terminal/pull/4746",
-    "https://github.com/microsoft/terminal/pull/6635",
-    "https://github.com/microsoft/terminal/issues/1334",
     "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
     "https://github.com/microsoft/terminal/blob/HEAD/README.md",
     "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
@@ -1806,6 +1781,29 @@
     "https://github.com/deepanshu-maliyan/terminal/pull/1",
     "https://github.com/microsoft/terminal/pull/20464",
     "https://github.com/MicrosoftDocs/terminal/pull/969"
+   ]
+  },
+  {
+   "number": 18223,
+   "title": "Releasing both pressed Shift keys (left+right) reports only one",
+   "url": "https://github.com/microsoft/terminal/issues/18223",
+   "labels": [
+    "Help Wanted",
+    "Area-Input",
+    "Issue-Bug",
+    "Product-Terminal",
+    "Priority-3"
+   ],
+   "updatedAt": "2026-12-14T05:25:23Z",
+   "checkedAt": "2026-12-14T15:42:21.542Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/issues/18223",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   },
   {

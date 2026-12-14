@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-13T08:37:12.222Z",
+ "visitedAt": "2026-12-14T15:42:21.542Z",
  "issues": [
   {
    "number": 9769,
@@ -732,32 +732,6 @@
    ]
   },
   {
-   "number": 45582,
-   "title": "keycloak_user_events_total metric contains empty labels",
-   "url": "https://github.com/keycloak/keycloak/issues/45582",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "team/cloud-native",
-    "team/production-readiness",
-    "status/auto-bump",
-    "priority/normal",
-    "status/reopened",
-    "area/observability",
-    "breaking-change"
-   ],
-   "updatedAt": "2026-12-11T17:16:03Z",
-   "checkedAt": "2026-12-12T04:14:41.336Z",
-   "verdict": "discard",
-   "reason": "PR #47591 by @mabartos is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/47591",
-    "https://github.com/keycloak/keycloak/pull/45583",
-    "https://github.com/keycloak/keycloak/pull/47003"
-   ]
-  },
-  {
    "number": 46423,
    "title": "Filtering for assigned roles by text search returns non-matching roles",
    "url": "https://github.com/keycloak/keycloak/issues/46423",
@@ -1366,6 +1340,27 @@
    ]
   },
   {
+   "number": 54296,
+   "title": "Resource indicators: token introspection returns `active: false` for an RFC 8707 token when the introspecting client is the resource server registered with that `resource_url`",
+   "url": "https://github.com/keycloak/keycloak/issues/54296",
+   "labels": [
+    "area/oidc",
+    "kind/bug",
+    "help wanted",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-protocols"
+   ],
+   "updatedAt": "2026-10-26T14:14:00Z",
+   "checkedAt": "2026-12-14T15:42:21.542Z",
+   "verdict": "discard",
+   "reason": "PR #54313 by @choksi2212 is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/54313"
+   ]
+  },
+  {
    "number": 54323,
    "title": "[CIMD] a null client metadata document or a null redirect_uris entry fails with an NPE instead of invalid_request",
    "url": "https://github.com/keycloak/keycloak/issues/54323",
@@ -1899,16 +1894,13 @@
     "priority/normal",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-12-07T14:02:39Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-14T11:53:45Z",
+   "checkedAt": "2026-12-14T15:42:21.542Z",
+   "verdict": "discard",
+   "reason": "PR #56182 by @edewit is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/55254",
-    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
-    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
-    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/keycloak/keycloak/pull/56182"
    ]
   },
   {

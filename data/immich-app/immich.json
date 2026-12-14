@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 118704,
  "description": "High performance self-hosted photo and video management solution.",
- "visitedAt": "2026-12-13T08:37:12.222Z",
+ "visitedAt": "2026-12-14T15:42:21.542Z",
  "issues": [
   {
    "number": 21855,
@@ -92,6 +92,22 @@
    "evidence": [
     "https://github.com/immich-app/immich/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/immich-app/immich/pull/33744"
+   ]
+  },
+  {
+   "number": 34062,
+   "title": "Back button on search page returns to same page after a login redirect",
+   "url": "https://github.com/immich-app/immich/issues/34062",
+   "labels": [
+    "good first issue"
+   ],
+   "updatedAt": "2026-12-14T11:36:10Z",
+   "checkedAt": "2026-12-14T15:42:21.542Z",
+   "verdict": "discard",
+   "reason": "PR #34075 by @JeydinNewWon is already open against this issue",
+   "evidence": [
+    "https://github.com/immich-app/immich/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/immich-app/immich/pull/34075"
    ]
   }
  ]
