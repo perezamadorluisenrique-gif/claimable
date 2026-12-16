@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 72162,
  "description": "Protocol Buffers - Google's data interchange format",
- "visitedAt": "2026-12-13T08:37:12.222Z",
+ "visitedAt": "2026-12-16T17:59:03.704Z",
  "issues": [
   {
    "number": 985,
@@ -1021,10 +1021,10 @@
    "url": "https://github.com/protocolbuffers/protobuf/issues/29893",
    "labels": [
     "help wanted",
-    "wait for user action"
+    "untriaged"
    ],
-   "updatedAt": "2026-09-22T00:45:34Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
+   "updatedAt": "2026-12-15T10:11:53Z",
+   "checkedAt": "2026-12-16T17:59:03.704Z",
    "verdict": "reservations",
    "reason": "PR #30366 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder",
    "evidence": [
@@ -1069,24 +1069,6 @@
    "evidence": [
     "https://github.com/protocolbuffers/protobuf/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/protocolbuffers/protobuf/pull/31691"
-   ]
-  },
-  {
-   "number": 31619,
-   "title": "google-protobuf 0.36.2-release fails to compile for ARMv7: @progbits rejected in global_asm!",
-   "url": "https://github.com/protocolbuffers/protobuf/issues/31619",
-   "labels": [
-    "bug",
-    "help wanted",
-    "rust"
-   ],
-   "updatedAt": "2026-11-22T19:17:41Z",
-   "checkedAt": "2026-11-22T21:48:48.472Z",
-   "verdict": "discard",
-   "reason": "PR #31700 by @farisbasha is already open against this issue",
-   "evidence": [
-    "https://github.com/protocolbuffers/protobuf/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/protocolbuffers/protobuf/pull/31700"
    ]
   },
   {
