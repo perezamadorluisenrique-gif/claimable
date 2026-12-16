@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-14T15:42:21.542Z",
+ "visitedAt": "2026-12-16T06:35:36.802Z",
  "issues": [
   {
    "number": 9769,
@@ -824,6 +824,26 @@
    ]
   },
   {
+   "number": 50926,
+   "title": "Docs: offline.adoc - missing behavior for password reset and disable/re-enable cycles",
+   "url": "https://github.com/keycloak/keycloak/issues/50926",
+   "labels": [
+    "area/oidc",
+    "kind/enhancement",
+    "help wanted",
+    "priority/low",
+    "team/core-protocols"
+   ],
+   "updatedAt": "2026-12-15T08:28:24Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "verdict": "discard",
+   "reason": "PR #56210 by @rajpreetcodes is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56210"
+   ]
+  },
+  {
    "number": 51250,
    "title": "UMA ticket grant fails with \"Invalid identity\" when using ONLINE_TRANSIENT_CLIENT token: transient session cached with started=now breaks checkTokenIssuedAt on second verification within same request",
    "url": "https://github.com/keycloak/keycloak/issues/51250",
@@ -956,6 +976,32 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/50458"
+   ]
+  },
+  {
+   "number": 52293,
+   "title": "LDAP-Sync does not report error if authentification fails",
+   "url": "https://github.com/keycloak/keycloak/issues/52293",
+   "labels": [
+    "kind/bug",
+    "area/ldap",
+    "help wanted",
+    "status/triage",
+    "team/core-iam",
+    "priority/low",
+    "status/auto-expire",
+    "status/auto-bump",
+    "status/reopened",
+    "status/expired-by-bot"
+   ],
+   "updatedAt": "2026-12-15T12:19:25Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "verdict": "discard",
+   "reason": "PR #52392 by @rishabhsvats is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/52392",
+    "https://github.com/keycloak/keycloak/pull/56224"
    ]
   },
   {
@@ -1380,6 +1426,27 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54358"
+   ]
+  },
+  {
+   "number": 54329,
+   "title": "FAPI 2.0 Message Signing: Duplicate `iss` claims in JARM responses cause OpenID Foundation conformance suite failures",
+   "url": "https://github.com/keycloak/keycloak/issues/54329",
+   "labels": [
+    "area/oidc",
+    "kind/bug",
+    "help wanted",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-protocols"
+   ],
+   "updatedAt": "2026-10-26T14:04:13Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "verdict": "discard",
+   "reason": "PR #53632 by @rstreich is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/53632"
    ]
   },
   {
@@ -1974,28 +2041,6 @@
    ]
   },
   {
-   "number": 55311,
-   "title": "LDAP group synchronization hangs indefinitely when Batch Size for Sync is set to 0",
-   "url": "https://github.com/keycloak/keycloak/issues/55311",
-   "labels": [
-    "kind/bug",
-    "area/ldap",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-12-10T14:26:21Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
-   "verdict": "discard",
-   "reason": "PR #55631 by @tkyjovsk is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55631"
-   ]
-  },
-  {
    "number": 55314,
    "title": "Offline token rejected on its very first use (\"refresh token issued before the client session started\") when the database is slow",
    "url": "https://github.com/keycloak/keycloak/issues/55314",
@@ -2052,13 +2097,15 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-10T18:50:37Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "updatedAt": "2026-12-16T00:35:00Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
    "verdict": "discard",
-   "reason": "PR #56097 by @pedroigor is already open against this issue",
+   "reason": "PR #55591 by @sakshichitnis27 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/56097"
+    "https://github.com/keycloak/keycloak/pull/55591",
+    "https://github.com/keycloak/keycloak/pull/56097",
+    "https://github.com/keycloak/keycloak/pull/56268"
    ]
   },
   {
@@ -2333,28 +2380,6 @@
    ]
   },
   {
-   "number": 56002,
-   "title": "local-date validator accepts a valid date followed by trailing text",
-   "url": "https://github.com/keycloak/keycloak/issues/56002",
-   "labels": [
-    "kind/bug",
-    "area/user-profile",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-12-09T20:19:33Z",
-   "checkedAt": "2026-12-13T08:37:12.222Z",
-   "verdict": "discard",
-   "reason": "PR #56004 by @Manoj7ar is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/56004"
-   ]
-  },
-  {
    "number": 56021,
    "title": "organization:* pins a user with one organization to it across token refreshes",
    "url": "https://github.com/keycloak/keycloak/issues/56021",
@@ -2374,29 +2399,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56023"
-   ]
-  },
-  {
-   "number": 56059,
-   "title": "Selecting one realm client profile checks other profiles in the Add client profile dialog",
-   "url": "https://github.com/keycloak/keycloak/issues/56059",
-   "labels": [
-    "kind/bug",
-    "area/admin/ui",
-    "help wanted",
-    "team/core-shared",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "backport/26.8"
-   ],
-   "updatedAt": "2026-12-10T11:13:56Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
-   "verdict": "discard",
-   "reason": "PR #56060 by @mabartos is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/56060"
    ]
   }
  ]

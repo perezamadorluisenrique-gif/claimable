@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-14T15:42:21.542Z",
+ "visitedAt": "2026-12-16T06:35:36.802Z",
  "issues": [
   {
    "number": 7175,
@@ -315,23 +315,6 @@
    ]
   },
   {
-   "number": 35561,
-   "title": "net: better docs for PreferGo in Resolver",
-   "url": "https://github.com/golang/go/issues/35561",
-   "labels": [
-    "Documentation",
-    "help wanted",
-    "NeedsInvestigation"
-   ],
-   "updatedAt": "2026-11-03T06:42:39Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 36285,
    "title": "crypto/tls: improve server-side (lack of) renegotiation docs and error message",
    "url": "https://github.com/golang/go/issues/36285",
@@ -361,6 +344,43 @@
    ],
    "updatedAt": "2026-12-13T04:07:34Z",
    "checkedAt": "2026-12-13T08:37:12.222Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 37245,
+   "title": "x/crypto/ssh: add support for hostkeys@openssh.com",
+   "url": "https://github.com/golang/go/issues/37245",
+   "labels": [
+    "help wanted",
+    "Proposal",
+    "Proposal-Accepted",
+    "NeedsFix",
+    "FeatureRequest",
+    "Proposal-Crypto"
+   ],
+   "updatedAt": "2026-12-14T17:35:27Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 38439,
+   "title": "x/mobile: Add support for signing Android applications using v2+ scheme",
+   "url": "https://github.com/golang/go/issues/38439",
+   "labels": [
+    "help wanted",
+    "NeedsFix",
+    "mobile"
+   ],
+   "updatedAt": "2026-12-14T19:06:25Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1222,22 +1242,6 @@
    ]
   },
   {
-   "number": 76901,
-   "title": "cmd/internal/fuzztest: TestScript/test_fuzz_deadline failures",
-   "url": "https://github.com/golang/go/issues/76901",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation"
-   ],
-   "updatedAt": "2026-10-08T20:30:33Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 77011,
    "title": "cmd/compile: increased compilation time for a parser package generated with goyacc",
    "url": "https://github.com/golang/go/issues/77011",
@@ -1406,8 +1410,8 @@
     "NeedsFix",
     "release-blocker"
    ],
-   "updatedAt": "2026-12-11T21:21:57Z",
-   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "updatedAt": "2026-12-14T21:17:19Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1425,23 +1429,6 @@
    ],
    "updatedAt": "2026-11-12T06:35:40Z",
    "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 81727,
-   "title": "cmd/go: use cached copy instead of GOTMPDIR archive",
-   "url": "https://github.com/golang/go/issues/81727",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation",
-    "GoCommand"
-   ],
-   "updatedAt": "2026-10-09T10:28:50Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1718,6 +1705,23 @@
    ],
    "updatedAt": "2026-11-20T21:52:28Z",
    "checkedAt": "2026-11-21T18:00:03.889Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83489,
+   "title": "syscall: StartProcess overwrites argv[0] in some circumstances on freebsd",
+   "url": "https://github.com/golang/go/issues/83489",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-12-15T19:21:01Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

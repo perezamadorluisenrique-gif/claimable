@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-14T15:42:21.542Z",
+ "visitedAt": "2026-12-16T06:35:36.802Z",
  "issues": [
   {
    "number": 7904,
@@ -243,8 +243,8 @@
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-14T13:18:16Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
+   "updatedAt": "2026-12-15T02:19:42Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -533,26 +533,6 @@
    ]
   },
   {
-   "number": 27823,
-   "title": "asn1_item_print_ctx treats (Z)LONG like a pointer rather than implicitly embedded",
-   "url": "https://github.com/openssl/openssl/issues/27823",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.5",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-04T17:32:17Z",
-   "checkedAt": "2026-12-04T19:08:37.156Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 27827,
    "title": "Support for RFC 8449 - Record Size Limit Extension for TLS",
    "url": "https://github.com/openssl/openssl/issues/27827",
@@ -586,22 +566,6 @@
     "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/openssl/openssl/pull/30498"
-   ]
-  },
-  {
-   "number": 28646,
-   "title": "Check that passing a NULL buffer to obtain the length in cipher related get_ctx_params functions correctly.",
-   "url": "https://github.com/openssl/openssl/issues/28646",
-   "labels": [
-    "help wanted",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-12-03T14:53:07Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
    ]
   },
   {
@@ -926,23 +890,6 @@
     "branch: 4.1"
    ],
    "updatedAt": "2026-12-03T14:28:04Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 31859,
-   "title": "Drop compat misspellings",
-   "url": "https://github.com/openssl/openssl/issues/31859",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: feature"
-   ],
-   "updatedAt": "2026-12-03T14:38:16Z",
    "checkedAt": "2026-12-03T18:14:24.608Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
@@ -1308,27 +1255,6 @@
    ]
   },
   {
-   "number": 33334,
-   "title": "pkcs7: eight pk7_lib.c functions dereference absent OPTIONAL content, crashing openssl smime -resign",
-   "url": "https://github.com/openssl/openssl/issues/33334",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.5",
-    "branch: 3.6",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-04T12:22:55Z",
-   "checkedAt": "2026-12-04T19:08:37.156Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 33348,
    "title": "dtls_multithread_test: test_dtls_listener_clear_replace_race fails intermittently in CI",
    "url": "https://github.com/openssl/openssl/issues/33348",
@@ -1586,6 +1512,26 @@
    ]
   },
   {
+   "number": 34065,
+   "title": "DTLS 1.2 reports SSL_ERROR_SYSCALL if HelloRequest precedes the peer's close_notify",
+   "url": "https://github.com/openssl/openssl/issues/34065",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-15T23:00:06Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 34071,
    "title": "`CMS_verify` accepts prohibited digest algorithms such as `SHA-1` and `SHA-256` with `Ed25519` signers",
    "url": "https://github.com/openssl/openssl/issues/34071",
@@ -1681,6 +1627,23 @@
    ]
   },
   {
+   "number": 34182,
+   "title": "Backport request: aa4802204 (empty-file pkeyutl sign/verify) missing from openssl-3.5",
+   "url": "https://github.com/openssl/openssl/issues/34182",
+   "labels": [
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5"
+   ],
+   "updatedAt": "2026-12-15T08:25:16Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 34188,
    "title": "3.5.10 regression on AIX: `-binitfini::OPENSSL_cleanup` in `module_ldflags` makes `legacy.so` unload call libcrypto's `OPENSSL_cleanup` (test_evp_kdf fails)",
    "url": "https://github.com/openssl/openssl/issues/34188",
@@ -1689,8 +1652,8 @@
     "triaged: bug",
     "branch: 3.5"
    ],
-   "updatedAt": "2026-12-14T10:09:04Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
+   "updatedAt": "2026-12-14T16:57:33Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -2072,8 +2035,8 @@
     "help wanted",
     "triaged: feature"
    ],
-   "updatedAt": "2026-12-14T15:05:40Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
+   "updatedAt": "2026-12-15T13:45:22Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -2137,8 +2100,8 @@
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-14T08:50:20Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
+   "updatedAt": "2026-12-14T19:00:49Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -2237,6 +2200,39 @@
    ],
    "updatedAt": "2026-12-14T11:29:31Z",
    "checkedAt": "2026-12-14T15:42:21.542Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34423,
+   "title": "Support kTLS with application-provided BIOs: make the kTLS BIO controls public",
+   "url": "https://github.com/openssl/openssl/issues/34423",
+   "labels": [
+    "help wanted",
+    "triaged: feature"
+   ],
+   "updatedAt": "2026-12-15T17:02:24Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34430,
+   "title": "Docs: for AES-GCM-SIV, EVP_*Final is not optional; skipping it releases unauthenticated plaintext",
+   "url": "https://github.com/openssl/openssl/issues/34430",
+   "labels": [
+    "help wanted",
+    "triaged: feature",
+    "triaged: documentation"
+   ],
+   "updatedAt": "2026-12-15T14:57:09Z",
+   "checkedAt": "2026-12-16T06:35:36.802Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
