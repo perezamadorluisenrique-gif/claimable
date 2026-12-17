@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 67610,
  "description": "The Prometheus monitoring system and time series database.",
- "visitedAt": "2026-12-10T19:44:53.681Z",
+ "visitedAt": "2026-12-17T22:49:58.603Z",
  "issues": [
   {
    "number": 667,
@@ -113,6 +113,25 @@
    "evidence": [
     "https://github.com/prometheus/prometheus/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/prometheus/prometheus/pull/20033"
+   ]
+  },
+  {
+   "number": 2615,
+   "title": "PromQL: Covariance and correlation functions",
+   "url": "https://github.com/prometheus/prometheus/issues/2615",
+   "labels": [
+    "help wanted",
+    "kind/enhancement",
+    "priority/Pmaybe",
+    "component/promql"
+   ],
+   "updatedAt": "2024-02-20T11:26:59Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
+   "verdict": "discard",
+   "reason": "PR #7263 by @fredwangwang is already open against this issue",
+   "evidence": [
+    "https://github.com/prometheus/prometheus/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/prometheus/prometheus/issues/7263"
    ]
   },
   {
@@ -246,8 +265,8 @@
     "component/promql",
     "priority/P3"
    ],
-   "updatedAt": "2026-04-10T10:45:23Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-15T11:33:48Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
    "verdict": "reservations",
    "reason": "PR #6612 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
    "evidence": [
@@ -308,8 +327,8 @@
     "not-as-easy-as-it-looks",
     "priority/P3"
    ],
-   "updatedAt": "2026-11-14T14:50:58Z",
-   "checkedAt": "2026-11-18T21:59:17.025Z",
+   "updatedAt": "2026-12-15T11:56:40Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
    "verdict": "discard",
    "reason": "PR #20453 by @goutham-m7 is already open against this issue",
    "evidence": [
@@ -327,8 +346,8 @@
     "priority/Pmaybe",
     "component/promtool"
    ],
-   "updatedAt": "2025-10-31T15:15:31Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-15T12:00:10Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
    "verdict": "discard",
    "reason": "already assigned to @Aurifi",
    "evidence": [
@@ -712,8 +731,8 @@
     "not-as-easy-as-it-looks",
     "component/wal"
    ],
-   "updatedAt": "2024-11-26T20:22:38Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-14T14:46:12Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://github.com/prometheus/prometheus/wiki/Label-Names-and-Descriptions) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
@@ -1013,13 +1032,13 @@
     "kind/enhancement",
     "component/remote storage"
    ],
-   "updatedAt": "2025-04-23T20:14:24Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-15T13:08:56Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
    "verdict": "discard",
-   "reason": "PR #15798 by @Vperiodt is already open against this issue",
+   "reason": "@HuzaifaAbdulRehman claimed it 2 days ago",
    "evidence": [
     "https://github.com/prometheus/prometheus/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/prometheus/prometheus/pull/15798"
+    "https://github.com/prometheus/prometheus/issues/12240#issuecomment-7736011007"
    ]
   },
   {
@@ -1631,13 +1650,13 @@
    "labels": [
     "help wanted"
    ],
-   "updatedAt": "2026-03-17T14:40:28Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-15T11:39:51Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
    "verdict": "discard",
-   "reason": "PR #16935 by @DrAuYueng is already open against this issue",
+   "reason": "already assigned to @DrAuYueng",
    "evidence": [
     "https://github.com/prometheus/prometheus/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/prometheus/prometheus/pull/16935"
+    "https://github.com/prometheus/prometheus/issues/15852"
    ]
   },
   {
@@ -1681,25 +1700,6 @@
     "https://github.com/prometheus/prometheus/blob/HEAD/README.md",
     "https://github.com/prometheus/prometheus/wiki/Label-Names-and-Descriptions",
     "https://github.com/prometheus/prometheus/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 15872,
-   "title": "tsdb benchmarks: create consistent way for periodic commits",
-   "url": "https://github.com/prometheus/prometheus/issues/15872",
-   "labels": [
-    "help wanted",
-    "priority/P3",
-    "benchmark",
-    "component/tsdb"
-   ],
-   "updatedAt": "2025-12-16T19:24:29Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "PR #17686 by @RaphSku is already open against this issue",
-   "evidence": [
-    "https://github.com/prometheus/prometheus/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/prometheus/prometheus/pull/17686"
    ]
   },
   {
@@ -2012,8 +2012,8 @@
     "component/documentation",
     "good first issue"
    ],
-   "updatedAt": "2026-12-10T19:29:02Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "updatedAt": "2026-12-11T04:53:51Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
    "verdict": "discard",
    "reason": "PR #20794 by @prascli is already open against this issue",
    "evidence": [

@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 96744,
  "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
- "visitedAt": "2026-12-10T19:44:53.681Z",
+ "visitedAt": "2026-12-17T22:49:58.603Z",
  "issues": [
   {
    "number": 2467,
@@ -204,14 +204,15 @@
     "windows",
     "cli"
    ],
-   "updatedAt": "2026-11-29T06:47:33Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #42527 by @MHAlikhani is already open against this issue",
+   "updatedAt": "2026-12-12T08:19:09Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
+   "verdict": "viable",
+   "reason": "no blockers found — but read the thread before you start",
    "evidence": [
-    "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/oven-sh/bun/pull/42527"
+    "https://github.com/oven-sh/bun/issues/8939",
+    "https://github.com/oven-sh/bun/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/oven-sh/bun/blob/HEAD/README.md"
    ]
   },
   {
@@ -382,12 +383,21 @@
     "enhancement",
     "good first issue"
    ],
-   "updatedAt": "2026-11-25T06:54:41Z",
-   "checkedAt": "2026-11-26T09:33:55.196Z",
+   "updatedAt": "2026-12-11T01:28:49Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
    "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "reason": "PR #13032 by @geminigeek is already open against this issue",
    "evidence": [
-    "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Aclosed"
+    "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/payloadcms/payload/pull/13032",
+    "https://github.com/oven-sh/bun/pull/48985",
+    "https://github.com/payloadcms/payload/pull/12622",
+    "https://github.com/app-vitals/shipwright/pull/3017",
+    "https://github.com/Rackbops/rackbops-discord-bot/pull/618",
+    "https://github.com/vouchington/vouchington/pull/4233",
+    "https://github.com/archil-data/archil-sdk/pull/127",
+    "https://github.com/laudebugs/buildanagent/pull/529",
+    "https://github.com/oven-sh/bun/pull/50428"
    ]
   },
   {

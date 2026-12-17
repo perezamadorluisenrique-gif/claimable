@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 91851,
  "description": "An extremely fast Python package and project manager, written in Rust.",
- "visitedAt": "2026-12-10T19:44:53.681Z",
+ "visitedAt": "2026-12-17T22:49:58.603Z",
  "issues": [
   {
    "number": 411,
@@ -168,15 +168,13 @@
     "help wanted",
     "compatibility"
    ],
-   "updatedAt": "2026-09-19T13:18:23Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://trio.readthedocs.io/\">Trio</a>'s) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-12T02:37:10Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
+   "verdict": "discard",
+   "reason": "PR #23726 by @Changsheng0727 is already open against this issue",
    "evidence": [
     "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/astral-sh/uv/issues/4130",
-    "https://github.com/astral-sh/uv/blob/HEAD/CONTRIBUTING.md",
-    "https://trio.readthedocs.io/\">Trio</a>'s"
+    "https://github.com/astral-sh/uv/pull/23726"
    ]
   },
   {
@@ -772,16 +770,13 @@
     "help wanted",
     "area:windows"
    ],
-   "updatedAt": "2026-07-24T07:59:50Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @HuzaifaAbdulRehman 112 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+1 more)",
+   "updatedAt": "2026-12-11T18:35:36Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
+   "verdict": "discard",
+   "reason": "PR #23826 by @Wilson1030 is already open against this issue",
    "evidence": [
     "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/astral-sh/uv/issues/12142#issuecomment-5048746066",
-    "https://github.com/astral-sh/uv/issues/12142",
-    "https://github.com/astral-sh/uv/blob/HEAD/CONTRIBUTING.md",
-    "https://trio.readthedocs.io/\">Trio</a>'s"
+    "https://github.com/astral-sh/uv/pull/23826"
    ]
   },
   {
@@ -1038,13 +1033,15 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-09-22T14:06:16Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #17633 by @denyszhak is already open against this issue",
+   "updatedAt": "2026-12-14T08:10:32Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://trio.readthedocs.io/\">Trio</a>'s) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
     "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/astral-sh/uv/pull/17633"
+    "https://github.com/astral-sh/uv/issues/17512",
+    "https://github.com/astral-sh/uv/blob/HEAD/CONTRIBUTING.md",
+    "https://trio.readthedocs.io/\">Trio</a>'s"
    ]
   }
  ]

@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 55071,
  "description": "Port of OpenAI's Whisper model in C/C++",
- "visitedAt": "2026-12-10T19:44:53.681Z",
+ "visitedAt": "2026-12-17T22:49:58.603Z",
  "issues": [
   {
    "number": 64,
@@ -237,16 +237,13 @@
     "enhancement",
     "good first issue"
    ],
-   "updatedAt": "2025-12-08T09:06:04Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/ggml-org/llama.cpp/wiki/Modules) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-12T07:07:48Z",
+   "checkedAt": "2026-12-17T22:49:58.603Z",
+   "verdict": "discard",
+   "reason": "@usama-codes claimed it 6 days ago",
    "evidence": [
     "https://github.com/ggml-org/whisper.cpp/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ggml-org/whisper.cpp/issues/427",
-    "https://github.com/ggml-org/whisper.cpp/blob/HEAD/README.md",
-    "https://github.com/ggml-org/llama.cpp/wiki/Modules",
-    "https://github.com/ggml-org/whisper.cpp/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/ggml-org/whisper.cpp/issues/427#issuecomment-7645700601"
    ]
   },
   {
