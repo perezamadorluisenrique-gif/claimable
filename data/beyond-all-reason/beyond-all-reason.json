@@ -4,7 +4,7 @@
  "language": "Lua",
  "stars": 4348,
  "description": "Main game repository for Beyond All Reason.",
- "visitedAt": "2026-12-14T15:42:21.542Z",
+ "visitedAt": "2026-12-17T18:28:08.204Z",
  "issues": [
   {
    "number": 323,
@@ -586,6 +586,27 @@
    "evidence": [
     "https://github.com/beyond-all-reason/Beyond-All-Reason/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/beyond-all-reason/Beyond-All-Reason/pull/10283"
+   ]
+  },
+  {
+   "number": 10465,
+   "title": "Game design - Hold Fire stops commands but keeps targeting",
+   "url": "https://github.com/beyond-all-reason/Beyond-All-Reason/issues/10465",
+   "labels": [
+    "Enhancement",
+    "Good First Issue",
+    "Approved"
+   ],
+   "updatedAt": "2026-12-15T15:21:39Z",
+   "checkedAt": "2026-12-17T18:28:08.204Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.google.com/document/d/1XdTLPgvAr7e1_PKf536Qomsa-3Mj67FVYRBBoK3oINg) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/beyond-all-reason/Beyond-All-Reason/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/beyond-all-reason/Beyond-All-Reason/issues/10465",
+    "https://github.com/beyond-all-reason/Beyond-All-Reason/blob/HEAD/AGENTS.md",
+    "https://docs.google.com/document/d/1XdTLPgvAr7e1_PKf536Qomsa-3Mj67FVYRBBoK3oINg",
+    "https://github.com/beyond-all-reason/Beyond-All-Reason/blob/HEAD/CONTRIBUTING.md"
    ]
   }
  ]
