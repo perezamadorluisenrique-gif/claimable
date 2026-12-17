@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-16T06:35:36.802Z",
+ "visitedAt": "2026-12-17T13:12:18.985Z",
  "issues": [
   {
    "number": 9769,
@@ -145,8 +145,8 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-11-30T16:18:30Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-16T12:43:14Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
    "verdict": "discard",
    "reason": "PR #55666 by @saisanthoshs2006-cmd is already open against this issue",
    "evidence": [
@@ -310,27 +310,6 @@
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/38370",
     "https://github.com/keycloak/keycloak/pull/52254"
-   ]
-  },
-  {
-   "number": 32979,
-   "title": "Use browser router instead of hash router for admin ui",
-   "url": "https://github.com/keycloak/keycloak/issues/32979",
-   "labels": [
-    "kind/enhancement",
-    "area/admin/ui",
-    "good first issue",
-    "help wanted",
-    "team/core-shared",
-    "priority/low"
-   ],
-   "updatedAt": "2026-07-25T11:30:29Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #51160 by @edewit is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/51160"
    ]
   },
   {
@@ -994,8 +973,8 @@
     "status/reopened",
     "status/expired-by-bot"
    ],
-   "updatedAt": "2026-12-15T12:19:25Z",
-   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "updatedAt": "2026-12-16T19:25:43Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
    "verdict": "discard",
    "reason": "PR #52392 by @rishabhsvats is already open against this issue",
    "evidence": [
@@ -1024,30 +1003,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55704"
-   ]
-  },
-  {
-   "number": 52795,
-   "title": "[CIMD] pkce-enforcer in the profile of a client-id-uri policy is never applied; codes are issued without PKCE",
-   "url": "https://github.com/keycloak/keycloak/issues/52795",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-27T09:39:31Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53929 by @oleksii-udovychenko is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53929",
-    "https://github.com/micor-cjj-spec/matrix-prp/pull/95",
-    "https://github.com/chief-builder/mcp-healthcare-reference/pull/22",
-    "https://github.com/micor-cjj-spec/matrix-prp/pull/111"
    ]
   },
   {
@@ -1281,17 +1236,16 @@
     "status/auto-expire",
     "status/auto-bump",
     "priority/normal",
-    "team/core-authn",
-    "backport/26.8"
+    "team/core-authn"
    ],
-   "updatedAt": "2026-11-11T12:41:54Z",
-   "checkedAt": "2026-11-15T02:43:03.155Z",
+   "updatedAt": "2026-12-16T14:29:16Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
    "verdict": "discard",
-   "reason": "PR #54828 by @Inf1mum is already open against this issue",
+   "reason": "PR #55039 by @amalsaidov is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54828",
-    "https://github.com/keycloak/keycloak/pull/55039"
+    "https://github.com/keycloak/keycloak/pull/55039",
+    "https://github.com/keycloak/keycloak/pull/54828"
    ]
   },
   {
@@ -1386,27 +1340,6 @@
    ]
   },
   {
-   "number": 54296,
-   "title": "Resource indicators: token introspection returns `active: false` for an RFC 8707 token when the introspecting client is the resource server registered with that `resource_url`",
-   "url": "https://github.com/keycloak/keycloak/issues/54296",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-26T14:14:00Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "PR #54313 by @choksi2212 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54313"
-   ]
-  },
-  {
    "number": 54323,
    "title": "[CIMD] a null client metadata document or a null redirect_uris entry fails with an NPE instead of invalid_request",
    "url": "https://github.com/keycloak/keycloak/issues/54323",
@@ -1426,27 +1359,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54358"
-   ]
-  },
-  {
-   "number": 54329,
-   "title": "FAPI 2.0 Message Signing: Duplicate `iss` claims in JARM responses cause OpenID Foundation conformance suite failures",
-   "url": "https://github.com/keycloak/keycloak/issues/54329",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-26T14:04:13Z",
-   "checkedAt": "2026-12-16T06:35:36.802Z",
-   "verdict": "discard",
-   "reason": "PR #53632 by @rstreich is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53632"
    ]
   },
   {
@@ -1961,8 +1873,8 @@
     "priority/normal",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-12-14T11:53:45Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
+   "updatedAt": "2026-12-16T14:50:13Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
    "verdict": "discard",
    "reason": "PR #56182 by @edewit is already open against this issue",
    "evidence": [
@@ -2097,15 +2009,15 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-16T00:35:00Z",
-   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "updatedAt": "2026-12-16T10:57:17Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
    "verdict": "discard",
    "reason": "PR #55591 by @sakshichitnis27 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55591",
-    "https://github.com/keycloak/keycloak/pull/56097",
-    "https://github.com/keycloak/keycloak/pull/56268"
+    "https://github.com/keycloak/keycloak/pull/56268",
+    "https://github.com/keycloak/keycloak/pull/56299"
    ]
   },
   {
@@ -2258,13 +2170,14 @@
     "priority/normal",
     "team/core-authn"
    ],
-   "updatedAt": "2026-12-08T15:25:12Z",
-   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "updatedAt": "2026-12-16T11:29:18Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
    "verdict": "discard",
    "reason": "PR #55800 by @flipcyde101 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55800"
+    "https://github.com/keycloak/keycloak/pull/55800",
+    "https://github.com/keycloak/keycloak/pull/56302"
    ]
   },
   {
@@ -2392,13 +2305,78 @@
     "priority/normal",
     "area/organizations"
    ],
-   "updatedAt": "2026-12-11T11:50:24Z",
-   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "updatedAt": "2026-12-17T10:11:13Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
    "verdict": "discard",
    "reason": "PR #56023 by @MitchellNeedham is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56023"
+   ]
+  },
+  {
+   "number": 56280,
+   "title": "Forced re-authentication is not passed to the identity provider when the user logs in through a broker",
+   "url": "https://github.com/keycloak/keycloak/issues/56280",
+   "labels": [
+    "kind/bug",
+    "help wanted",
+    "area/identity-brokering",
+    "team/core-iam",
+    "priority/low",
+    "status/auto-expire",
+    "status/auto-bump"
+   ],
+   "updatedAt": "2026-12-16T18:47:14Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
+   "verdict": "discard",
+   "reason": "PR #56325 by @yustyy is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56325"
+   ]
+  },
+  {
+   "number": 56326,
+   "title": "AuthZEN evaluation with a client scope policy fails with 500 (NullPointerException)",
+   "url": "https://github.com/keycloak/keycloak/issues/56326",
+   "labels": [
+    "area/authorization-services",
+    "kind/bug",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-17T09:08:11Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
+   "verdict": "discard",
+   "reason": "@KS-Khyati claimed it today",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/56326#issuecomment-7800944769"
+   ]
+  },
+  {
+   "number": 56364,
+   "title": "Re-inviting an address whose organization invitation expired emails a link to an invitation that is rolled back",
+   "url": "https://github.com/keycloak/keycloak/issues/56364",
+   "labels": [
+    "kind/bug",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "area/organizations"
+   ],
+   "updatedAt": "2026-12-17T11:31:35Z",
+   "checkedAt": "2026-12-17T13:12:18.985Z",
+   "verdict": "discard",
+   "reason": "PR #56368 by @wangentong50-cmyk is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56368"
    ]
   }
  ]
