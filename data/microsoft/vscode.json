@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 195263,
  "description": "Visual Studio Code",
- "visitedAt": "2026-12-10T04:12:04.472Z",
+ "visitedAt": "2026-12-17T05:56:38.234Z",
  "issues": [
   {
    "number": 164,
@@ -26,24 +26,6 @@
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/97347",
     "https://github.com/microsoft/vscode/issues/164"
-   ]
-  },
-  {
-   "number": 20330,
-   "title": "Git - Support GitHub 2FA",
-   "url": "https://github.com/microsoft/vscode/issues/20330",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "git"
-   ],
-   "updatedAt": "2026-07-17T17:48:16Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @lszomoru",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/20330"
    ]
   },
   {
@@ -84,60 +66,6 @@
     "https://github.com/microsoft/node-native-keymap/pull/19",
     "https://github.com/microsoft/vscode/pull/351016",
     "https://github.com/microsoft/vscode/issues/24043"
-   ]
-  },
-  {
-   "number": 38113,
-   "title": "SCM - Support keyboard shortcuts for inline change review commands",
-   "url": "https://github.com/microsoft/vscode/issues/38113",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "scm"
-   ],
-   "updatedAt": "2026-07-17T18:01:26Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @lszomoru",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/38113"
-   ]
-  },
-  {
-   "number": 41246,
-   "title": "Git - add of file with unicode name fails in Git panel",
-   "url": "https://github.com/microsoft/vscode/issues/41246",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git"
-   ],
-   "updatedAt": "2026-07-17T17:38:59Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #320985 by @vs-code-engineering[bot] is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/320985"
-   ]
-  },
-  {
-   "number": 41565,
-   "title": "Git - Detect git repositories under ignored paths",
-   "url": "https://github.com/microsoft/vscode/issues/41565",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git"
-   ],
-   "updatedAt": "2026-07-17T22:09:39Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #341361 by @Aric5301 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/341361"
    ]
   },
   {
@@ -218,24 +146,6 @@
    ]
   },
   {
-   "number": 62910,
-   "title": "emmet.includeLanguages for one to many mapping",
-   "url": "https://github.com/microsoft/vscode/issues/62910",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "emmet"
-   ],
-   "updatedAt": "2026-07-17T22:14:38Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #331033 by @Genius740Code is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/331033"
-   ]
-  },
-  {
    "number": 64530,
    "title": "Highlight file containing definition",
    "url": "https://github.com/microsoft/vscode/issues/64530",
@@ -270,6 +180,25 @@
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/71800"
+   ]
+  },
+  {
+   "number": 77138,
+   "title": "ability to get/set currently selected debug configuration",
+   "url": "https://github.com/microsoft/vscode/issues/77138",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "api",
+    "debug"
+   ],
+   "updatedAt": "2026-12-12T12:35:18Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #271799 by @adrianstephens is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/271799"
    ]
   },
   {
@@ -398,28 +327,6 @@
    ]
   },
   {
-   "number": 117180,
-   "title": "The initial position of the VSCode is shifted down when the native titlebar is on",
-   "url": "https://github.com/microsoft/vscode/issues/117180",
-   "labels": [
-    "bug",
-    "linux",
-    "good first issue",
-    "electron",
-    "titlebar",
-    "confirmed",
-    "upstream-issue-pending"
-   ],
-   "updatedAt": "2026-02-22T09:17:47Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #315493 by @harshagarwalnyu is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/315493"
-   ]
-  },
-  {
    "number": 120989,
    "title": "[folding] Decorate fold indicators with error color/iconography",
    "url": "https://github.com/microsoft/vscode/issues/120989",
@@ -475,26 +382,6 @@
     "https://github.com/microsoft/vscode/pull/219274",
     "https://github.com/microsoft/vscode/pull/308138",
     "https://github.com/microsoft/vscode/pull/349454"
-   ]
-  },
-  {
-   "number": 133566,
-   "title": "Git - Source Control Tab \"Discard Changes\" on a file called '*' discards all untracked changes",
-   "url": "https://github.com/microsoft/vscode/issues/133566",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git"
-   ],
-   "updatedAt": "2026-10-24T09:09:19Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #324378 by @laxmanacharya8 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/324378",
-    "https://github.com/microsoft/vscode/pull/346865",
-    "https://github.com/microsoft/vscode/pull/236849"
    ]
   },
   {
@@ -775,6 +662,25 @@
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode-css-languageservice/pull/545"
+   ]
+  },
+  {
+   "number": 168662,
+   "title": "Git - The `git submodule deinit` command is not reflected in the GUI",
+   "url": "https://github.com/microsoft/vscode/issues/168662",
+   "labels": [
+    "bug",
+    "help wanted",
+    "git",
+    "polish"
+   ],
+   "updatedAt": "2026-12-14T15:35:28Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #328184 by @vivekjm is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/328184"
    ]
   },
   {
@@ -1382,24 +1288,6 @@
    ]
   },
   {
-   "number": 239851,
-   "title": "Force Update Git internals when Refreshing Explorer",
-   "url": "https://github.com/microsoft/vscode/issues/239851",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git"
-   ],
-   "updatedAt": "2026-12-09T19:40:12Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
-   "verdict": "discard",
-   "reason": "already assigned to @lszomoru",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/239851"
-   ]
-  },
-  {
    "number": 240436,
    "title": "DocumentDropEditProvider does not work with notebooks",
    "url": "https://github.com/microsoft/vscode/issues/240436",
@@ -1415,6 +1303,25 @@
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/240436",
     "https://github.com/microsoft/vscode/issues/240436#issuecomment-6312507869"
+   ]
+  },
+  {
+   "number": 240657,
+   "title": "Git - Reveal in Explorer View not working for diff file view",
+   "url": "https://github.com/microsoft/vscode/issues/240657",
+   "labels": [
+    "bug",
+    "help wanted",
+    "git",
+    "team-low-hanging"
+   ],
+   "updatedAt": "2026-12-14T14:38:02Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #307590 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/307590"
    ]
   },
   {
@@ -1718,6 +1625,25 @@
    ]
   },
   {
+   "number": 260898,
+   "title": "`Keybinding` for `Git: Open Containing Folder` doesn't work",
+   "url": "https://github.com/microsoft/vscode/issues/260898",
+   "labels": [
+    "bug",
+    "help wanted",
+    "git",
+    "team-low-hanging"
+   ],
+   "updatedAt": "2026-12-14T18:42:38Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #297211 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/297211"
+   ]
+  },
+  {
    "number": 262880,
    "title": "SCM Graph - follow Git Worktree selection",
    "url": "https://github.com/microsoft/vscode/issues/262880",
@@ -1734,6 +1660,44 @@
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/351078",
     "https://github.com/pony-factor/sweetiebot-SCM/pull/679"
+   ]
+  },
+  {
+   "number": 264338,
+   "title": "Can't unstage changes of edited file in new git repository",
+   "url": "https://github.com/microsoft/vscode/issues/264338",
+   "labels": [
+    "bug",
+    "help wanted",
+    "git"
+   ],
+   "updatedAt": "2026-12-14T15:42:56Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #304783 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/304783",
+    "https://github.com/microsoft/vscode/pull/342315",
+    "https://github.com/microsoft/vscode/pull/345358"
+   ]
+  },
+  {
+   "number": 264340,
+   "title": "git diff  view not updated after unstaging changes of new  file",
+   "url": "https://github.com/microsoft/vscode/issues/264340",
+   "labels": [
+    "bug",
+    "help wanted",
+    "git"
+   ],
+   "updatedAt": "2026-12-14T15:43:06Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #292153 by @Pengkun-ZHU is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/292153"
    ]
   },
   {
@@ -1888,6 +1852,24 @@
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/301018"
+   ]
+  },
+  {
+   "number": 275598,
+   "title": "Shell Integration unwanted characters in files",
+   "url": "https://github.com/microsoft/vscode/issues/275598",
+   "labels": [
+    "help wanted",
+    "under-discussion",
+    "terminal-shell-bash"
+   ],
+   "updatedAt": "2026-12-11T16:31:23Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #307552 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/307552"
    ]
   },
   {

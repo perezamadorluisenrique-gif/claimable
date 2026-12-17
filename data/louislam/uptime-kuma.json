@@ -4,7 +4,7 @@
  "language": "JavaScript",
  "stars": 93456,
  "description": "A fancy self-hosted monitoring tool",
- "visitedAt": "2026-12-10T04:12:04.472Z",
+ "visitedAt": "2026-12-17T05:56:38.234Z",
  "issues": [
   {
    "number": 177,
@@ -178,8 +178,8 @@
     "A:notifications",
     "type:enhance-existing"
    ],
-   "updatedAt": "2026-11-27T09:12:55Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-10T21:39:25Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
    "reason": "PR #7561 by @Julian-Enable is already open against this issue",
    "evidence": [
@@ -324,23 +324,6 @@
    "evidence": [
     "https://github.com/louislam/uptime-kuma/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/louislam/uptime-kuma/pull/7907"
-   ]
-  },
-  {
-   "number": 5357,
-   "title": "Receiving a trace error: `insert into 'stat_hourly' - Duplicate entry '43-1731949200' for key 'stat_hourly_monitor_id_timestamp_unique'`",
-   "url": "https://github.com/louislam/uptime-kuma/issues/5357",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-12-01T05:38:33Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
-   "verdict": "discard",
-   "reason": "already assigned to @louislam",
-   "evidence": [
-    "https://github.com/louislam/uptime-kuma/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/louislam/uptime-kuma/issues/5357"
    ]
   },
   {

@@ -4,7 +4,7 @@
  "language": "JavaScript",
  "stars": 52411,
  "description": "Prettier is an opinionated code formatter.",
- "visitedAt": "2026-12-14T00:58:48.370Z",
+ "visitedAt": "2026-12-17T05:56:38.234Z",
  "issues": [
   {
    "number": 265,
@@ -727,14 +727,13 @@
     "help wanted",
     "lang:javascript"
    ],
-   "updatedAt": "2026-07-21T09:20:12Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-17T02:54:43Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
    "reason": "PR #19857 by @juapperez is already open against this issue",
    "evidence": [
     "https://github.com/prettier/prettier/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/prettier/prettier/pull/19857",
-    "https://github.com/prettier/prettier/pull/20413"
+    "https://github.com/prettier/prettier/pull/19857"
    ]
   },
   {
@@ -803,13 +802,14 @@
     "lang:javascript",
     "area:idempotency"
    ],
-   "updatedAt": "2026-11-16T00:51:06Z",
-   "checkedAt": "2026-11-16T11:27:18.358Z",
+   "updatedAt": "2026-12-16T20:32:32Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
    "reason": "PR #20320 by @smg99 is already open against this issue",
    "evidence": [
     "https://github.com/prettier/prettier/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/prettier/prettier/pull/20320"
+    "https://github.com/prettier/prettier/pull/20320",
+    "https://github.com/prettier/prettier/pull/20697"
    ]
   },
   {
@@ -820,13 +820,15 @@
     "help wanted",
     "lang:markdown"
    ],
-   "updatedAt": "2026-12-03T08:10:16Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "PR #20609 by @yuyongyan29-dev is already open against this issue",
+   "updatedAt": "2026-12-17T03:10:17Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/prettier/prettier/wiki/Issue-Labels) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
     "https://github.com/prettier/prettier/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/prettier/prettier/pull/20609"
+    "https://github.com/prettier/prettier/issues/20608",
+    "https://github.com/prettier/prettier/wiki/Issue-Labels",
+    "https://github.com/prettier/prettier/blob/HEAD/CONTRIBUTING.md"
    ]
   }
  ]

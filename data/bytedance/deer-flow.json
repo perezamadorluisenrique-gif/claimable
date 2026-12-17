@@ -4,7 +4,7 @@
  "language": "Python",
  "stars": 85219,
  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of ta",
- "visitedAt": "2026-12-10T04:12:04.472Z",
+ "visitedAt": "2026-12-17T05:56:38.234Z",
  "issues": [
   {
    "number": 1180,
@@ -88,10 +88,11 @@
    "url": "https://github.com/bytedance/deer-flow/issues/2318",
    "labels": [
     "enhancement",
-    "help wanted"
+    "help wanted",
+    "stale"
    ],
-   "updatedAt": "2026-04-30T06:33:13Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-17T03:20:44Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
    "reason": "already assigned to @foreleven, @hetaoBackend",
    "evidence": [
@@ -105,10 +106,11 @@
    "url": "https://github.com/bytedance/deer-flow/issues/2634",
    "labels": [
     "help wanted",
-    "RFC"
+    "RFC",
+    "stale"
    ],
-   "updatedAt": "2026-09-23T02:47:38Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-15T03:28:58Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
    "reason": "already assigned to @ShenAC-SAC",
    "evidence": [
@@ -130,14 +132,15 @@
     "help wanted",
     "RFC"
    ],
-   "updatedAt": "2026-09-28T05:39:46Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-12T11:21:51Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
    "reason": "PR #2848 by @MazBenOscar is already open against this issue",
    "evidence": [
     "https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/bytedance/deer-flow/pull/2848",
     "https://github.com/bytedance/deer-flow/pull/2997",
+    "https://github.com/bytedance/deer-flow/pull/9289",
     "https://github.com/guybass/agent-eval-flow/pull/3"
    ]
   },

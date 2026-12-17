@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-12-14T00:58:48.370Z",
+ "visitedAt": "2026-12-17T05:56:38.234Z",
  "issues": [
   {
    "number": 722,
@@ -995,10 +995,11 @@
     "feature: dav",
     "feature: trashbin",
     "25-feedback",
-    "hotspot: filenames"
+    "hotspot: filenames",
+    "hotspot: data integrity"
    ],
-   "updatedAt": "2026-12-06T02:34:46Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "updatedAt": "2026-12-15T14:21:10Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
    "evidence": [
@@ -1103,10 +1104,11 @@
     "1. to develop",
     "technical debt",
     "feature: profile",
-    "25-feedback"
+    "25-feedback",
+    "feature: database"
    ],
-   "updatedAt": "2026-12-06T02:39:02Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "updatedAt": "2026-12-16T16:29:20Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
    "evidence": [
@@ -1919,46 +1921,47 @@
    ]
   },
   {
-   "number": 41178,
-   "title": "[Bug]: Can't create tag with some Thai characters from Files and Recognize ",
-   "url": "https://github.com/nextcloud/server/issues/41178",
+   "number": 43276,
+   "title": "[Bug]: NC28: \"SSL CA bundle not found\" in the logs, calendar subscriptions not updated",
+   "url": "https://github.com/nextcloud/server/issues/43276",
    "labels": [
     "bug",
     "good first issue",
     "1. to develop",
-    "feature: tags",
-    "feature: language/translations (l10n/i18n)",
-    "27-feedback"
+    "feature: object storage",
+    "feature: caldav",
+    "28-feedback"
    ],
-   "updatedAt": "2026-12-03T13:41:54Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "updatedAt": "2026-12-15T08:27:36Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/41178",
+    "https://github.com/nextcloud/server/issues/43276",
     "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
     "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
   {
-   "number": 46878,
-   "title": "[dashboard] Greetings and avatar initials should respect consciously chosen display names",
-   "url": "https://github.com/nextcloud/server/issues/46878",
+   "number": 43632,
+   "title": "[Bug]: Button to reset password not phrased well",
+   "url": "https://github.com/nextcloud/server/issues/43632",
    "labels": [
-    "enhancement",
+    "bug",
+    "design",
     "good first issue",
-    "0. Needs triage",
-    "feature: dashboard"
+    "1. to develop",
+    "feature: authentication",
+    "28-feedback"
    ],
-   "updatedAt": "2026-12-07T14:52:58Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-16T12:40:35Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
-   "reason": "PR #66517 by @kristian-zendato is already open against this issue",
+   "reason": "PR #68367 by @Curro123 is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/66517",
-    "https://github.com/nextcloud/server/pull/66796"
+    "https://github.com/nextcloud/server/issues/68367"
    ]
   },
   {
@@ -2025,6 +2028,29 @@
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/issues/56041"
+   ]
+  },
+  {
+   "number": 57447,
+   "title": "[Bug]: Trashbin filename collision - data loss",
+   "url": "https://github.com/nextcloud/server/issues/57447",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: trashbin",
+    "hotspot: filenames",
+    "31-feedback",
+    "hotspot: data integrity"
+   ],
+   "updatedAt": "2026-12-15T23:42:24Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #68300 by @joshtrichards is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/68300",
+    "https://github.com/nextcloud/server/pull/68297"
    ]
   },
   {
@@ -2106,15 +2132,13 @@
     "33-feedback",
     "team: Files"
    ],
-   "updatedAt": "2026-12-06T22:03:50Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-17T00:22:33Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #67993 by @rohitkumar329 is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/61364",
-    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+    "https://github.com/nextcloud/server/pull/67993"
    ]
   },
   {
@@ -2251,8 +2275,8 @@
     "35-feedback",
     "team: Files"
    ],
-   "updatedAt": "2026-12-03T14:21:46Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "updatedAt": "2026-12-15T17:35:56Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
    "reason": "PR #67627 by @321215665 is already open against this issue",
    "evidence": [
@@ -2318,24 +2342,6 @@
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/issues/67406#issuecomment-7562054750"
-   ]
-  },
-  {
-   "number": 67470,
-   "title": "The UI offers Teams when the Teams app is disabled: a \"Filter by team\" button in the contacts menu and \"Type names or teams\" in the sharing input",
-   "url": "https://github.com/nextcloud/server/issues/67470",
-   "labels": [
-    "good first issue",
-    "1. to develop",
-    "35-feedback"
-   ],
-   "updatedAt": "2026-12-12T06:55:30Z",
-   "checkedAt": "2026-12-14T00:58:48.370Z",
-   "verdict": "discard",
-   "reason": "PR #68177 by @joaopedroplinta is already open against this issue",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/68177"
    ]
   },
   {

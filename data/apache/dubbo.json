@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 41578,
  "description": "The java implementation of Apache Dubbo. An RPC and microservice framework.",
- "visitedAt": "2026-12-10T04:12:04.472Z",
+ "visitedAt": "2026-12-17T05:56:38.234Z",
  "issues": [
   {
    "number": 1923,
@@ -60,6 +60,24 @@
     "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/apache/dubbo/issues/11157#issuecomment-1408265919",
     "https://github.com/apache/dubbo/issues/11157",
+    "https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide",
+    "https://github.com/apache/dubbo/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 11789,
+   "title": "Dubbo3.2.0-beta.5 proxyless mesh模式测试流量路由未成功",
+   "url": "https://github.com/apache/dubbo/issues/11789",
+   "labels": [
+    "help wanted"
+   ],
+   "updatedAt": "2024-04-22T09:18:58Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/apache/dubbo/issues/11789",
     "https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide",
     "https://github.com/apache/dubbo/blob/HEAD/CONTRIBUTING.md"
    ]
@@ -171,8 +189,8 @@
     "good first issue",
     "component/sdk"
    ],
-   "updatedAt": "2026-09-11T10:35:55Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
+   "updatedAt": "2026-12-12T09:36:49Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
    "reason": "PR #16405 by @xiincs is already open against this issue",
    "evidence": [
@@ -1365,15 +1383,13 @@
    "labels": [
     "help wanted"
    ],
-   "updatedAt": "2025-12-05T08:04:56Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "reservations",
-   "reason": "open 12 months with no human comment, in a repo pushed to 2 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
+   "updatedAt": "2026-12-15T08:54:03Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "verdict": "discard",
+   "reason": "PR #16728 by @subingbo is already open against this issue",
    "evidence": [
     "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/apache/dubbo/issues/15803",
-    "https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide",
-    "https://github.com/apache/dubbo/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/apache/dubbo/pull/16728"
    ]
   },
   {
@@ -1842,23 +1858,6 @@
    "evidence": [
     "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/apache/dubbo/pull/16398"
-   ]
-  },
-  {
-   "number": 16403,
-   "title": "[Bug] Triple REST does not clean up HttpPostRequestDecoder after a form request completes",
-   "url": "https://github.com/apache/dubbo/issues/16403",
-   "labels": [
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-13T13:42:31Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #16411 by @014-code is already open against this issue",
-   "evidence": [
-    "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/apache/dubbo/pull/16411",
-    "https://github.com/apache/dubbo/pull/16504"
    ]
   },
   {

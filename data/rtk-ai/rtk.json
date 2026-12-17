@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 86093,
  "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
- "visitedAt": "2026-12-14T00:58:48.370Z",
+ "visitedAt": "2026-12-17T05:56:38.234Z",
  "issues": [
   {
    "number": 294,
@@ -511,14 +511,12 @@
     "priority:low",
     "area:cli"
    ],
-   "updatedAt": "2026-10-31T23:01:51Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-12-14T06:31:37Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
-   "reason": "PR #3827 by @Micaso is already open against this issue",
+   "reason": "PR #4494 by @gnzsnz is already open against this issue",
    "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/3827",
     "https://github.com/rtk-ai/rtk/pull/4494"
    ]
   },
@@ -1722,8 +1720,8 @@
     "area:cli",
     "priority:medium"
    ],
-   "updatedAt": "2026-09-14T13:34:33Z",
-   "checkedAt": "2026-11-21T02:20:11.484Z",
+   "updatedAt": "2026-12-14T23:16:36Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
    "reason": "PR #4057 by @obrienciaran is already open against this issue",
    "evidence": [
@@ -1831,14 +1829,13 @@
     "area:cli",
     "priority:medium"
    ],
-   "updatedAt": "2026-11-11T02:47:18Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-12-14T23:16:37Z",
+   "checkedAt": "2026-12-17T05:56:38.234Z",
    "verdict": "discard",
-   "reason": "PR #4190 by @lingeswaranmca is already open against this issue",
+   "reason": "PR #5498 by @reinanbr is already open against this issue",
    "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/issues/4190"
+    "https://github.com/rtk-ai/rtk/pull/5498"
    ]
   },
   {
