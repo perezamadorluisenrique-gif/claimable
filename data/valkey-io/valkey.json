@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 27674,
  "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
- "visitedAt": "2026-12-11T10:17:44.704Z",
+ "visitedAt": "2026-12-18T16:16:48.890Z",
  "issues": [
   {
    "number": 15,
@@ -196,16 +196,13 @@
     "help wanted",
     "major-decision-pending"
    ],
-   "updatedAt": "2026-11-28T20:14:49Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-14T19:00:33Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "discard",
+   "reason": "PR #5975 by @dmitrypol is already open against this issue",
    "evidence": [
     "https://github.com/valkey-io/valkey/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/valkey-io/valkey/issues/3066",
-    "https://github.com/valkey-io/valkey/blob/HEAD/README.md",
-    "https://docs.github.com/en/github/getting-started-with-github/fork-a-repo",
-    "https://github.com/valkey-io/valkey/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/valkey-io/valkey/pull/5975"
    ]
   },
   {
@@ -235,12 +232,13 @@
     "help wanted",
     "documentation"
    ],
-   "updatedAt": "2026-12-10T02:54:58Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "updatedAt": "2026-12-14T03:02:57Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "reservations",
-   "reason": "open 33 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
+   "reason": "PR #5987 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
    "evidence": [
     "https://github.com/valkey-io/valkey/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/valkey-io/valkey/pull/5987",
     "https://github.com/valkey-io/valkey/issues/5910",
     "https://github.com/valkey-io/valkey/blob/HEAD/README.md",
     "https://docs.github.com/en/github/getting-started-with-github/fork-a-repo",

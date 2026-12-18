@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 140823,
  "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
- "visitedAt": "2026-12-11T10:17:44.704Z",
+ "visitedAt": "2026-12-18T16:16:48.890Z",
  "issues": [
   {
    "number": 97,
@@ -830,48 +830,6 @@
    ]
   },
   {
-   "number": 15032,
-   "title": "Macros/Snippets in PowerToys Run (with ability to execute)",
-   "url": "https://github.com/microsoft/PowerToys/issues/15032",
-   "labels": [
-    "Idea-Enhancement",
-    "Help Wanted",
-    "Product-PowerToys Run"
-   ],
-   "updatedAt": "2024-10-13T12:38:47Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
-   "verdict": "reservations",
-   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/15032",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
-   "number": 15318,
-   "title": "[PowerToys Run] Support windows app synonyms",
-   "url": "https://github.com/microsoft/PowerToys/issues/15318",
-   "labels": [
-    "Idea-Enhancement",
-    "Help Wanted",
-    "Product-PowerToys Run"
-   ],
-   "updatedAt": "2024-10-13T12:38:51Z",
-   "checkedAt": "2026-11-27T02:52:56.544Z",
-   "verdict": "reservations",
-   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/15318",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
    "number": 16531,
    "title": "[Mouse Utilities] Crosshairs: Don't end lines on monitor",
    "url": "https://github.com/microsoft/PowerToys/issues/16531",
@@ -1062,27 +1020,6 @@
    ]
   },
   {
-   "number": 20065,
-   "title": "[Power Rename] use check boxes",
-   "url": "https://github.com/microsoft/PowerToys/issues/20065",
-   "labels": [
-    "Idea-Enhancement",
-    "Help Wanted",
-    "Product-PowerRename",
-    "Area-User Interface",
-    "Cost-Small",
-    "Needs-Team-Response"
-   ],
-   "updatedAt": "2024-10-13T12:15:24Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
-   "verdict": "discard",
-   "reason": "PR #23202 by @DodoOcean is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/23202"
-   ]
-  },
-  {
    "number": 20339,
    "title": "Quick Accent Other Currency Keys",
    "url": "https://github.com/microsoft/PowerToys/issues/20339",
@@ -1141,26 +1078,6 @@
     "https://github.com/microsoft/PowerToys/issues/21671",
     "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
-   ]
-  },
-  {
-   "number": 21807,
-   "title": "[File Locksmith] Request confirmation on closing processes",
-   "url": "https://github.com/microsoft/PowerToys/issues/21807",
-   "labels": [
-    "Idea-Enhancement",
-    "Help Wanted",
-    "Status-In progress",
-    "Area-User Interface",
-    "Product-File Locksmith"
-   ],
-   "updatedAt": "2026-12-07T21:16:39Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
-   "verdict": "discard",
-   "reason": "PR #52146 by @Dubey404aasutosh is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/pull/52146"
    ]
   },
   {
@@ -1228,6 +1145,91 @@
    ]
   },
   {
+   "number": 25049,
+   "title": "[PT Run] Indexer plugin: Add localization of path and file name",
+   "url": "https://github.com/microsoft/PowerToys/issues/25049",
+   "labels": [
+    "Idea-Enhancement",
+    "Help Wanted",
+    "Product-PowerToys Run",
+    "Area-Localization",
+    "Run-Plugin",
+    "Run-Results (Indexer)"
+   ],
+   "updatedAt": "2026-12-13T23:11:38Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "reservations",
+   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/25049",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
+   "number": 25552,
+   "title": "Multiple Commands on the Same Keys and Values Should be Shown in Top-right Pane",
+   "url": "https://github.com/microsoft/PowerToys/issues/25552",
+   "labels": [
+    "Idea-Enhancement",
+    "Help Wanted",
+    "Product-Registry Preview"
+   ],
+   "updatedAt": "2026-12-13T23:11:48Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "reservations",
+   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/25552",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
+   "number": 26167,
+   "title": "Peek should have the option to close itself when releasing the shortcut keys",
+   "url": "https://github.com/microsoft/PowerToys/issues/26167",
+   "labels": [
+    "Idea-Enhancement",
+    "Help Wanted",
+    "Product-Peek"
+   ],
+   "updatedAt": "2026-12-13T02:16:56Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "reservations",
+   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/26167",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
+   "number": 26605,
+   "title": "Color Picker activation behavior: Quickly select color code format without launching Editor",
+   "url": "https://github.com/microsoft/PowerToys/issues/26605",
+   "labels": [
+    "Idea-Enhancement",
+    "Help Wanted",
+    "Product-Color Picker",
+    "Needs-Team-Response"
+   ],
+   "updatedAt": "2026-12-13T23:10:46Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "discard",
+   "reason": "PR #10555 by @firereverie is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/10555"
+   ]
+  },
+  {
    "number": 26801,
    "title": "Please add Ukrainian symbolls to Quick Accent",
    "url": "https://github.com/microsoft/PowerToys/issues/26801",
@@ -1268,6 +1270,24 @@
     "https://github.com/microsoft/PowerToys/issues/28681",
     "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
+   ]
+  },
+  {
+   "number": 29295,
+   "title": "[FR]: PowerToys Run: Hide blue background behind UWP apps",
+   "url": "https://github.com/microsoft/PowerToys/issues/29295",
+   "labels": [
+    "Help Wanted",
+    "Product-PowerToys Run",
+    "Run-Results (Programs)"
+   ],
+   "updatedAt": "2026-12-15T03:54:19Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "discard",
+   "reason": "@RealThanhNguyxn claimed it 4 days ago",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/29295#issuecomment-7722803230"
    ]
   },
   {
@@ -1548,6 +1568,27 @@
    ]
   },
   {
+   "number": 34145,
+   "title": "Powertoys run calculator weird behavior with space-separated thousands",
+   "url": "https://github.com/microsoft/PowerToys/issues/34145",
+   "labels": [
+    "Issue-Bug",
+    "Idea-Enhancement",
+    "Help Wanted",
+    "Product-PowerToys Run",
+    "Cost-Small",
+    "Run-Plugin"
+   ],
+   "updatedAt": "2026-12-12T17:04:38Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "discard",
+   "reason": "@RealThanhNguyxn claimed it 7 days ago",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/34145#issuecomment-7642971607"
+   ]
+  },
+  {
    "number": 35621,
    "title": "Left hand nav - phase two for better discovery",
    "url": "https://github.com/microsoft/PowerToys/issues/35621",
@@ -1564,28 +1605,6 @@
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/PowerToys/pull/35559",
     "https://github.com/microsoft/PowerToys/issues/35621",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
-   "number": 35627,
-   "title": "[pt run] Add what program was run to logger for audit.  ",
-   "url": "https://github.com/microsoft/PowerToys/issues/35627",
-   "labels": [
-    "Help Wanted",
-    "Product-PowerToys Run",
-    "Cost-Small",
-    "Run-Plugin"
-   ],
-   "updatedAt": "2024-10-29T00:56:18Z",
-   "checkedAt": "2026-11-27T02:52:56.544Z",
-   "verdict": "reservations",
-   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/35627",
     "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
     "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
@@ -1803,22 +1822,20 @@
   },
   {
    "number": 39847,
-   "title": "“文本提取器”顶部的悬浮窗口需要能够拖动",
+   "title": "[Text Extractor] Make the top floating toolbar window draggable",
    "url": "https://github.com/microsoft/PowerToys/issues/39847",
    "labels": [
     "Idea-Enhancement",
     "Help Wanted",
     "Product-Text Extractor"
    ],
-   "updatedAt": "2025-06-07T01:28:24Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
-   "verdict": "reservations",
-   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "updatedAt": "2026-12-17T13:50:44Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "discard",
+   "reason": "PR #28769 by @crutkas is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/39847",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
+    "https://github.com/microsoft/PowerToys/issues/28769"
    ]
   },
   {
@@ -1832,15 +1849,16 @@
     "CmdPal-Inbox Extensions",
     "CmdPal - Web Search"
    ],
-   "updatedAt": "2026-02-06T22:03:11Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
+   "updatedAt": "2026-12-13T09:03:30Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "reservations",
    "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/PowerToys/issues/39866",
     "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
+    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1934,8 +1952,8 @@
     "CmdPal-Inbox Extensions",
     "CmdPal - All Apps"
    ],
-   "updatedAt": "2026-10-06T06:55:49Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
+   "updatedAt": "2026-12-13T13:31:33Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "discard",
    "reason": "already assigned to @jiripolasek",
    "evidence": [
@@ -1946,7 +1964,7 @@
   },
   {
    "number": 41529,
-   "title": "Power Toys Run and Command Palette is not working",
+   "title": "[Command Palette] Web search (\"??\") opens a blank browser tab instead of searching the query",
    "url": "https://github.com/microsoft/PowerToys/issues/41529",
    "labels": [
     "Issue-Bug",
@@ -1955,15 +1973,13 @@
     "CmdPal-Inbox Extensions",
     "CmdPal - Web Search"
    ],
-   "updatedAt": "2026-01-25T17:54:10Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
-   "verdict": "reservations",
-   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "updatedAt": "2026-12-16T03:31:50Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "discard",
+   "reason": "PR #28769 by @crutkas is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/41529",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
+    "https://github.com/microsoft/PowerToys/issues/28769"
    ]
   },
   {
@@ -2064,27 +2080,6 @@
     "https://github.com/microsoft/PowerToys/issues/47009",
     "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
-   ]
-  },
-  {
-   "number": 49435,
-   "title": "Text colour does not update when changing system theme in Extension Settings",
-   "url": "https://github.com/microsoft/PowerToys/issues/49435",
-   "labels": [
-    "Issue-Bug",
-    "Help Wanted",
-    "Needs-Author-Feedback",
-    "Resolution-External",
-    "Product-Command Palette"
-   ],
-   "updatedAt": "2026-12-07T20:41:23Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
-   "verdict": "discard",
-   "reason": "PR #49817 by @0utsights is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/pull/49817",
-    "https://github.com/CodeToTheCore/PowerToys-assessment-L3/pull/1"
    ]
   }
  ]

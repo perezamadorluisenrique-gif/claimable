@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-17T13:12:18.985Z",
+ "visitedAt": "2026-12-18T16:16:48.890Z",
  "issues": [
   {
    "number": 9769,
@@ -611,13 +611,13 @@
     "team/production-readiness",
     "action/priority-low"
    ],
-   "updatedAt": "2026-10-27T20:42:47Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
+   "updatedAt": "2026-12-17T15:35:17Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "discard",
-   "reason": "@buketcoban claimed it 16 days ago",
+   "reason": "PR #56404 by @buketcoban is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/43722#issuecomment-6412595691"
+    "https://github.com/keycloak/keycloak/pull/56404"
    ]
   },
   {
@@ -679,12 +679,13 @@
     "team/core-clients",
     "team/security"
    ],
-   "updatedAt": "2026-11-08T04:03:51Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
+   "updatedAt": "2026-12-18T14:03:33Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "discard",
-   "reason": "@mjatin2007 claimed it 3 days ago",
+   "reason": "@mieayam9 claimed it today",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/45310#issuecomment-7842654276",
     "https://github.com/keycloak/keycloak/issues/45310#issuecomment-6717021733"
    ]
   },
@@ -1998,29 +1999,6 @@
    ]
   },
   {
-   "number": 55472,
-   "title": "UMA ticket grant: `invalid_resource` depends on the order of requested permissions",
-   "url": "https://github.com/keycloak/keycloak/issues/55472",
-   "labels": [
-    "area/authorization-services",
-    "kind/bug",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-12-16T10:57:17Z",
-   "checkedAt": "2026-12-17T13:12:18.985Z",
-   "verdict": "discard",
-   "reason": "PR #55591 by @sakshichitnis27 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55591",
-    "https://github.com/keycloak/keycloak/pull/56268",
-    "https://github.com/keycloak/keycloak/pull/56299"
-   ]
-  },
-  {
    "number": 55489,
    "title": "PSA / Hardening: SAML IdP brokers with signature validation disabled accept forged assertions. Please audit your config",
    "url": "https://github.com/keycloak/keycloak/issues/55489",
@@ -2033,8 +2011,8 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-07T18:51:12Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-18T07:32:59Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "discard",
    "reason": "PR #55710 by @ssilvert is already open against this issue",
    "evidence": [
@@ -2194,13 +2172,14 @@
     "status/auto-bump",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-12-09T10:57:49Z",
-   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "updatedAt": "2026-12-18T10:21:36Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "discard",
-   "reason": "@sksaddam007 claimed it today",
+   "reason": "@sksaddam007 claimed it 9 days ago",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/55814#issuecomment-7548753915"
+    "https://github.com/keycloak/keycloak/issues/55814#issuecomment-7548753915",
+    "https://github.com/keycloak/keycloak/issues/55814#issuecomment-7837530654"
    ]
   },
   {
@@ -2377,6 +2356,29 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56368"
+   ]
+  },
+  {
+   "number": 56408,
+   "title": "LDAP user listing fails when encountering import errors or duplicate attributes",
+   "url": "https://github.com/keycloak/keycloak/issues/56408",
+   "labels": [
+    "kind/bug",
+    "area/ldap",
+    "help wanted",
+    "team/cloud-native",
+    "team/core-iam",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-18T13:20:31Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "verdict": "discard",
+   "reason": "PR #56409 by @shawkins is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56409"
    ]
   }
  ]

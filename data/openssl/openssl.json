@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-17T13:12:18.985Z",
+ "visitedAt": "2026-12-18T16:16:48.890Z",
  "issues": [
   {
    "number": 2162,
@@ -353,6 +353,23 @@
    ],
    "updatedAt": "2026-12-11T11:35:16Z",
    "checkedAt": "2026-12-12T04:14:41.336Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 26283,
+   "title": "TRACE feature records key material",
+   "url": "https://github.com/openssl/openssl/issues/26283",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug"
+   ],
+   "updatedAt": "2026-12-18T08:55:07Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -993,8 +1010,8 @@
     "help wanted",
     "triaged: feature"
    ],
-   "updatedAt": "2026-12-11T11:58:21Z",
-   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "updatedAt": "2026-12-18T09:26:42Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1616,46 +1633,6 @@
    ]
   },
   {
-   "number": 34209,
-   "title": "`PEM_read_bio_PrivateKey()` fails when an unrelated error is already queued and the key is not the first PEM block",
-   "url": "https://github.com/openssl/openssl/issues/34209",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.5",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-07T14:28:18Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34210,
-   "title": "x86-64 Keccak assembly leaves its stack scratch uncleared; ML-KEM leaves secret-derived Keccak states on the stack",
-   "url": "https://github.com/openssl/openssl/issues/34210",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.5",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-07T14:10:07Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 34230,
    "title": "demo sslecho does connect in the wild when using localhost",
    "url": "https://github.com/openssl/openssl/issues/34230",
@@ -2210,8 +2187,8 @@
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-16T08:54:58Z",
-   "checkedAt": "2026-12-17T13:12:18.985Z",
+   "updatedAt": "2026-12-17T17:26:27Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -2244,6 +2221,26 @@
    ],
    "updatedAt": "2026-12-16T09:15:20Z",
    "checkedAt": "2026-12-17T13:12:18.985Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34515,
+   "title": "CMP server: OSSL_CMP_validate_msg() adds caPubs from a client request to the server's trusted store",
+   "url": "https://github.com/openssl/openssl/issues/34515",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-18T15:06:55Z",
+   "checkedAt": "2026-12-18T16:16:48.890Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
