@@ -4,7 +4,7 @@
  "language": "Haskell",
  "stars": 46881,
  "description": "Universal markup converter",
- "visitedAt": "2026-12-12T19:46:43.915Z",
+ "visitedAt": "2026-12-19T21:23:24.383Z",
  "issues": [
   {
    "number": 1865,
@@ -354,16 +354,13 @@
     "good first issue",
     "writer"
    ],
-   "updatedAt": "2025-12-06T15:26:11Z",
-   "checkedAt": "2026-11-14T03:20:07.172Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/jgm/pandoc/wiki) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-14T02:31:52Z",
+   "checkedAt": "2026-12-19T21:23:24.383Z",
+   "verdict": "discard",
+   "reason": "PR #12241 by @pfalor is already open against this issue",
    "evidence": [
     "https://github.com/jgm/pandoc/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/jgm/pandoc/issues/9177",
-    "https://github.com/jgm/pandoc/blob/HEAD/INSTALL.md",
-    "https://github.com/jgm/pandoc/wiki",
-    "https://github.com/jgm/pandoc/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/jgm/pandoc/pull/12241"
    ]
   }
  ]
