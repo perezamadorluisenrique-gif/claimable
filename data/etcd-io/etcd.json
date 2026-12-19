@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 52688,
  "description": "Distributed reliable key-value store for the most critical data of a distributed system",
- "visitedAt": "2026-12-16T06:35:36.802Z",
+ "visitedAt": "2026-12-19T12:32:04.784Z",
  "issues": [
   {
    "number": 10246,
@@ -411,6 +411,26 @@
     "https://github.com/etcd-io/etcd/pull/23022",
     "https://github.com/etcd-io/etcd/issues/23011",
     "https://github.com/etcd-io/etcd/issues/23011#issuecomment-7348192377"
+   ]
+  },
+  {
+   "number": 23159,
+   "title": "etcd.conf.yml.sample is not update in release 3.7 but only in main",
+   "url": "https://github.com/etcd-io/etcd/issues/23159",
+   "labels": [
+    "type/bug",
+    "good first issue",
+    "stage/triaged"
+   ],
+   "updatedAt": "2026-12-17T20:31:29Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "@MannXo claimed it 2 days ago",
+   "evidence": [
+    "https://github.com/etcd-io/etcd/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/etcd-io/etcd/pull/23166",
+    "https://github.com/etcd-io/etcd/pull/23167",
+    "https://github.com/etcd-io/etcd/issues/23159#issuecomment-7819998958"
    ]
   }
  ]

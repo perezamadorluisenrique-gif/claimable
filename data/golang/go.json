@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-16T06:35:36.802Z",
+ "visitedAt": "2026-12-19T12:32:04.784Z",
  "issues": [
   {
    "number": 7175,
@@ -52,6 +52,23 @@
    ],
    "updatedAt": "2026-11-17T14:34:45Z",
    "checkedAt": "2026-11-18T14:03:59.541Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 18056,
+   "title": "net: document PacketConn IO operations in relation to packet sizes ",
+   "url": "https://github.com/golang/go/issues/18056",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-17T02:29:40Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -110,6 +127,24 @@
    ]
   },
   {
+   "number": 20973,
+   "title": "sync: add examples for Map",
+   "url": "https://github.com/golang/go/issues/20973",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-12-19T01:09:22Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 22227,
    "title": "runtime: crash on Plan 9 since CL 46033",
    "url": "https://github.com/golang/go/issues/22227",
@@ -146,6 +181,57 @@
    ]
   },
   {
+   "number": 22371,
+   "title": "go/ast: trailing func comments mishandled in CommentMap",
+   "url": "https://github.com/golang/go/issues/22371",
+   "labels": [
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-17T10:32:44Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 23144,
+   "title": "doc: explain what custom pprof profiles are and why they are useful",
+   "url": "https://github.com/golang/go/issues/23144",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-17T02:29:43Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 23199,
+   "title": "sync: Pool example suggests incorrect usage",
+   "url": "https://github.com/golang/go/issues/23199",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-12-19T01:11:44Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 24355,
    "title": "cmd/go: build cache does not check #included headers for changes",
    "url": "https://github.com/golang/go/issues/24355",
@@ -157,6 +243,23 @@
    ],
    "updatedAt": "2026-11-24T08:22:40Z",
    "checkedAt": "2026-11-25T04:19:06.926Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 25422,
+   "title": "os: ambiguous documentation of type FileMode",
+   "url": "https://github.com/golang/go/issues/25422",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-19T01:16:28Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -197,6 +300,23 @@
    ]
   },
   {
+   "number": 28120,
+   "title": "net: clarify documentation on net.ListenConfig.Listen and related calls w.r.t. context",
+   "url": "https://github.com/golang/go/issues/28120",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-19T01:16:27Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 29809,
    "title": "net/http: provide better error message when proxy is misconfigured",
    "url": "https://github.com/golang/go/issues/29809",
@@ -223,23 +343,6 @@
    ],
    "updatedAt": "2026-11-19T12:28:34Z",
    "checkedAt": "2026-11-21T18:00:03.889Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 32411,
-   "title": "cmd/cgo: warning: built-in function ‘free’ declared as non-function",
-   "url": "https://github.com/golang/go/issues/32411",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "cgo"
-   ],
-   "updatedAt": "2026-10-15T10:40:19Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -280,23 +383,6 @@
    ]
   },
   {
-   "number": 35301,
-   "title": "cmd/go,testing,doc: better information about debugging test cache failures",
-   "url": "https://github.com/golang/go/issues/35301",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation",
-    "GoCommand"
-   ],
-   "updatedAt": "2026-10-20T22:08:01Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 35456,
    "title": "runtime: \"unexpected signal during runtime execution\" during bgscavenge on plan9",
    "url": "https://github.com/golang/go/issues/35456",
@@ -315,6 +401,23 @@
    ]
   },
   {
+   "number": 35874,
+   "title": "os/exec: add example of handling exec.Error and exec.ExitError",
+   "url": "https://github.com/golang/go/issues/35874",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-17T02:29:41Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 36285,
    "title": "crypto/tls: improve server-side (lack of) renegotiation docs and error message",
    "url": "https://github.com/golang/go/issues/36285",
@@ -325,6 +428,23 @@
    ],
    "updatedAt": "2026-12-01T11:29:21Z",
    "checkedAt": "2026-12-04T09:43:53.415Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 36761,
+   "title": "crypto/ed25519: doc of Sign should warn not to prehash messages",
+   "url": "https://github.com/golang/go/issues/36761",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-17T02:29:39Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -422,6 +542,23 @@
    ]
   },
   {
+   "number": 43506,
+   "title": "net: Resolver.LookupIP: document should clarify the return values",
+   "url": "https://github.com/golang/go/issues/43506",
+   "labels": [
+    "Documentation",
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-19T01:16:27Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 44508,
    "title": "cmd/internal/moddeps: confusing error message when difference is due to a \"replace\" directive",
    "url": "https://github.com/golang/go/issues/44508",
@@ -467,63 +604,6 @@
    ],
    "updatedAt": "2026-12-13T05:15:26Z",
    "checkedAt": "2026-12-13T08:37:12.222Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 48349,
-   "title": "cmd/go: fortran modules in go mod cache fail to compile (permission denied)",
-   "url": "https://github.com/golang/go/issues/48349",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "GoCommand",
-    "modules",
-    "cgo"
-   ],
-   "updatedAt": "2026-10-16T17:33:46Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 48867,
-   "title": "x/website: ref/mod's vcs-find section should mention the \"mod\" version control system",
-   "url": "https://github.com/golang/go/issues/48867",
-   "labels": [
-    "Documentation",
-    "help wanted",
-    "NeedsFix",
-    "modules",
-    "website"
-   ],
-   "updatedAt": "2026-10-18T21:43:37Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 49515,
-   "title": "x/website/_content/ref: document how to fetch private repos with Yubikey SSH authentication",
-   "url": "https://github.com/golang/go/issues/49515",
-   "labels": [
-    "Documentation",
-    "help wanted",
-    "NeedsFix",
-    "modules",
-    "website"
-   ],
-   "updatedAt": "2026-10-18T21:43:36Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -775,22 +855,6 @@
    ]
   },
   {
-   "number": 61767,
-   "title": "cmd/test2json: missing pass/fail action on individual benchmark",
-   "url": "https://github.com/golang/go/issues/61767",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation"
-   ],
-   "updatedAt": "2026-10-14T05:08:42Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 62524,
    "title": "runtime: flaky failures on NetBSD since CL 526118",
    "url": "https://github.com/golang/go/issues/62524",
@@ -819,24 +883,6 @@
     "compiler/runtime"
    ],
    "updatedAt": "2026-10-27T13:44:31Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 63352,
-   "title": "x/tools/internal/refactor/inline: good starter projects",
-   "url": "https://github.com/golang/go/issues/63352",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "Tools",
-    "Refactoring"
-   ],
-   "updatedAt": "2026-10-14T11:14:09Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
@@ -899,40 +945,6 @@
    ]
   },
   {
-   "number": 66715,
-   "title": "x/pkgsite: missing transparency in gopher plane image",
-   "url": "https://github.com/golang/go/issues/66715",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "pkgsite"
-   ],
-   "updatedAt": "2026-10-19T00:02:01Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 67383,
-   "title": "runtime: TestUsingVDSO failures",
-   "url": "https://github.com/golang/go/issues/67383",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation",
-    "compiler/runtime"
-   ],
-   "updatedAt": "2026-10-10T22:38:45Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 69438,
    "title": "runtime: panic not generating a correct backtrace stack while crashing in cgo on ARM64 platform",
    "url": "https://github.com/golang/go/issues/69438",
@@ -945,60 +957,6 @@
    ],
    "updatedAt": "2026-11-14T16:59:26Z",
    "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 69781,
-   "title": "runtime: use .openbsd.randomdata for startupRand",
-   "url": "https://github.com/golang/go/issues/69781",
-   "labels": [
-    "help wanted",
-    "OS-OpenBSD",
-    "NeedsFix",
-    "compiler/runtime"
-   ],
-   "updatedAt": "2026-10-13T00:03:21Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 69889,
-   "title": "cmd/compile: should delete loops without side-effects",
-   "url": "https://github.com/golang/go/issues/69889",
-   "labels": [
-    "Performance",
-    "help wanted",
-    "NeedsInvestigation",
-    "compiler/runtime"
-   ],
-   "updatedAt": "2026-10-17T17:59:04Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 70033,
-   "title": "x/tools/gopls: identifies arbitrary dotted text in strings as links ",
-   "url": "https://github.com/golang/go/issues/70033",
-   "labels": [
-    "help wanted",
-    "gopls",
-    "Tools",
-    "upstream-tools"
-   ],
-   "updatedAt": "2026-10-14T08:29:14Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1041,24 +999,6 @@
    ]
   },
   {
-   "number": 72965,
-   "title": "runtime:cpu1: TestPreemptionAfterSyscall/100µs failures",
-   "url": "https://github.com/golang/go/issues/72965",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation",
-    "compiler/runtime",
-    "Automation"
-   ],
-   "updatedAt": "2026-10-20T08:34:01Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 73145,
    "title": "cmd/compile: unnecessary bounds check when slicing after using `slices.Grow`",
    "url": "https://github.com/golang/go/issues/73145",
@@ -1088,25 +1028,6 @@
     "arch-arm"
    ],
    "updatedAt": "2026-11-04T14:39:37Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 74187,
-   "title": "all: umbrella for flakes on openbsd/ppc64",
-   "url": "https://github.com/golang/go/issues/74187",
-   "labels": [
-    "help wanted",
-    "OS-OpenBSD",
-    "NeedsInvestigation",
-    "arch-ppc64x",
-    "compiler/runtime"
-   ],
-   "updatedAt": "2026-10-21T16:30:55Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
@@ -1169,6 +1090,25 @@
    ]
   },
   {
+   "number": 74683,
+   "title": "crypto/internal/fips140,cmd/link: fips140 broken on RISC-V with `-buildmode=pie`",
+   "url": "https://github.com/golang/go/issues/74683",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "arch-riscv",
+    "compiler/runtime",
+    "BugReport"
+   ],
+   "updatedAt": "2026-12-17T06:49:36Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 75441,
    "title": "runtime, cmd/compile: increase tmpStringBufSize",
    "url": "https://github.com/golang/go/issues/75441",
@@ -1197,43 +1137,6 @@
     "BugReport"
    ],
    "updatedAt": "2026-10-29T14:45:53Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 75955,
-   "title": "cmd/compile: reverse bounds check elimination",
-   "url": "https://github.com/golang/go/issues/75955",
-   "labels": [
-    "Performance",
-    "help wanted",
-    "NeedsInvestigation",
-    "compiler/runtime"
-   ],
-   "updatedAt": "2026-10-21T13:15:07Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 76354,
-   "title": "cmd/compile: extra bounds check when accessing string using index from range over its runes",
-   "url": "https://github.com/golang/go/issues/76354",
-   "labels": [
-    "Performance",
-    "help wanted",
-    "NeedsInvestigation",
-    "compiler/runtime",
-    "BugReport"
-   ],
-   "updatedAt": "2026-10-23T09:03:20Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
@@ -1271,26 +1174,8 @@
     "gopls",
     "Tools"
    ],
-   "updatedAt": "2026-12-01T21:56:25Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 77735,
-   "title": "x/tools/go/analysis/passes/modernize: add testingsetenv analyzer",
-   "url": "https://github.com/golang/go/issues/77735",
-   "labels": [
-    "help wanted",
-    "Proposal",
-    "FeatureRequest",
-    "Tools"
-   ],
-   "updatedAt": "2026-10-22T13:12:19Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-17T13:35:51Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1316,41 +1201,6 @@
    ]
   },
   {
-   "number": 80277,
-   "title": "x/tools/go/analysis/passes/fieldalignment: fix reorders declaration but not unkeyed struct literals, changing behavior",
-   "url": "https://github.com/golang/go/issues/80277",
-   "labels": [
-    "help wanted",
-    "NeedsInvestigation",
-    "Tools"
-   ],
-   "updatedAt": "2026-10-23T09:10:47Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 80400,
-   "title": "cmd/compile: add memory operand ADC and SBB to `AMD64.rules`",
-   "url": "https://github.com/golang/go/issues/80400",
-   "labels": [
-    "Performance",
-    "help wanted",
-    "NeedsFix",
-    "compiler/runtime"
-   ],
-   "updatedAt": "2026-10-10T04:55:12Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 80564,
    "title": "x/benchmarks: improve benchmarks at the beginning of the go 1.28 cycle",
    "url": "https://github.com/golang/go/issues/80564",
@@ -1361,23 +1211,6 @@
    ],
    "updatedAt": "2026-11-12T12:08:31Z",
    "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 80601,
-   "title": "x/vuln: govulncheck -test does not seem to work on internal tests (only external tests)",
-   "url": "https://github.com/golang/go/issues/80601",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "vulncheck or vulndb"
-   ],
-   "updatedAt": "2026-10-21T21:01:12Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1410,8 +1243,8 @@
     "NeedsFix",
     "release-blocker"
    ],
-   "updatedAt": "2026-12-14T21:17:19Z",
-   "checkedAt": "2026-12-16T06:35:36.802Z",
+   "updatedAt": "2026-12-17T15:41:07Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1729,6 +1562,23 @@
    ]
   },
   {
+   "number": 83532,
+   "title": "os: Rename of a file onto itself deletes it on Plan 9",
+   "url": "https://github.com/golang/go/issues/83532",
+   "labels": [
+    "help wanted",
+    "OS-Plan9",
+    "NeedsInvestigation"
+   ],
+   "updatedAt": "2026-12-18T20:43:55Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 83614,
    "title": "x/tools/gopls: hover: show compile-time interface asserts",
    "url": "https://github.com/golang/go/issues/83614",
@@ -1738,8 +1588,62 @@
     "gopls",
     "Tools"
    ],
-   "updatedAt": "2026-12-09T19:47:13Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
+   "updatedAt": "2026-12-16T23:44:53Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83773,
+   "title": "internal/poll: data race clearing fd.raio and fd.waio in Plan 9 Read and Write",
+   "url": "https://github.com/golang/go/issues/83773",
+   "labels": [
+    "help wanted",
+    "OS-Plan9",
+    "NeedsInvestigation",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-12-18T19:14:58Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83794,
+   "title": "cmd/internal/obj/s390x: wrong offset in large index MOVD",
+   "url": "https://github.com/golang/go/issues/83794",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "arch-s390x",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-12-18T19:11:48Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83805,
+   "title": "x/net/ipv4, x/net/ipv6: WriteTo fails for IPv4 destinations on dual-stack sockets on FreeBSD and macOS",
+   "url": "https://github.com/golang/go/issues/83805",
+   "labels": [
+    "help wanted",
+    "OS-FreeBSD",
+    "OS-Darwin",
+    "NeedsInvestigation"
+   ],
+   "updatedAt": "2026-12-18T17:38:09Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1755,8 +1659,100 @@
     "gopls",
     "Tools"
    ],
-   "updatedAt": "2026-12-11T14:47:29Z",
-   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "updatedAt": "2026-12-18T20:24:23Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83892,
+   "title": "cmd/asm: mips64 rewrites SUBV $MinInt64 to ADDV $MinInt64",
+   "url": "https://github.com/golang/go/issues/83892",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "arch-mips",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-12-18T18:27:33Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83893,
+   "title": "cmd/asm: loong64 panics on a NOFRAME non-leaf function with CALL and RET",
+   "url": "https://github.com/golang/go/issues/83893",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "arch-loong64",
+    "compiler/runtime",
+    "FixPending"
+   ],
+   "updatedAt": "2026-12-18T18:56:12Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83914,
+   "title": "os/signal: data race on sigtab map on Plan 9",
+   "url": "https://github.com/golang/go/issues/83914",
+   "labels": [
+    "help wanted",
+    "OS-Plan9",
+    "NeedsInvestigation",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-12-18T19:32:22Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83927,
+   "title": "cmd/compile, cmd/link: loong64 trampoline clobbers R20 across write barrier calls (wrong code)",
+   "url": "https://github.com/golang/go/issues/83927",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "arch-loong64",
+    "compiler/runtime"
+   ],
+   "updatedAt": "2026-12-18T20:17:13Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 83967,
+   "title": "cmd/compile: riscv64 MULW strength reduction emits out-of-range SLLIW immediate",
+   "url": "https://github.com/golang/go/issues/83967",
+   "labels": [
+    "help wanted",
+    "NeedsInvestigation",
+    "arch-riscv",
+    "compiler/runtime",
+    "FixPending"
+   ],
+   "updatedAt": "2026-12-18T20:37:51Z",
+   "checkedAt": "2026-12-19T12:32:04.784Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
