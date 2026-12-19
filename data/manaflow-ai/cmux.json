@@ -4,7 +4,7 @@
  "language": "Swift",
  "stars": 28751,
  "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
- "visitedAt": "2026-12-12T04:14:41.336Z",
+ "visitedAt": "2026-12-19T06:17:00.941Z",
  "issues": [
   {
    "number": 178,
@@ -994,28 +994,6 @@
    ]
   },
   {
-   "number": 14707,
-   "title": "Update installed plugins automatically",
-   "url": "https://github.com/manaflow-ai/cmux/issues/14707",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "S3: minor",
-    "area: updates",
-    "difficulty:3",
-    "cmux-next"
-   ],
-   "updatedAt": "2026-10-26T18:58:00Z",
-   "checkedAt": "2026-11-13T16:28:29.473Z",
-   "verdict": "discard",
-   "reason": "@ajeebtech claimed it 18 days ago",
-   "evidence": [
-    "https://github.com/manaflow-ai/cmux/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/manaflow-ai/cmux/pull/31462",
-    "https://github.com/manaflow-ai/cmux/issues/14707#issuecomment-6424735232"
-   ]
-  },
-  {
    "number": 14762,
    "title": "iOS app: link to a headless Linux box as the runtime host",
    "url": "https://github.com/manaflow-ai/cmux/issues/14762",
@@ -1352,7 +1330,7 @@
   },
   {
    "number": 15391,
-   "title": "[RFC] Compile avoidance: make full macOS app compilation exceptional on PR pushes",
+   "title": "[NEXT baseline superseded] [RFC] Compile avoidance: make full macOS app compilation exceptional on PR pushes",
    "url": "https://github.com/manaflow-ai/cmux/issues/15391",
    "labels": [
     "enhancement",
@@ -1361,21 +1339,21 @@
     "area: build-and-ci",
     "difficulty:4"
    ],
-   "updatedAt": "2026-11-04T10:24:31Z",
-   "checkedAt": "2026-11-13T16:28:29.473Z",
+   "updatedAt": "2026-12-12T11:24:37Z",
+   "checkedAt": "2026-12-19T06:17:00.941Z",
    "verdict": "reservations",
-   "reason": "PR #15420 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+4 more)",
+   "reason": "PR #15420 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+6 more)",
    "evidence": [
     "https://github.com/manaflow-ai/cmux/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/manaflow-ai/cmux/pull/15420",
     "https://github.com/manaflow-ai/cmux/pull/15551",
     "https://github.com/manaflow-ai/cmux/pull/15552",
+    "https://github.com/manaflow-ai/cmux/pull/62466",
+    "https://github.com/manaflow-ai/cmux/pull/73601",
     "https://github.com/manaflow-ai/cmux/issues/15391",
     "https://github.com/manaflow-ai/cmux/blob/HEAD/Sources/TerminalController.swift",
     "https://github.com/manaflow-ai/cmux/blob/HEAD/Sources/Workspace.swift",
-    "https://github.com/manaflow-ai/cmux/blob/HEAD/Sources/Surfaces/CmuxTuiSurfaceProviders.swift",
-    "https://github.com/manaflow-ai/cmux/blob/HEAD/README.md",
-    "https://docs.brew.sh/Shell-Completion"
+    "https://github.com/manaflow-ai/cmux/blob/HEAD/Sources/Surfaces/CmuxTuiSurfaceProviders.swift"
    ]
   },
   {
@@ -1616,6 +1594,30 @@
     "https://github.com/manaflow-ai/cmux/pull/25764",
     "https://github.com/manaflow-ai/cmux/pull/29422",
     "https://github.com/manaflow-ai/cmux/pull/29439"
+   ]
+  },
+  {
+   "number": 15650,
+   "title": "SSHTuiMigrationTests: restored carrier expects ControlMaster auto, gets false (red on main since #15116)",
+   "url": "https://github.com/manaflow-ai/cmux/issues/15650",
+   "labels": [
+    "bug",
+    "help wanted",
+    "S2: major",
+    "area: remote",
+    "area: build-and-ci",
+    "difficulty:2"
+   ],
+   "updatedAt": "2026-09-30T23:39:50Z",
+   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "verdict": "reservations",
+   "reason": "the files this issue points at total 49 KB (largest: SSHTuiMigrationTests.swift 49 KB) — whatever the difficulty label says, this is not a small change (+1 more)",
+   "evidence": [
+    "https://github.com/manaflow-ai/cmux/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/manaflow-ai/cmux/blob/HEAD/cmuxTests/SSHTuiMigrationTests.swift",
+    "https://github.com/manaflow-ai/cmux/blob/HEAD/README.md",
+    "https://docs.brew.sh/Shell-Completion",
+    "https://github.com/manaflow-ai/cmux/blob/HEAD/CONTRIBUTING.md"
    ]
   },
   {
