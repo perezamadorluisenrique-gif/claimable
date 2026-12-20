@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-12-17T05:56:38.234Z",
+ "visitedAt": "2026-12-20T06:25:03.161Z",
  "issues": [
   {
    "number": 722,
@@ -1921,6 +1921,29 @@
    ]
   },
   {
+   "number": 41178,
+   "title": "[Bug]: Can't create tag with some Thai characters from Files and Recognize ",
+   "url": "https://github.com/nextcloud/server/issues/41178",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: tags",
+    "feature: language/translations (l10n/i18n)",
+    "27-feedback"
+   ],
+   "updatedAt": "2026-12-03T13:41:54Z",
+   "checkedAt": "2026-12-20T06:25:03.161Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/41178",
+    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
+    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+   ]
+  },
+  {
    "number": 43276,
    "title": "[Bug]: NC28: \"SSL CA bundle not found\" in the logs, calendar subscriptions not updated",
    "url": "https://github.com/nextcloud/server/issues/43276",
@@ -2303,26 +2326,6 @@
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/pull/67664",
     "https://github.com/nextcloud/server/pull/68083"
-   ]
-  },
-  {
-   "number": 67307,
-   "title": "[Bug]: Group list search for group admins treats the query as a regular expression",
-   "url": "https://github.com/nextcloud/server/issues/67307",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: users and groups"
-   ],
-   "updatedAt": "2026-12-04T06:59:20Z",
-   "checkedAt": "2026-12-04T19:08:37.156Z",
-   "verdict": "discard",
-   "reason": "already assigned to @pringelmann",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/67307"
    ]
   },
   {

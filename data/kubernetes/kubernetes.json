@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 128976,
  "description": "Production-Grade Container Scheduling and Management",
- "visitedAt": "2026-12-17T05:56:38.234Z",
+ "visitedAt": "2026-12-20T06:25:03.161Z",
  "issues": [
   {
    "number": 7961,
@@ -98,8 +98,8 @@
     "sig/architecture",
     "lifecycle/frozen"
    ],
-   "updatedAt": "2026-12-17T05:51:05Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "updatedAt": "2026-12-17T21:35:16Z",
+   "checkedAt": "2026-12-20T06:25:03.161Z",
    "verdict": "discard",
    "reason": "PR #141734 by @bhushanasati25 is already open against this issue",
    "evidence": [
@@ -234,8 +234,8 @@
     "sig/cli",
     "triage/unresolved"
    ],
-   "updatedAt": "2026-10-21T12:51:41Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-17T12:51:22Z",
+   "checkedAt": "2026-12-20T06:25:03.161Z",
    "verdict": "discard",
    "reason": "PR #107203 by @ashok-arora is already open against this issue",
    "evidence": [
@@ -920,14 +920,13 @@
     "good first issue",
     "triage/accepted"
    ],
-   "updatedAt": "2026-10-23T05:30:34Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-20T00:40:37Z",
+   "checkedAt": "2026-12-20T06:25:03.161Z",
    "verdict": "discard",
    "reason": "PR #135401 by @Maxim-Durand is already open against this issue",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/135401",
-    "https://github.com/kubernetes/kubernetes/pull/138339",
     "https://github.com/kubernetes/kubernetes/pull/141531",
     "https://github.com/kubernetes/kubernetes/pull/142800"
    ]
@@ -993,13 +992,13 @@
     "good first issue",
     "triage/accepted"
    ],
-   "updatedAt": "2026-11-10T14:53:04Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-18T12:29:35Z",
+   "checkedAt": "2026-12-20T06:25:03.161Z",
    "verdict": "discard",
-   "reason": "already assigned to @nimdrak, @fgksgf, @ArpanSolanki29, @neoLsH, @AnthonySchool, @anneheartrecord, @Prabhudatta3004, @hossamasr, @fabianimv, @Hariharanpugazh",
+   "reason": "already assigned to @nimdrak, @fgksgf, @ArpanSolanki29, @neoLsH, @AnthonySchool, @anneheartrecord, @Prabhudatta3004, @hossamasr, @FabianIMV, @Hariharanpugazh",
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/fabianimv/kubernetes/pull/1",
+    "https://github.com/FabianIMV/kubernetes/pull/1",
     "https://github.com/kubernetes/website/pull/51840",
     "https://github.com/kubernetes/kubernetes/issues/118172"
    ]
