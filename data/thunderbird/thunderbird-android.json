@@ -4,7 +4,7 @@
  "language": "Kotlin",
  "stars": 14203,
  "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)",
- "visitedAt": "2026-12-13T08:37:12.222Z",
+ "visitedAt": "2026-12-20T13:24:49.669Z",
  "issues": [
   {
    "number": 3042,
@@ -263,6 +263,22 @@
    "evidence": [
     "https://github.com/thunderbird/thunderbird-android/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/thunderbird/thunderbird-android/pull/11574"
+   ]
+  },
+  {
+   "number": 12142,
+   "title": "Drawer doesn't update after changing \"Show Unified Inbox\"",
+   "url": "https://github.com/thunderbird/thunderbird-android/issues/12142",
+   "labels": [
+    "good first issue"
+   ],
+   "updatedAt": "2026-12-18T04:18:53Z",
+   "checkedAt": "2026-12-20T13:24:49.669Z",
+   "verdict": "discard",
+   "reason": "PR #12158 by @Idogun-Success-Omokhagbor is already open against this issue",
+   "evidence": [
+    "https://github.com/thunderbird/thunderbird-android/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/thunderbird/thunderbird-android/pull/12158"
    ]
   }
  ]
