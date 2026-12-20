@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 105362,
  "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
- "visitedAt": "2026-12-17T18:28:08.204Z",
+ "visitedAt": "2026-12-20T18:28:15.376Z",
  "issues": [
   {
    "number": 351,
@@ -1639,6 +1639,28 @@
    ]
   },
   {
+   "number": 15681,
+   "title": "Wrap double-height text properly",
+   "url": "https://github.com/microsoft/terminal/issues/15681",
+   "labels": [
+    "Product-Conhost",
+    "Help Wanted",
+    "Area-Output",
+    "Issue-Task"
+   ],
+   "updatedAt": "2026-12-19T15:55:17Z",
+   "checkedAt": "2026-12-20T18:28:15.376Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/issues/15681",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
    "number": 15763,
    "title": "window of a windows terminal is appending to the end of windows stack",
    "url": "https://github.com/microsoft/terminal/issues/15763",
@@ -1759,6 +1781,25 @@
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/issues/16912"
+   ]
+  },
+  {
+   "number": 17027,
+   "title": "Cancel tab rename if I click elsewhere without editing the title",
+   "url": "https://github.com/microsoft/terminal/issues/17027",
+   "labels": [
+    "Issue-Feature",
+    "Help Wanted",
+    "Area-UserInterface",
+    "Product-Terminal"
+   ],
+   "updatedAt": "2026-12-19T12:36:24Z",
+   "checkedAt": "2026-12-20T18:28:15.376Z",
+   "verdict": "discard",
+   "reason": "@anshpratapsinghtomar02 claimed it yesterday",
+   "evidence": [
+    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/terminal/issues/17027#issuecomment-7867150284"
    ]
   },
   {
@@ -1965,29 +2006,6 @@
    ]
   },
   {
-   "number": 19555,
-   "title": "Add support for includes in SSH profile generator",
-   "url": "https://github.com/microsoft/terminal/issues/19555",
-   "labels": [
-    "Help Wanted",
-    "Product-Terminal",
-    "Issue-Task",
-    "Priority-3"
-   ],
-   "updatedAt": "2026-01-18T15:51:38Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @AbhishekGiri04 297 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/19555#issuecomment-3765430378",
-    "https://github.com/microsoft/terminal/issues/19555",
-    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
    "number": 19589,
    "title": "CTRL key issue after switching tab with CTRL+Tab",
    "url": "https://github.com/microsoft/terminal/issues/19589",
@@ -2027,29 +2045,6 @@
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/terminal/issues/19713#issuecomment-3796701081",
     "https://github.com/microsoft/terminal/issues/19713",
-    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
-   "number": 19749,
-   "title": "[cont] [DefTerm] Some invocations can cause deadlocks in terminal + another GUI application in Attach mode",
-   "url": "https://github.com/microsoft/terminal/issues/19749",
-   "labels": [
-    "Help Wanted",
-    "Issue-Bug",
-    "Product-Terminal",
-    "Priority-2",
-    "Area-DefApp"
-   ],
-   "updatedAt": "2026-01-22T04:11:41Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/19749",
     "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
     "https://github.com/microsoft/terminal/blob/HEAD/README.md",
     "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
@@ -2256,13 +2251,13 @@
     "Product-Terminal",
     "Issue-Task"
    ],
-   "updatedAt": "2026-12-09T06:55:24Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "updatedAt": "2026-12-20T18:19:52Z",
+   "checkedAt": "2026-12-20T18:28:15.376Z",
    "verdict": "discard",
-   "reason": "@TaH00R claimed it 6 days ago",
+   "reason": "@TaH00R claimed it today",
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/20984#issuecomment-7436747623"
+    "https://github.com/microsoft/terminal/issues/20984#issuecomment-7892015866"
    ]
   }
  ]
