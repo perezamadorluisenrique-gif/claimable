@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 66157,
  "description": "A cross-platform, OpenGL terminal emulator.",
- "visitedAt": "2026-12-14T00:58:48.370Z",
+ "visitedAt": "2026-12-21T02:10:59.300Z",
  "issues": [
   {
    "number": 2079,
@@ -219,12 +219,11 @@
     "help wanted",
     "H - windows"
    ],
-   "updatedAt": "2025-05-15T22:24:28Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "reservations",
-   "reason": "only 20% of recently closed PRs were merged — most contributions get rejected or abandoned here",
+   "updatedAt": "2026-12-18T11:04:49Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "viable",
+   "reason": "no blockers found — but read the thread before you start",
    "evidence": [
-    "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/alacritty/alacritty/issues/6036",
     "https://github.com/alacritty/alacritty/blob/HEAD/CONTRIBUTING.md"
@@ -392,6 +391,24 @@
     "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/ump45nose/alacritty/pull/1",
     "https://github.com/alacritty/alacritty/pull/9121"
+   ]
+  },
+  {
+   "number": 9142,
+   "title": "Soundness: `alacritty_terminal::grid::Grid` `Deserialize` does not validate `raw.len <= raw.inner.len()`, causing OOB UB in `Storage::swap`",
+   "url": "https://github.com/alacritty/alacritty/issues/9142",
+   "labels": [
+    "help wanted",
+    "D - easy"
+   ],
+   "updatedAt": "2026-12-20T08:16:11Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "viable",
+   "reason": "no blockers found — but read the thread before you start",
+   "evidence": [
+    "https://github.com/alacritty/alacritty/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/alacritty/alacritty/issues/9142",
+    "https://github.com/alacritty/alacritty/blob/HEAD/CONTRIBUTING.md"
    ]
   }
  ]

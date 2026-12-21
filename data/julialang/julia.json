@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 49255,
  "description": "The Julia Programming Language",
- "visitedAt": "2026-12-14T00:58:48.370Z",
+ "visitedAt": "2026-12-21T02:10:59.300Z",
  "issues": [
   {
    "number": 130,
@@ -1897,8 +1897,8 @@
     "good first issue",
     "feature"
    ],
-   "updatedAt": "2026-12-05T06:16:35Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
+   "updatedAt": "2026-12-17T18:58:17Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
    "verdict": "discard",
    "reason": "PR #65490 by @yuyichao is already open against this issue",
    "evidence": [
@@ -2236,25 +2236,6 @@
     "https://github.com/JuliaLang/julia/blob/HEAD/README.md",
     "https://docs.julialang.org/en/v1/devdocs/backtraces/",
     "https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 58295,
-   "title": "unary `+` acts differently for `Array` and `AbstractArray`",
-   "url": "https://github.com/JuliaLang/julia/issues/58295",
-   "labels": [
-    "arrays",
-    "good first issue",
-    "design"
-   ],
-   "updatedAt": "2026-11-07T15:39:15Z",
-   "checkedAt": "2026-11-15T10:59:03.445Z",
-   "verdict": "discard",
-   "reason": "PR #64755 by @jigyxxsa is already open against this issue",
-   "evidence": [
-    "https://github.com/JuliaLang/julia/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaLang/julia/pull/64755",
-    "https://github.com/JuliaLang/julia/pull/61052"
    ]
   },
   {

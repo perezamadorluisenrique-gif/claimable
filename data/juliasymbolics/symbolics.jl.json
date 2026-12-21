@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1542,
  "description": "Symbolic programming for the next generation of numerical software",
- "visitedAt": "2026-12-14T00:58:48.370Z",
+ "visitedAt": "2026-12-21T02:10:59.300Z",
  "issues": [
   {
    "number": 13,
@@ -28,6 +28,149 @@
     "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1302",
     "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1689",
     "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1690"
+   ]
+  },
+  {
+   "number": 2174,
+   "title": "Preserve generated C discriminant accuracy across cubic coefficient substitutions",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2174",
+   "labels": [
+    "bug",
+    "help wanted",
+    "regression"
+   ],
+   "updatedAt": "2026-12-17T07:23:19Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "discard",
+   "reason": "PR #2086 by @ChrisRackauckas-Claude is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2086"
+   ]
+  },
+  {
+   "number": 2178,
+   "title": "Return zero when differentiating exact rational and irrational scalar constants",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2178",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-17T07:22:55Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "discard",
+   "reason": "PR #2179 by @ChrisRackauckas-Claude is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2179",
+    "https://github.com/JuliaSymbolics/SymbolicIntegration.jl/pull/273"
+   ]
+  },
+  {
+   "number": 2184,
+   "title": "CTarget real cubic roots return NaN at a negative Cardano discriminant",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2184",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-17T07:23:08Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "discard",
+   "reason": "PR #2086 by @ChrisRackauckas-Claude is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2086",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2185"
+   ]
+  },
+  {
+   "number": 2191,
+   "title": "semilinear_form returns a zero coefficient for a quotient containing an element of an array-valued term",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2191",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-17T07:23:27Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.sciml.ai/Symbolics/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2191",
+    "https://docs.sciml.ai/Symbolics/stable/"
+   ]
+  },
+  {
+   "number": 2193,
+   "title": "`build_function` with `ShardedForm`: infinite recursion when `ncalls == 1` or `cutoff < 1`, and an error for empty outputs",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2193",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-17T07:23:50Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "discard",
+   "reason": "PR #2196 by @ChrisRackauckas-Claude is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2196"
+   ]
+  },
+  {
+   "number": 2194,
+   "title": "`get_variables!` returns `nothing` although its docstring says it returns `buffer`",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2194",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-17T07:23:39Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "discard",
+   "reason": "PR #2195 by @ChrisRackauckas-Claude is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2195"
+   ]
+  },
+  {
+   "number": 2223,
+   "title": "juliac --trim: Laplace transform execution fails on missing runtime dispatches (has_symwrapper, Base.isequal, Core.Pair)",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-20T04:09:49Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.sciml.ai/Symbolics/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223",
+    "https://docs.sciml.ai/Symbolics/stable/"
+   ]
+  },
+  {
+   "number": 2235,
+   "title": "Replace Setfield by Accessors",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2235",
+   "labels": [
+    "good first issue"
+   ],
+   "updatedAt": "2026-12-20T21:12:07Z",
+   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "verdict": "discard",
+   "reason": "PR #2236 by @Torch4084 is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2236"
    ]
   }
  ]
