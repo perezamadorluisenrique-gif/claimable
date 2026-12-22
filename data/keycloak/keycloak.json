@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-21T19:01:37.214Z",
+ "visitedAt": "2026-12-22T22:00:28.503Z",
  "issues": [
   {
    "number": 9769,
@@ -23,24 +23,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/51071"
-   ]
-  },
-  {
-   "number": 10897,
-   "title": "Javascript Policy can´t evaluate realm.isUserInClientRole( )",
-   "url": "https://github.com/keycloak/keycloak/issues/10897",
-   "labels": [
-    "area/authorization-services",
-    "kind/enhancement",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-30T02:24:57Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "@ybai08 claimed it 12 days ago",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/10897#issuecomment-6513421448"
    ]
   },
   {
@@ -170,28 +152,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/26867"
-   ]
-  },
-  {
-   "number": 27359,
-   "title": "OIDC backchannel Logout : multiple sessions on same client, only one backchannel request ",
-   "url": "https://github.com/keycloak/keycloak/issues/27359",
-   "labels": [
-    "area/authentication",
-    "kind/bug",
-    "help wanted",
-    "team/core-clients",
-    "priority/low",
-    "status/auto-bump"
-   ],
-   "updatedAt": "2026-11-01T20:19:50Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #10134 by @mposolda is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/10134",
-    "https://github.com/keycloak/keycloak/issues/22914"
    ]
   },
   {
@@ -398,6 +358,30 @@
    ]
   },
   {
+   "number": 36384,
+   "title": "Several issues with Open API documentation",
+   "url": "https://github.com/keycloak/keycloak/issues/36384",
+   "labels": [
+    "area/authorization-services",
+    "kind/enhancement",
+    "area/docs",
+    "area/admin/api",
+    "help wanted",
+    "team/core-iam",
+    "team/core-shared",
+    "priority/low",
+    "status/auto-bump"
+   ],
+   "updatedAt": "2026-12-22T10:02:28Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "discard",
+   "reason": "@enessosa claimed it today",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/36384#issuecomment-7946398992"
+   ]
+  },
+  {
    "number": 37876,
    "title": "Saml adapter XML configs should be formatted",
    "url": "https://github.com/keycloak/keycloak/issues/37876",
@@ -481,6 +465,28 @@
     "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
     "https://docs.aws.amazon.com/secretsmanager/latest/userguide/retrieving-secrets_jdbc.html",
     "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 39099,
+   "title": "Allowing Multiple User Federation Providers with the Same Name",
+   "url": "https://github.com/keycloak/keycloak/issues/39099",
+   "labels": [
+    "kind/bug",
+    "area/core",
+    "help wanted",
+    "team/core-iam",
+    "team/core-shared",
+    "priority/low",
+    "status/auto-bump"
+   ],
+   "updatedAt": "2026-12-22T14:52:37Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "discard",
+   "reason": "PR #56517 by @SaikrishnaPavuluri is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56517"
    ]
   },
   {
@@ -688,53 +694,6 @@
    ]
   },
   {
-   "number": 48902,
-   "title": "[OID4VCI] Pre-Authorized Code Replay",
-   "url": "https://github.com/keycloak/keycloak/issues/48902",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "area/oid4vc",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-11-02T11:05:36Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "reservations",
-   "reason": "PR #54083 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54083",
-    "https://github.com/keycloak/keycloak/issues/48902#issuecomment-5015779000",
-    "https://github.com/keycloak/keycloak/issues/48902",
-    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
-    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
-    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 49552,
-   "title": "Remove usage of AsyncResponse from SamlService",
-   "url": "https://github.com/keycloak/keycloak/issues/49552",
-   "labels": [
-    "area/saml",
-    "kind/bug",
-    "help wanted",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-31T15:07:06Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "@Ayush0612005 claimed it 11 days ago",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/49552#issuecomment-6544983633"
-   ]
-  },
-  {
    "number": 50926,
    "title": "Docs: offline.adoc - missing behavior for password reset and disable/re-enable cycles",
    "url": "https://github.com/keycloak/keycloak/issues/50926",
@@ -774,6 +733,29 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/51355"
+   ]
+  },
+  {
+   "number": 51258,
+   "title": "Broken \"User Session Note\"-Mapper",
+   "url": "https://github.com/keycloak/keycloak/issues/51258",
+   "labels": [
+    "kind/bug",
+    "area/core",
+    "help wanted",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-protocols"
+   ],
+   "updatedAt": "2026-12-22T19:19:15Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "discard",
+   "reason": "@prasanthdeva claimed it today",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/51258#issuecomment-7964371300",
+    "https://github.com/keycloak/keycloak/issues/51258#issuecomment-6309414678"
    ]
   },
   {
@@ -1069,51 +1051,6 @@
    ]
   },
   {
-   "number": 53744,
-   "title": "kc.sh build output is not reproducible",
-   "url": "https://github.com/keycloak/keycloak/issues/53744",
-   "labels": [
-    "kind/bug",
-    "area/dist/quarkus",
-    "help wanted",
-    "team/cloud-native",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump"
-   ],
-   "updatedAt": "2026-12-06T15:19:22Z",
-   "checkedAt": "2026-12-06T19:18:24.562Z",
-   "verdict": "discard",
-   "reason": "PR #55836 by @warisamir is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/55836",
-    "https://github.com/quarkusio/quarkus/pull/56948"
-   ]
-  },
-  {
-   "number": 53806,
-   "title": "Missing detailed audit information in realm role delete operation",
-   "url": "https://github.com/keycloak/keycloak/issues/53806",
-   "labels": [
-    "kind/bug",
-    "area/admin/ui",
-    "help wanted",
-    "team/core-iam",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump"
-   ],
-   "updatedAt": "2026-10-28T12:21:26Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54412 by @Shaurya-GitH is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54412"
-   ]
-  },
-  {
    "number": 53897,
    "title": "WebAuthn passwordless login with a NUL-containing user handle causes a PostgreSQL exception",
    "url": "https://github.com/keycloak/keycloak/issues/53897",
@@ -1203,50 +1140,6 @@
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54232",
     "https://github.com/defenseunicorns/uds-identity-config/pull/942"
-   ]
-  },
-  {
-   "number": 54323,
-   "title": "[CIMD] a null client metadata document or a null redirect_uris entry fails with an NPE instead of invalid_request",
-   "url": "https://github.com/keycloak/keycloak/issues/54323",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols",
-    "status/labeled-by-bot"
-   ],
-   "updatedAt": "2026-10-27T23:36:07Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54358 by @Zhuoxi2000 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54358"
-   ]
-  },
-  {
-   "number": 54349,
-   "title": "Logout confirmation error handling can throw NPE for a protocol-less authentication session (residual path after #32435)",
-   "url": "https://github.com/keycloak/keycloak/issues/54349",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-10-29T05:51:02Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54433 by @ChidanandB16 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54433"
    ]
   },
   {
@@ -1954,6 +1847,28 @@
    ]
   },
   {
+   "number": 55682,
+   "title": "NullPointerException in UserCacheManager.fullUserInvalidation when an identity provider is created concurrently",
+   "url": "https://github.com/keycloak/keycloak/issues/55682",
+   "labels": [
+    "kind/bug",
+    "area/infinispan",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-bump",
+    "priority/normal",
+    "status/labeled-by-bot"
+   ],
+   "updatedAt": "2026-12-22T17:45:06Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "discard",
+   "reason": "PR #56157 by @Inf1mum is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56157"
+   ]
+  },
+  {
    "number": 55690,
    "title": "NPE in `FineGrainedAdminPermissionEvaluator.hasPermission` when the Users resource type resource is missing",
    "url": "https://github.com/keycloak/keycloak/issues/55690",
@@ -1998,6 +1913,31 @@
    ]
   },
   {
+   "number": 55740,
+   "title": "LDAP: concurrent first logins of the same user fail with duplicate key on USER_ENTITY (HTTP 500 with brute force detection)",
+   "url": "https://github.com/keycloak/keycloak/issues/55740",
+   "labels": [
+    "kind/bug",
+    "area/ldap",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-22T17:36:25Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/55740",
+    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
+    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
+    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
    "number": 55794,
    "title": "NPE (HTTP 500) in GET `/authentication/flows/{alias}/executions` while a sub-flow is being added to the same flow",
    "url": "https://github.com/keycloak/keycloak/issues/55794",
@@ -2010,14 +1950,15 @@
     "priority/normal",
     "team/core-authn"
    ],
-   "updatedAt": "2026-12-16T11:29:18Z",
-   "checkedAt": "2026-12-17T13:12:18.985Z",
+   "updatedAt": "2026-12-22T06:39:24Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
    "verdict": "discard",
    "reason": "PR #55800 by @flipcyde101 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55800",
-    "https://github.com/keycloak/keycloak/pull/56302"
+    "https://github.com/keycloak/keycloak/pull/56302",
+    "https://github.com/keycloak/keycloak/pull/56503"
    ]
   },
   {
@@ -2200,6 +2141,28 @@
    ]
   },
   {
+   "number": 56172,
+   "title": "Reading public realm metadata creates a persistent RSA signing key in an ES256-only realm",
+   "url": "https://github.com/keycloak/keycloak/issues/56172",
+   "labels": [
+    "kind/bug",
+    "area/core",
+    "help wanted",
+    "team/core-shared",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-22T17:59:22Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "discard",
+   "reason": "PR #56206 by @wangentong50-cmyk is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56206"
+   ]
+  },
+  {
    "number": 56280,
    "title": "Forced re-authentication is not passed to the identity provider when the user logs in through a broker",
    "url": "https://github.com/keycloak/keycloak/issues/56280",
@@ -2241,6 +2204,28 @@
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/56326#issuecomment-7800944769",
     "https://github.com/keycloak/keycloak/issues/56326#issuecomment-7889251510"
+   ]
+  },
+  {
+   "number": 56338,
+   "title": "Browser back navigation returns HTTP 400 instead of redirecting to the client when using offline_access",
+   "url": "https://github.com/keycloak/keycloak/issues/56338",
+   "labels": [
+    "area/authentication",
+    "kind/bug",
+    "help wanted",
+    "priority/low",
+    "status/auto-expire",
+    "status/auto-bump",
+    "team/core-authn"
+   ],
+   "updatedAt": "2026-12-22T17:18:42Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "discard",
+   "reason": "@Mahendra-MR claimed it today",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/56338#issuecomment-7960486881"
    ]
   },
   {
@@ -2366,16 +2351,35 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-21T14:48:13Z",
-   "checkedAt": "2026-12-21T19:01:37.214Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-21T20:25:45Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "discard",
+   "reason": "PR #56520 by @iit2023271 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/56486",
-    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
-    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
-    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/keycloak/keycloak/pull/56520"
+   ]
+  },
+  {
+   "number": 56510,
+   "title": "Cannot set a new password when the user only has password-history credentials",
+   "url": "https://github.com/keycloak/keycloak/issues/56510",
+   "labels": [
+    "area/authentication",
+    "kind/bug",
+    "help wanted",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-authn"
+   ],
+   "updatedAt": "2026-12-22T14:38:32Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "discard",
+   "reason": "PR #56516 by @JeanArhancet is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56516"
    ]
   }
  ]

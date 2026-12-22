@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 106999,
  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
- "visitedAt": "2026-12-21T19:01:37.214Z",
+ "visitedAt": "2026-12-22T22:00:28.503Z",
  "issues": [
   {
    "number": 473,
@@ -696,6 +696,23 @@
    ]
   },
   {
+   "number": 2981,
+   "title": "Improve design-system selector dropdown layout and visual clarity on Home",
+   "url": "https://github.com/nexu-io/open-design/issues/2981",
+   "labels": [
+    "enhancement",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-22T19:23:31Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "verdict": "discard",
+   "reason": "PR #9008 by @BharanitharanKR is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/9008"
+   ]
+  },
+  {
    "number": 3174,
    "title": "Make @ mention results consistent between typing @ and clicking the @ button",
    "url": "https://github.com/nexu-io/open-design/issues/3174",
@@ -1102,23 +1119,6 @@
     "https://github.com/nexu-io/open-design/pull/6017",
     "https://github.com/nexu-io/open-design/pull/7767",
     "https://github.com/nexu-io/open-design/pull/9051"
-   ]
-  },
-  {
-   "number": 6077,
-   "title": "Enable model discovery (Fetch models) for the Ollama BYOK provider",
-   "url": "https://github.com/nexu-io/open-design/issues/6077",
-   "labels": [
-    "enhancement",
-    "help wanted"
-   ],
-   "updatedAt": "2026-11-07T05:08:03Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #6079 by @dpeterson01 is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/6079"
    ]
   },
   {
@@ -2738,13 +2738,13 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-18T04:26:56Z",
-   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "updatedAt": "2026-12-22T10:26:45Z",
+   "checkedAt": "2026-12-22T22:00:28.503Z",
    "verdict": "discard",
-   "reason": "already assigned to @bjcharlesy",
+   "reason": "PR #10072 by @bjcharlesy is already open against this issue",
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/issues/9948"
+    "https://github.com/nexu-io/open-design/pull/10072"
    ]
   },
   {
