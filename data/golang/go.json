@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-19T12:32:04.784Z",
+ "visitedAt": "2026-12-22T16:50:40.449Z",
  "issues": [
   {
    "number": 7175,
@@ -350,6 +350,22 @@
    ]
   },
   {
+   "number": 33133,
+   "title": "cmd/doc: show documentation for explicitly-requested identifiers regardless of the `-u` flag",
+   "url": "https://github.com/golang/go/issues/33133",
+   "labels": [
+    "help wanted",
+    "NeedsFix"
+   ],
+   "updatedAt": "2026-12-21T17:57:41Z",
+   "checkedAt": "2026-12-22T16:50:40.449Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 33567,
    "title": "cmd/compile: mention shadowing of predeclared identifiers in errors they cause",
    "url": "https://github.com/golang/go/issues/33567",
@@ -501,23 +517,6 @@
    ],
    "updatedAt": "2026-12-14T19:06:25Z",
    "checkedAt": "2026-12-16T06:35:36.802Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 39627,
-   "title": "x/pkgsite: support launchpad.net in source.ModuleInfo",
-   "url": "https://github.com/golang/go/issues/39627",
-   "labels": [
-    "help wanted",
-    "NeedsFix",
-    "pkgsite"
-   ],
-   "updatedAt": "2026-12-02T23:54:09Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1155,8 +1154,8 @@
     "compiler/runtime",
     "BugReport"
    ],
-   "updatedAt": "2026-11-24T08:19:43Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
+   "updatedAt": "2026-12-22T13:18:53Z",
+   "checkedAt": "2026-12-22T16:50:40.449Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1732,8 +1731,8 @@
     "arch-loong64",
     "compiler/runtime"
    ],
-   "updatedAt": "2026-12-18T20:17:13Z",
-   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "updatedAt": "2026-12-21T09:39:33Z",
+   "checkedAt": "2026-12-22T16:50:40.449Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1751,8 +1750,8 @@
     "compiler/runtime",
     "FixPending"
    ],
-   "updatedAt": "2026-12-18T20:37:51Z",
-   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "updatedAt": "2026-12-21T05:00:02Z",
+   "checkedAt": "2026-12-22T16:50:40.449Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
