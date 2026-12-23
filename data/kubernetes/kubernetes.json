@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 128976,
  "description": "Production-Grade Container Scheduling and Management",
- "visitedAt": "2026-12-20T06:25:03.161Z",
+ "visitedAt": "2026-12-23T10:10:45.728Z",
  "issues": [
   {
    "number": 7961,
@@ -304,11 +304,12 @@
     "lifecycle/frozen",
     "triage/accepted"
    ],
-   "updatedAt": "2026-12-09T11:59:46Z",
-   "checkedAt": "2026-12-09T12:49:42.289Z",
+   "updatedAt": "2026-12-21T06:00:11Z",
+   "checkedAt": "2026-12-23T10:10:45.728Z",
    "verdict": "reservations",
-   "reason": "PR #33 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+22 more)",
+   "reason": "only 14% of recently closed PRs were merged — most contributions get rejected or abandoned here (+23 more)",
    "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/frameworkcontroller/pull/33",
     "https://github.com/kubernetes-sigs/controller-runtime/pull/779",
@@ -317,8 +318,7 @@
     "https://github.com/cert-manager/cert-manager/pull/4205",
     "https://github.com/kubernetes-sigs/controller-runtime/pull/1274",
     "https://github.com/openshift/oadp-operator/pull/231",
-    "https://github.com/sky-uk/kfp-operator/pull/136",
-    "https://github.com/external-secrets/external-secrets/pull/1635"
+    "https://github.com/sky-uk/kfp-operator/pull/136"
    ]
   },
   {
@@ -382,19 +382,16 @@
     "lifecycle/frozen",
     "triage/accepted"
    ],
-   "updatedAt": "2026-12-04T14:14:42Z",
-   "checkedAt": "2026-12-05T10:46:57.046Z",
-   "verdict": "reservations",
-   "reason": "PR #2697 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
+   "updatedAt": "2026-12-21T13:45:10Z",
+   "checkedAt": "2026-12-23T10:10:45.728Z",
+   "verdict": "discard",
+   "reason": "@pavankumargp6 claimed it 2 days ago",
    "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/enhancements/pull/2697",
     "https://github.com/kubernetes/kubernetes/pull/107329",
-    "https://github.com/kubernetes/kubernetes/issues/83107",
-    "https://github.com/kubernetes/kubernetes/blob/HEAD/README.md",
-    "https://docs.docker.com/engine",
-    "https://github.com/kubernetes/kubernetes/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/kubernetes/kubernetes/blob/HEAD/AGENTS.md"
+    "https://github.com/kubernetes/kubernetes/issues/83107#issuecomment-7914057909"
    ]
   },
   {
@@ -1197,19 +1194,16 @@
     "help wanted",
     "triage/accepted"
    ],
-   "updatedAt": "2026-12-04T14:14:48Z",
-   "checkedAt": "2026-12-05T10:46:57.046Z",
-   "verdict": "reservations",
-   "reason": "PR #140803 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
+   "updatedAt": "2026-12-21T13:44:23Z",
+   "checkedAt": "2026-12-23T10:10:45.728Z",
+   "verdict": "discard",
+   "reason": "@pavankumargp6 claimed it 2 days ago",
    "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/140803",
-    "https://github.com/kubernetes/kubernetes/issues/125469#issuecomment-5676296308",
-    "https://github.com/kubernetes/kubernetes/issues/125469",
-    "https://github.com/kubernetes/kubernetes/blob/HEAD/README.md",
-    "https://docs.docker.com/engine",
-    "https://github.com/kubernetes/kubernetes/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/kubernetes/kubernetes/blob/HEAD/AGENTS.md"
+    "https://github.com/kubernetes/kubernetes/issues/125469#issuecomment-7914037961",
+    "https://github.com/kubernetes/kubernetes/issues/125469#issuecomment-5676296308"
    ]
   },
   {
@@ -1393,26 +1387,6 @@
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/130725",
     "https://github.com/kubernetes/kubernetes/issues/130791"
-   ]
-  },
-  {
-   "number": 130869,
-   "title": "Stabilize benchmark list by limiting QPS",
-   "url": "https://github.com/kubernetes/kubernetes/issues/130869",
-   "labels": [
-    "sig/scalability",
-    "sig/api-machinery",
-    "kind/feature",
-    "help wanted",
-    "triage/accepted"
-   ],
-   "updatedAt": "2025-05-26T15:56:56Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
-   "verdict": "discard",
-   "reason": "already assigned to @fuweid",
-   "evidence": [
-    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/kubernetes/kubernetes/issues/130869"
    ]
   },
   {
@@ -2255,6 +2229,35 @@
    "evidence": [
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/issues/144622"
+   ]
+  },
+  {
+   "number": 145215,
+   "title": "[Declarative Validation] Migrate Pod types handwritten validations to DV",
+   "url": "https://github.com/kubernetes/kubernetes/issues/145215",
+   "labels": [
+    "kind/cleanup",
+    "sig/api-machinery",
+    "help wanted",
+    "area/code-generation",
+    "needs-triage",
+    "area/api-validation"
+   ],
+   "updatedAt": "2026-12-23T05:20:27Z",
+   "checkedAt": "2026-12-23T10:10:45.728Z",
+   "verdict": "discard",
+   "reason": "PR #145224 by @YO-WHATS-UP2 is already open against this issue",
+   "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/kubernetes/kubernetes/pull/145224",
+    "https://github.com/kubernetes/kubernetes/pull/145235",
+    "https://github.com/kubernetes/kubernetes/pull/145249",
+    "https://github.com/kubernetes/kubernetes/pull/145263",
+    "https://github.com/kubernetes/kubernetes/pull/145264",
+    "https://github.com/kubernetes/kubernetes/pull/145270",
+    "https://github.com/kubernetes/kubernetes/pull/145274",
+    "https://github.com/kubernetes/kubernetes/pull/145284"
    ]
   }
  ]

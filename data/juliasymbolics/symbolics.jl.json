@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1542,
  "description": "Symbolic programming for the next generation of numerical software",
- "visitedAt": "2026-12-22T08:58:23.103Z",
+ "visitedAt": "2026-12-23T10:10:45.728Z",
  "issues": [
   {
    "number": 13,
@@ -28,6 +28,24 @@
     "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1302",
     "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1689",
     "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1690"
+   ]
+  },
+  {
+   "number": 1284,
+   "title": "`symbolic_solve` using Groebner OOM crashes",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1284",
+   "labels": [
+    "help wanted",
+    "performance"
+   ],
+   "updatedAt": "2026-12-22T20:10:01Z",
+   "checkedAt": "2026-12-23T10:10:45.728Z",
+   "verdict": "discard",
+   "reason": "already assigned to @n0rbed",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1284",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1284#issuecomment-5965203510"
    ]
   },
   {
