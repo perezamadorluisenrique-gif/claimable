@@ -4,27 +4,8 @@
  "language": "TypeScript",
  "stars": 106999,
  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
- "visitedAt": "2026-12-22T22:00:28.503Z",
+ "visitedAt": "2026-12-23T23:01:21.420Z",
  "issues": [
-  {
-   "number": 473,
-   "title": "RFC: add file management actions to Design Files",
-   "url": "https://github.com/nexu-io/open-design/issues/473",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "feature"
-   ],
-   "updatedAt": "2026-11-10T10:41:28Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "@helloigig claimed it today",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/issues/473#issuecomment-6765220010",
-    "https://github.com/nexu-io/open-design/issues/473#issuecomment-4648051305"
-   ]
-  },
   {
    "number": 789,
    "title": "Make file references in conversation output open the related file in Design Files",
@@ -1940,24 +1921,6 @@
    ]
   },
   {
-   "number": 9157,
-   "title": "[Bug]: Windows web UI shows \"Internal Server Error\" (HTTP 500) when the user profile is behind a junction (C:\\Users -> D:\\)",
-   "url": "https://github.com/nexu-io/open-design/issues/9157",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-11-08T15:39:09Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #9187 by @qwist1233-cpu is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/9187",
-    "https://github.com/nexu-io/open-design/pull/9371"
-   ]
-  },
-  {
    "number": 9292,
    "title": "[Bug]: DeepSeek BYOK 预设中“获取 API Key”链接错误跳转至 OpenAI 控制台",
    "url": "https://github.com/nexu-io/open-design/issues/9292",
@@ -2127,13 +2090,17 @@
     "feature",
     "needs-product-direction"
    ],
-   "updatedAt": "2026-12-19T19:44:14Z",
-   "checkedAt": "2026-12-20T13:24:49.669Z",
-   "verdict": "discard",
-   "reason": "PR #14203 by @dns-18 is already open against this issue",
+   "updatedAt": "2026-12-23T13:10:06Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "verdict": "reservations",
+   "reason": "1 stale claim, the most recent by @dns-18 33 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+3 more)",
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/anomalyco/models.dev/pull/14203"
+    "https://github.com/nexu-io/open-design/issues/9502",
+    "https://github.com/nexu-io/open-design/issues/9502#issuecomment-7041776754",
+    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
+    "https://docs.anthropic.com/en/docs/claude-code/skills"
    ]
   },
   {
@@ -2721,8 +2688,8 @@
     "help wanted",
     "docs"
    ],
-   "updatedAt": "2026-12-19T19:01:38Z",
-   "checkedAt": "2026-12-20T13:24:49.669Z",
+   "updatedAt": "2026-12-23T12:36:02Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
    "reason": "PR #9960 by @jarojarojaro-jaro is already open against this issue",
    "evidence": [
@@ -2792,8 +2759,8 @@
     "help wanted",
     "type/feature"
    ],
-   "updatedAt": "2026-12-18T19:31:47Z",
-   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "updatedAt": "2026-12-23T10:43:40Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
    "reason": "PR #10039 by @blovett80 is already open against this issue",
    "evidence": [
@@ -2816,6 +2783,64 @@
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/pull/10052"
+   ]
+  },
+  {
+   "number": 10074,
+   "title": "[Feature] Add a Magic Hour preset to the external MCP servers picker",
+   "url": "https://github.com/nexu-io/open-design/issues/10074",
+   "labels": [
+    "enhancement",
+    "help wanted",
+    "feature"
+   ],
+   "updatedAt": "2026-12-23T16:49:22Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "verdict": "discard",
+   "reason": "PR #10090 by @runshouse is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/10090"
+   ]
+  },
+  {
+   "number": 10077,
+   "title": "[Bug]: Claude Design ZIP import silently loses files on Windows when names clash or contain a colon",
+   "url": "https://github.com/nexu-io/open-design/issues/10077",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-23T17:46:48Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "verdict": "reservations",
+   "reason": "3 paths named in the issue do not exist on `open-design`'s default branch — that is unlisted work: plan.html, api/import/claude-design, docs/a.txt (+2 more)",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/10077",
+    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
+    "https://docs.anthropic.com/en/docs/claude-code/skills"
+   ]
+  },
+  {
+   "number": 10088,
+   "title": "[Bug]: Cloud gateway (amr-link) drops reasoning_content on kimi-k3.2-flash - previous thinking never reaches the model",
+   "url": "https://github.com/nexu-io/open-design/issues/10088",
+   "labels": [
+    "bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-23T15:11:06Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.anthropic.com/en/docs/claude-code/skills) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/issues/10088",
+    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
+    "https://docs.anthropic.com/en/docs/claude-code/skills"
    ]
   }
  ]

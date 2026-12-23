@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-22T22:00:28.503Z",
+ "visitedAt": "2026-12-23T23:01:21.420Z",
  "issues": [
   {
    "number": 9769,
@@ -748,10 +748,10 @@
     "priority/normal",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-12-22T19:19:15Z",
-   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "updatedAt": "2026-12-23T08:19:38Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
-   "reason": "@prasanthdeva claimed it today",
+   "reason": "@prasanthdeva claimed it yesterday",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/51258#issuecomment-7964371300",
@@ -879,16 +879,12 @@
     "kind/bug",
     "area/ldap",
     "help wanted",
-    "status/triage",
     "team/core-iam",
     "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "status/reopened",
-    "status/expired-by-bot"
+    "status/reopened"
    ],
-   "updatedAt": "2026-12-16T19:25:43Z",
-   "checkedAt": "2026-12-17T13:12:18.985Z",
+   "updatedAt": "2026-12-23T12:54:03Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
    "reason": "PR #52392 by @rishabhsvats is already open against this issue",
    "evidence": [
@@ -1008,28 +1004,6 @@
    ]
   },
   {
-   "number": 53460,
-   "title": "Uncaught RuntimeException (HTTP 500) on OIDC authorization endpoint when POST uses multipart/form-data with a file part",
-   "url": "https://github.com/keycloak/keycloak/issues/53460",
-   "labels": [
-    "kind/bug",
-    "area/dist/quarkus",
-    "help wanted",
-    "team/cloud-native",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-11-02T17:41:54Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53512 by @Davda-James is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53512"
-   ]
-  },
-  {
    "number": 53515,
    "title": "[CIMD] The hostname line on the consent screen is hard-coded English and cannot be localised",
    "url": "https://github.com/keycloak/keycloak/issues/53515",
@@ -1117,29 +1091,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54167"
-   ]
-  },
-  {
-   "number": 54193,
-   "title": "Kubernetes IdP: cannot disable pod-token forwarding to public JWKS endpoints",
-   "url": "https://github.com/keycloak/keycloak/issues/54193",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "team/cloud-native",
-    "area/identity-brokering",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-11-02T17:58:38Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54232 by @atiqur-rahman-pro is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54232",
-    "https://github.com/defenseunicorns/uds-identity-config/pull/942"
    ]
   },
   {
@@ -1847,28 +1798,6 @@
    ]
   },
   {
-   "number": 55682,
-   "title": "NullPointerException in UserCacheManager.fullUserInvalidation when an identity provider is created concurrently",
-   "url": "https://github.com/keycloak/keycloak/issues/55682",
-   "labels": [
-    "kind/bug",
-    "area/infinispan",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-bump",
-    "priority/normal",
-    "status/labeled-by-bot"
-   ],
-   "updatedAt": "2026-12-22T17:45:06Z",
-   "checkedAt": "2026-12-22T22:00:28.503Z",
-   "verdict": "discard",
-   "reason": "PR #56157 by @Inf1mum is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/56157"
-   ]
-  },
-  {
    "number": 55690,
    "title": "NPE in `FineGrainedAdminPermissionEvaluator.hasPermission` when the Users resource type resource is missing",
    "url": "https://github.com/keycloak/keycloak/issues/55690",
@@ -2019,8 +1948,8 @@
     "priority/normal",
     "team/core-protocols"
    ],
-   "updatedAt": "2026-12-07T14:29:09Z",
-   "checkedAt": "2026-12-08T02:05:34.978Z",
+   "updatedAt": "2026-12-23T18:33:32Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
    "reason": "PR #55832 by @NginxL is already open against this issue",
    "evidence": [
@@ -2131,8 +2060,8 @@
     "priority/normal",
     "area/organizations"
    ],
-   "updatedAt": "2026-12-17T10:11:13Z",
-   "checkedAt": "2026-12-17T13:12:18.985Z",
+   "updatedAt": "2026-12-23T13:40:08Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
    "reason": "PR #56023 by @MitchellNeedham is already open against this issue",
    "evidence": [
@@ -2160,6 +2089,29 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56206"
+   ]
+  },
+  {
+   "number": 56203,
+   "title": "[Backport release/26.6] Missing null-user guards in AuthorizationTokenService and KeycloakIdentity from #54708 (CVE-2026-96447)",
+   "url": "https://github.com/keycloak/keycloak/issues/56203",
+   "labels": [
+    "area/authorization-services",
+    "kind/bug",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "backport/26.6"
+   ],
+   "updatedAt": "2026-12-23T14:49:57Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "verdict": "discard",
+   "reason": "PR #56353 by @zealbala is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56353"
    ]
   },
   {
@@ -2196,14 +2148,34 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-20T15:20:52Z",
-   "checkedAt": "2026-12-20T18:28:15.376Z",
+   "updatedAt": "2026-12-23T12:02:00Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
-   "reason": "@KS-Khyati claimed it 3 days ago",
+   "reason": "PR #56538 by @KS-Khyati is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/56326#issuecomment-7800944769",
-    "https://github.com/keycloak/keycloak/issues/56326#issuecomment-7889251510"
+    "https://github.com/keycloak/keycloak/pull/56538"
+   ]
+  },
+  {
+   "number": 56335,
+   "title": "Admin Console: opening a client's Credentials tab without manage permission breaks the whole UI with a full-screen \"permission denied\"",
+   "url": "https://github.com/keycloak/keycloak/issues/56335",
+   "labels": [
+    "kind/bug",
+    "area/admin/ui",
+    "help wanted",
+    "team/core-iam",
+    "priority/low",
+    "status/auto-bump"
+   ],
+   "updatedAt": "2026-12-23T15:27:25Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "verdict": "discard",
+   "reason": "PR #56446 by @zealbala is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56446"
    ]
   },
   {
@@ -2263,8 +2235,8 @@
     "status/auto-expire",
     "status/auto-bump"
    ],
-   "updatedAt": "2026-12-21T15:32:04Z",
-   "checkedAt": "2026-12-21T19:01:37.214Z",
+   "updatedAt": "2026-12-23T16:55:22Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
    "reason": "PR #56401 by @wangentong50-cmyk is already open against this issue",
    "evidence": [
@@ -2285,13 +2257,13 @@
     "status/auto-expire",
     "status/auto-bump"
    ],
-   "updatedAt": "2026-12-21T15:30:49Z",
-   "checkedAt": "2026-12-21T19:01:37.214Z",
+   "updatedAt": "2026-12-23T20:43:27Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
-   "reason": "@buketcoban claimed it 4 days ago",
+   "reason": "@buketcoban claimed it today",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/56391#issuecomment-7805550159"
+    "https://github.com/keycloak/keycloak/issues/56391#issuecomment-8008152016"
    ]
   },
   {
@@ -2380,6 +2352,26 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56516"
+   ]
+  },
+  {
+   "number": 56533,
+   "title": "Kubernetes truststore initialization fails at startup when the data directory is read-only",
+   "url": "https://github.com/keycloak/keycloak/issues/56533",
+   "labels": [
+    "kind/bug",
+    "priority/important",
+    "area/dist/quarkus",
+    "help wanted",
+    "team/cloud-native"
+   ],
+   "updatedAt": "2026-12-23T19:59:26Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "verdict": "discard",
+   "reason": "PR #56553 by @abhilashp44 is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56553"
    ]
   }
  ]

@@ -4,7 +4,7 @@
  "language": "Shell",
  "stars": 14529,
  "description": "Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades versions, modloaders, modpacks and more at startup",
- "visitedAt": "2026-12-20T18:28:15.376Z",
+ "visitedAt": "2026-12-23T23:01:21.420Z",
  "issues": [
   {
    "number": 1231,
@@ -311,24 +311,6 @@
     "https://github.com/itzg/docker-minecraft-server/issues/3869",
     "https://github.com/itzg/docker-minecraft-server/blob/HEAD/README.md",
     "https://readthedocs.org/projects/docker-minecraft-server/badge/?version=latest"
-   ]
-  },
-  {
-   "number": 3922,
-   "title": "Add \"ignore failed upgrades\" option for at least Modrinth",
-   "url": "https://github.com/itzg/docker-minecraft-server/issues/3922",
-   "labels": [
-    "enhancement",
-    "help wanted"
-   ],
-   "updatedAt": "2026-12-14T20:24:19Z",
-   "checkedAt": "2026-12-17T18:28:08.204Z",
-   "verdict": "discard",
-   "reason": "PR #4442 by @hanming5 is already open against this issue",
-   "evidence": [
-    "https://github.com/itzg/docker-minecraft-server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/itzg/docker-minecraft-server/pull/4442",
-    "https://github.com/itzg/mc-image-helper/pull/969"
    ]
   },
   {

@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 105362,
  "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
- "visitedAt": "2026-12-20T18:28:15.376Z",
+ "visitedAt": "2026-12-23T23:01:21.420Z",
  "issues": [
   {
    "number": 351,
@@ -497,19 +497,17 @@
     "Issue-Bug",
     "Area-TerminalControl",
     "Product-Terminal",
+    "In-PR",
     "Priority-2"
    ],
-   "updatedAt": "2026-11-16T22:24:41Z",
-   "checkedAt": "2026-11-19T03:33:09.404Z",
-   "verdict": "reservations",
-   "reason": "PR #7883 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
+   "updatedAt": "2026-12-22T16:22:57Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "verdict": "discard",
+   "reason": "PR #21102 by @immortalxmachine is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/pull/7883",
-    "https://github.com/microsoft/terminal/issues/5366",
-    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
-    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
-    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
+    "https://github.com/microsoft/terminal/pull/21102",
+    "https://github.com/microsoft/terminal/pull/7883"
    ]
   },
   {
@@ -1454,13 +1452,16 @@
     "In-PR",
     "Priority-3"
    ],
-   "updatedAt": "2026-12-01T07:18:03Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "PR #21000 by @dheerajc8073 is already open against this issue",
+   "updatedAt": "2026-12-23T22:28:41Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "verdict": "reservations",
+   "reason": "open 49 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+2 more)",
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/pull/21000"
+    "https://github.com/microsoft/terminal/issues/14479",
+    "https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022",
+    "https://github.com/microsoft/terminal/blob/HEAD/README.md",
+    "https://github.com/microsoft/terminal/blob/HEAD/AGENTS.md"
    ]
   },
   {
@@ -1559,16 +1560,16 @@
     "Issue-Bug",
     "Area-UserInterface",
     "Product-Terminal",
+    "In-PR",
     "Priority-2"
    ],
-   "updatedAt": "2026-04-09T18:12:14Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
+   "updatedAt": "2026-12-23T12:01:13Z",
+   "checkedAt": "2026-12-23T23:01:21.420Z",
    "verdict": "discard",
-   "reason": "PR #11111 by @DHowett is already open against this issue",
+   "reason": "PR #21112 by @ychph is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/terminal/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/terminal/issues/11111",
-    "https://github.com/microsoft/terminal/issues/14799"
+    "https://github.com/microsoft/terminal/pull/21112"
    ]
   },
   {
