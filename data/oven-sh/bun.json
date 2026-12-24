@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 96744,
  "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
- "visitedAt": "2026-12-17T22:49:58.603Z",
+ "visitedAt": "2026-12-24T23:29:11.370Z",
  "issues": [
   {
    "number": 2467,
@@ -205,10 +205,11 @@
     "cli"
    ],
    "updatedAt": "2026-12-12T08:19:09Z",
-   "checkedAt": "2026-12-17T22:49:58.603Z",
-   "verdict": "viable",
-   "reason": "no blockers found — but read the thread before you start",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
+   "verdict": "reservations",
+   "reason": "only 14% of recently closed PRs were merged — most contributions get rejected or abandoned here",
    "evidence": [
+    "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/oven-sh/bun/issues/8939",
     "https://github.com/oven-sh/bun/blob/HEAD/CONTRIBUTING.md",
@@ -283,16 +284,14 @@
     "cli",
     "confirmed bug"
    ],
-   "updatedAt": "2026-11-30T06:33:01Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "only 2% of recently closed PRs were merged — most contributions get rejected or abandoned here (+1 more)",
+   "updatedAt": "2026-12-20T20:19:42Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
+   "verdict": "discard",
+   "reason": "PR #51658 by @EAnge1o is already open against this issue",
    "evidence": [
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/oven-sh/bun/issues/13196",
-    "https://github.com/oven-sh/bun/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/oven-sh/bun/blob/HEAD/README.md"
+    "https://github.com/oven-sh/bun/pull/51658"
    ]
   },
   {
@@ -424,19 +423,22 @@
    "labels": [
     "bug",
     "good first issue",
-    "console"
+    "console",
+    "confirmed bug"
    ],
-   "updatedAt": "2026-09-01T06:40:40Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #36514 by @robobun is already open against this issue",
+   "updatedAt": "2026-12-22T22:04:22Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
+   "verdict": "reservations",
+   "reason": "only 14% of recently closed PRs were merged — most contributions get rejected or abandoned here (+3 more)",
    "evidence": [
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/oven-sh/bun/pull/36514",
-    "https://github.com/oven-sh/bun/pull/47861",
     "https://github.com/oven-sh/bun/pull/31169",
-    "https://github.com/oven-sh/bun/pull/32105"
+    "https://github.com/oven-sh/bun/pull/32105",
+    "https://github.com/oven-sh/bun/issues/18324#issuecomment-5489957089",
+    "https://github.com/oven-sh/bun/issues/18324",
+    "https://github.com/oven-sh/bun/blob/HEAD/CONTRIBUTING.md",
+    "https://github.com/oven-sh/bun/blob/HEAD/README.md"
    ]
   },
   {

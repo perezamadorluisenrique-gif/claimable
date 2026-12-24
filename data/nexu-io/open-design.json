@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 106999,
  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
- "visitedAt": "2026-12-23T23:01:21.420Z",
+ "visitedAt": "2026-12-24T23:29:11.370Z",
  "issues": [
   {
    "number": 789,
@@ -2467,8 +2467,8 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-19T09:31:28Z",
-   "checkedAt": "2026-12-19T12:32:04.784Z",
+   "updatedAt": "2026-12-24T11:15:32Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://docs.anthropic.com/en/docs/claude-code/skills) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
    "evidence": [
@@ -2794,8 +2794,8 @@
     "help wanted",
     "feature"
    ],
-   "updatedAt": "2026-12-23T16:49:22Z",
-   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "updatedAt": "2026-12-24T22:42:51Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
    "verdict": "discard",
    "reason": "PR #10090 by @runshouse is already open against this issue",
    "evidence": [
@@ -2811,16 +2811,13 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-23T17:46:48Z",
-   "checkedAt": "2026-12-23T23:01:21.420Z",
-   "verdict": "reservations",
-   "reason": "3 paths named in the issue do not exist on `open-design`'s default branch — that is unlisted work: plan.html, api/import/claude-design, docs/a.txt (+2 more)",
+   "updatedAt": "2026-12-24T06:06:09Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
+   "verdict": "discard",
+   "reason": "PR #10107 by @vijaykiran06 is already open against this issue",
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/issues/10077",
-    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
-    "https://docs.anthropic.com/en/docs/claude-code/skills"
+    "https://github.com/nexu-io/open-design/pull/10107"
    ]
   },
   {
@@ -2831,16 +2828,14 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-23T15:11:06Z",
-   "checkedAt": "2026-12-23T23:01:21.420Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.anthropic.com/en/docs/claude-code/skills) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-24T05:53:50Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
+   "verdict": "discard",
+   "reason": "already assigned to @vijaykiran06",
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nexu-io/open-design/issues/10088",
-    "https://github.com/nexu-io/open-design/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/nexu-io/open-design/blob/HEAD/.github/AGENTS.md",
-    "https://docs.anthropic.com/en/docs/claude-code/skills"
+    "https://github.com/nexu-io/open-design/issues/10088#issuecomment-8022496381"
    ]
   }
  ]

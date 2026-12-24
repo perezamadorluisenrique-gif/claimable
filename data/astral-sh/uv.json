@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 91851,
  "description": "An extremely fast Python package and project manager, written in Rust.",
- "visitedAt": "2026-12-17T22:49:58.603Z",
+ "visitedAt": "2026-12-24T23:29:11.370Z",
  "issues": [
   {
    "number": 411,
@@ -175,25 +175,6 @@
    "evidence": [
     "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/astral-sh/uv/pull/23726"
-   ]
-  },
-  {
-   "number": 4291,
-   "title": "Support `UV_ONLY_BINARY` and `UV_NO_BINARY` environment variables",
-   "url": "https://github.com/astral-sh/uv/issues/4291",
-   "labels": [
-    "help wanted",
-    "area:configuration"
-   ],
-   "updatedAt": "2026-12-09T21:43:00Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
-   "verdict": "discard",
-   "reason": "PR #20310 by @09Catho is already open against this issue",
-   "evidence": [
-    "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/astral-sh/uv/pull/20310",
-    "https://github.com/astral-sh/uv-dev/pull/141",
-    "https://github.com/astral-sh/uv/pull/11399"
    ]
   },
   {
@@ -877,8 +858,8 @@
     "help wanted",
     "internal"
    ],
-   "updatedAt": "2026-09-16T15:13:54Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-12-21T19:18:23Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
    "verdict": "discard",
    "reason": "PR #15001 by @Zaloog is already open against this issue",
    "evidence": [
@@ -887,11 +868,11 @@
     "https://github.com/astral-sh/uv/pull/16388",
     "https://github.com/astral-sh/uv-dev/pull/1039",
     "https://github.com/astral-sh/uv-dev/pull/1389",
+    "https://github.com/astral-sh/uv/pull/23974",
     "https://github.com/astral-sh/uv/pull/15937",
     "https://github.com/astral-sh/uv/pull/16031",
     "https://github.com/astral-sh/uv/pull/16040",
-    "https://github.com/astral-sh/uv/pull/16109",
-    "https://github.com/astral-sh/uv/pull/16223"
+    "https://github.com/astral-sh/uv/pull/16109"
    ]
   },
   {
@@ -984,26 +965,6 @@
     "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/astral-sh/uv/pull/21933",
     "https://github.com/astral-sh/uv/pull/16889"
-   ]
-  },
-  {
-   "number": 16721,
-   "title": "Ensure all tests which install managed Python versions use the cache",
-   "url": "https://github.com/astral-sh/uv/issues/16721",
-   "labels": [
-    "help wanted",
-    "internal",
-    "internal:testing"
-   ],
-   "updatedAt": "2025-11-13T14:16:17Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://trio.readthedocs.io/\">Trio</a>'s) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/astral-sh/uv/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/astral-sh/uv/issues/16721",
-    "https://github.com/astral-sh/uv/blob/HEAD/CONTRIBUTING.md",
-    "https://trio.readthedocs.io/\">Trio</a>'s"
    ]
   },
   {

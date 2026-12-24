@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 67610,
  "description": "The Prometheus monitoring system and time series database.",
- "visitedAt": "2026-12-17T22:49:58.603Z",
+ "visitedAt": "2026-12-24T23:29:11.370Z",
  "issues": [
   {
    "number": 667,
@@ -594,16 +594,13 @@
     "not-as-easy-as-it-looks",
     "kind/feature"
    ],
-   "updatedAt": "2025-10-27T15:16:51Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/prometheus/prometheus/wiki/Label-Names-and-Descriptions) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-20T10:09:23Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
+   "verdict": "discard",
+   "reason": "@SoulPancake claimed it 5 days ago",
    "evidence": [
     "https://github.com/prometheus/prometheus/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/prometheus/prometheus/issues/9850",
-    "https://github.com/prometheus/prometheus/blob/HEAD/README.md",
-    "https://github.com/prometheus/prometheus/wiki/Label-Names-and-Descriptions",
-    "https://github.com/prometheus/prometheus/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/prometheus/prometheus/issues/9850#issuecomment-7884753913"
    ]
   },
   {
@@ -1014,8 +1011,8 @@
     "help wanted",
     "component/tsdb"
    ],
-   "updatedAt": "2024-11-05T11:43:03Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-23T18:32:36Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
    "verdict": "discard",
    "reason": "PR #14762 by @anarcat is already open against this issue",
    "evidence": [

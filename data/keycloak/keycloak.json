@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-23T23:01:21.420Z",
+ "visitedAt": "2026-12-24T23:29:11.370Z",
  "issues": [
   {
    "number": 9769,
@@ -1854,16 +1854,13 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-22T17:36:25Z",
-   "checkedAt": "2026-12-22T22:00:28.503Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "updatedAt": "2026-12-24T08:26:53Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
+   "verdict": "discard",
+   "reason": "@sathiya6060 claimed it yesterday",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/55740",
-    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
-    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
-    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/keycloak/keycloak/issues/55740#issuecomment-8026532204"
    ]
   },
   {
@@ -2257,13 +2254,13 @@
     "status/auto-expire",
     "status/auto-bump"
    ],
-   "updatedAt": "2026-12-23T20:43:27Z",
-   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "updatedAt": "2026-12-24T09:19:29Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
    "verdict": "discard",
-   "reason": "@buketcoban claimed it today",
+   "reason": "PR #56571 by @buketcoban is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/56391#issuecomment-8008152016"
+    "https://github.com/keycloak/keycloak/pull/56571"
    ]
   },
   {
@@ -2365,8 +2362,8 @@
     "help wanted",
     "team/cloud-native"
    ],
-   "updatedAt": "2026-12-23T19:59:26Z",
-   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "updatedAt": "2026-12-24T14:03:06Z",
+   "checkedAt": "2026-12-24T23:29:11.370Z",
    "verdict": "discard",
    "reason": "PR #56553 by @abhilashp44 is already open against this issue",
    "evidence": [
