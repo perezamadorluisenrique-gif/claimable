@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 41578,
  "description": "The java implementation of Apache Dubbo. An RPC and microservice framework.",
- "visitedAt": "2026-12-17T05:56:38.234Z",
+ "visitedAt": "2026-12-24T11:32:39.210Z",
  "issues": [
   {
    "number": 1923,
@@ -65,24 +65,6 @@
    ]
   },
   {
-   "number": 11789,
-   "title": "Dubbo3.2.0-beta.5 proxyless mesh模式测试流量路由未成功",
-   "url": "https://github.com/apache/dubbo/issues/11789",
-   "labels": [
-    "help wanted"
-   ],
-   "updatedAt": "2024-04-22T09:18:58Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/apache/dubbo/issues/11789",
-    "https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide",
-    "https://github.com/apache/dubbo/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 12014,
    "title": "当接口调用传参为对象时引发一个序列化白名单的错误，提示让我把类加入白名单，要怎么操作？",
    "url": "https://github.com/apache/dubbo/issues/12014",
@@ -115,6 +97,23 @@
    "evidence": [
     "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/apache/dubbo/issues/14566"
+   ]
+  },
+  {
+   "number": 12302,
+   "title": "dubbo使用元数据中心，zookeeper地址如果太长，会报错Failed to save service store file",
+   "url": "https://github.com/apache/dubbo/issues/12302",
+   "labels": [
+    "type/bug",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-24T00:33:46Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "PR #16848 by @archit15singh is already open against this issue",
+   "evidence": [
+    "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/apache/dubbo/pull/16848"
    ]
   },
   {
@@ -525,14 +524,17 @@
     "good first issue",
     "component/samples"
    ],
-   "updatedAt": "2026-12-04T03:01:39Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "updatedAt": "2026-12-17T07:48:54Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #1298 by @Fusob2077 is already open against this issue",
    "evidence": [
     "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/apache/dubbo-samples/pull/1298",
-    "https://github.com/apache/dubbo-samples/pull/1305"
+    "https://github.com/apache/dubbo-samples/pull/1305",
+    "https://github.com/apache/dubbo-samples/pull/1315",
+    "https://github.com/apache/dubbo-samples/pull/1316",
+    "https://github.com/apache/dubbo-samples/pull/1317"
    ]
   },
   {
@@ -1269,8 +1271,8 @@
    "labels": [
     "help wanted"
    ],
-   "updatedAt": "2026-10-19T13:35:07Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
+   "updatedAt": "2026-12-22T11:11:50Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #16525 by @hehuang139 is already open against this issue",
    "evidence": [
@@ -1383,8 +1385,8 @@
    "labels": [
     "help wanted"
    ],
-   "updatedAt": "2026-12-15T08:54:03Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "updatedAt": "2026-12-22T11:09:36Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #16728 by @subingbo is already open against this issue",
    "evidence": [

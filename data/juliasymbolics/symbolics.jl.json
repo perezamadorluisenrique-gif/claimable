@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1542,
  "description": "Symbolic programming for the next generation of numerical software",
- "visitedAt": "2026-12-23T10:10:45.728Z",
+ "visitedAt": "2026-12-24T11:32:39.210Z",
  "issues": [
   {
    "number": 13,
@@ -165,14 +165,15 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-20T04:09:49Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "updatedAt": "2026-12-23T17:07:56Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://docs.sciml.ai/Symbolics/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
     "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223",
-    "https://docs.sciml.ai/Symbolics/stable/"
+    "https://docs.sciml.ai/Symbolics/stable/",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/blob/HEAD/AGENTS.md"
    ]
   }
  ]

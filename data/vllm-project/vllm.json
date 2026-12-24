@@ -4,7 +4,7 @@
  "language": "Python",
  "stars": 96681,
  "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
- "visitedAt": "2026-12-17T05:56:38.234Z",
+ "visitedAt": "2026-12-24T11:32:39.210Z",
  "issues": [
   {
    "number": 16353,
@@ -87,16 +87,19 @@
     "feature request",
     "unstale"
    ],
-   "updatedAt": "2026-12-15T14:29:13Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
-   "verdict": "discard",
-   "reason": "@Aaaabbabsbsbsbsbs claimed it 2 days ago",
+   "updatedAt": "2026-12-20T14:39:44Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "reservations",
+   "reason": "PR #25832 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+3 more)",
    "evidence": [
     "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/vllm-project/vllm/pull/25832",
     "https://github.com/vllm-project/vllm/issues/23957#issuecomment-3239699383",
-    "https://github.com/vllm-project/vllm/issues/23957#issuecomment-7738325913",
-    "https://github.com/vllm-project/vllm/issues/23957#issuecomment-6595304120"
+    "https://github.com/vllm-project/vllm/issues/23957#issuecomment-7888621271",
+    "https://github.com/vllm-project/vllm/issues/23957#issuecomment-6595304120",
+    "https://github.com/vllm-project/vllm/issues/23957",
+    "https://docs.vllm.ai/en/latest/",
+    "https://github.com/vllm-project/vllm/blob/HEAD/README.md"
    ]
   },
   {
@@ -107,8 +110,8 @@
     "good first issue",
     "RFC"
    ],
-   "updatedAt": "2026-12-12T05:45:35Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "updatedAt": "2026-12-22T13:01:21Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #28582 by @NargiT is already open against this issue",
    "evidence": [
@@ -158,8 +161,8 @@
     "feature request",
     "batch-invariance"
    ],
-   "updatedAt": "2026-12-15T12:56:40Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "updatedAt": "2026-12-24T01:36:50Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "already assigned to @bwasti, @PaulZhang12, @yewentao256, @sfeng33",
    "evidence": [
@@ -274,8 +277,8 @@
     "RFC",
     "keep-open"
    ],
-   "updatedAt": "2026-11-04T17:52:24Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-19T08:39:41Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "already assigned to @rafvasq",
    "evidence": [
@@ -384,12 +387,11 @@
     "good first issue",
     "feature request"
    ],
-   "updatedAt": "2026-12-04T05:26:05Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "updatedAt": "2026-12-18T06:35:52Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #1 by @chf003 is already open against this issue",
    "evidence": [
-    "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/chf003/vllm/pull/1",
     "https://github.com/vllm-project/vllm/pull/57538",
@@ -409,8 +411,8 @@
     "multi-modality",
     "kimi"
    ],
-   "updatedAt": "2026-12-16T13:54:54Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "updatedAt": "2026-12-24T10:04:55Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #44394 by @harsha20032020 is already open against this issue",
    "evidence": [
@@ -452,12 +454,11 @@
    "labels": [
     "help wanted"
    ],
-   "updatedAt": "2026-12-04T10:42:28Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "updatedAt": "2026-12-20T14:17:40Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #57315 by @LinzeShi is already open against this issue",
    "evidence": [
-    "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/vllm-project/vllm/pull/57315",
     "https://github.com/huggingface/transformers/pull/45326",
@@ -466,7 +467,8 @@
     "https://github.com/vllm-project/vllm/pull/44349",
     "https://github.com/vllm-project/vllm/pull/45042",
     "https://github.com/vllm-project/vllm/pull/55588",
-    "https://github.com/vllm-project/vllm/pull/55728"
+    "https://github.com/vllm-project/vllm/pull/55728",
+    "https://github.com/vllm-project/vllm/pull/55767"
    ]
   },
   {
@@ -569,6 +571,25 @@
     "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/flashinfer-ai/flashinfer/pull/3931"
+   ]
+  },
+  {
+   "number": 77160,
+   "title": "[Tracking][Help Wanted] Zero overhead for OffloadingConnector",
+   "url": "https://github.com/vllm-project/vllm/issues/77160",
+   "labels": [
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-24T10:23:51Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "PR #77195 by @Etelis is already open against this issue",
+   "evidence": [
+    "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/vllm-project/vllm/pull/77195",
+    "https://github.com/vllm-project/vllm/pull/77225",
+    "https://github.com/vllm-project/vllm/pull/77480",
+    "https://github.com/vllm-project/vllm/pull/77496"
    ]
   }
  ]

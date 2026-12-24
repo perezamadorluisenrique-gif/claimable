@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 195263,
  "description": "Visual Studio Code",
- "visitedAt": "2026-12-17T05:56:38.234Z",
+ "visitedAt": "2026-12-24T11:32:39.210Z",
  "issues": [
   {
    "number": 164,
@@ -363,6 +363,24 @@
    ]
   },
   {
+   "number": 123786,
+   "title": "Allow specifying an icon for config enums",
+   "url": "https://github.com/microsoft/vscode/issues/123786",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "config"
+   ],
+   "updatedAt": "2026-12-17T11:37:03Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "PR #301136 by @locactus is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/301136"
+   ]
+  },
+  {
    "number": 132085,
    "title": "Editor hint in new file can't be reached by tabbing",
    "url": "https://github.com/microsoft/vscode/issues/132085",
@@ -389,12 +407,13 @@
    "title": "Deleted files from explorer should match styling from deletions on disk",
    "url": "https://github.com/microsoft/vscode/issues/135792",
    "labels": [
+    "bug",
     "help wanted",
     "polish",
     "scm"
    ],
-   "updatedAt": "2026-11-27T05:40:54Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-17T16:12:40Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #350619 by @njrkay is already open against this issue",
    "evidence": [
@@ -563,25 +582,6 @@
    ]
   },
   {
-   "number": 145890,
-   "title": "Resize editor pane left/right/up/down keybindings",
-   "url": "https://github.com/microsoft/vscode/issues/145890",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "workbench-editor-grid"
-   ],
-   "updatedAt": "2026-09-03T12:12:03Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #296358 by @murataslan1 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/296358",
-    "https://github.com/microsoft/vscode/pull/337462"
-   ]
-  },
-  {
    "number": 147688,
    "title": "Adopt `LSItemContentTypes` over `CFBundleTypeOSTypes`",
    "url": "https://github.com/microsoft/vscode/issues/147688",
@@ -704,24 +704,6 @@
     "https://github.com/microsoft/vscode/pull/300900",
     "https://github.com/microsoft/vscode/pull/320540",
     "https://github.com/microsoft/vscode/pull/170870"
-   ]
-  },
-  {
-   "number": 172127,
-   "title": "Make \"Go to match\" more discoverable",
-   "url": "https://github.com/microsoft/vscode/issues/172127",
-   "labels": [
-    "help wanted",
-    "polish",
-    "editor-find"
-   ],
-   "updatedAt": "2026-07-18T10:38:50Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #305716 by @yogeshwaran-c is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/305716"
    ]
   },
   {
@@ -1146,6 +1128,25 @@
    ]
   },
   {
+   "number": 227229,
+   "title": "When \"comment\" text box is focused and \"Review Pull Request\" panel is in a sidebar, `sideBarFocus` does not get set to `true`",
+   "url": "https://github.com/microsoft/vscode/issues/227229",
+   "labels": [
+    "bug",
+    "help wanted",
+    "webview-views"
+   ],
+   "updatedAt": "2026-12-17T11:20:57Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "already assigned to @mjbvz",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/227229",
+    "https://github.com/microsoft/vscode/issues/227229#issuecomment-7804268508"
+   ]
+  },
+  {
    "number": 227849,
    "title": "ctrl+z / ctrl+shift+z (undo/redo) not working for input elements when a custom editor is open",
    "url": "https://github.com/microsoft/vscode/issues/227849",
@@ -1325,24 +1326,6 @@
    ]
   },
   {
-   "number": 241405,
-   "title": "Window title bar remains in -inFocus color even when multiple windows open at the same time.",
-   "url": "https://github.com/microsoft/vscode/issues/241405",
-   "labels": [
-    "bug",
-    "help wanted",
-    "titlebar"
-   ],
-   "updatedAt": "2026-09-23T22:39:18Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @benibenj",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/241405"
-   ]
-  },
-  {
    "number": 242399,
    "title": "VSCode maximized window shifted right and bottom - on WSL2 Linux",
    "url": "https://github.com/microsoft/vscode/issues/242399",
@@ -1434,35 +1417,16 @@
     "bug",
     "help wanted",
     "accessibility",
+    "workbench-electron",
     "regression"
    ],
-   "updatedAt": "2026-09-07T21:28:26Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-17T11:25:14Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "already assigned to @meganrogge, @aiday-mar",
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/247522"
-   ]
-  },
-  {
-   "number": 247936,
-   "title": "No option for commit --amend if working with detached HEAD",
-   "url": "https://github.com/microsoft/vscode/issues/247936",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git",
-    "team-low-hanging"
-   ],
-   "updatedAt": "2026-11-23T15:15:43Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "PR #305034 by @Sathvik-Chowdary-Veerapaneni is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/305034",
-    "https://github.com/microsoft/vscode/pull/350046"
    ]
   },
   {
@@ -1557,6 +1521,24 @@
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/252076",
     "https://github.com/microsoft/vscode/issues/252076#issuecomment-3218501003"
+   ]
+  },
+  {
+   "number": 252667,
+   "title": "Update GitHub Issue Notebooks due to GitHub issue query breaking change",
+   "url": "https://github.com/microsoft/vscode/issues/252667",
+   "labels": [
+    "bug",
+    "help wanted",
+    "engineering"
+   ],
+   "updatedAt": "2026-12-18T13:46:42Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "PR #317552 by @haneel-kumar is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/317552"
    ]
   },
   {
@@ -1691,8 +1673,8 @@
     "help wanted",
     "git"
    ],
-   "updatedAt": "2026-12-14T15:43:06Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "updatedAt": "2026-12-17T09:24:13Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #292153 by @Pengkun-ZHU is already open against this issue",
    "evidence": [
@@ -1737,6 +1719,26 @@
    ]
   },
   {
+   "number": 267568,
+   "title": "VSCode Integrated Terminal IME Issue",
+   "url": "https://github.com/microsoft/vscode/issues/267568",
+   "labels": [
+    "bug",
+    "help wanted",
+    "upstream",
+    "upstream-issue-linked",
+    "terminal-input"
+   ],
+   "updatedAt": "2026-12-22T08:39:01Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "already assigned to @anthonykim1",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/267568"
+   ]
+  },
+  {
    "number": 268378,
    "title": "ParseError: KaTeX parse error: Expected 'EOF', got '#'",
    "url": "https://github.com/microsoft/vscode/issues/268378",
@@ -1757,6 +1759,25 @@
    ]
   },
   {
+   "number": 270409,
+   "title": "Git - Initiate code review from commit in graph",
+   "url": "https://github.com/microsoft/vscode/issues/270409",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "git",
+    "team-low-hanging"
+   ],
+   "updatedAt": "2026-12-17T19:16:52Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "PR #320547 by @arnavnagzirkar is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/320547"
+   ]
+  },
+  {
    "number": 271120,
    "title": "Missing Image Zoom Status Bar When Viewing Images Locally",
    "url": "https://github.com/microsoft/vscode/issues/271120",
@@ -1771,28 +1792,6 @@
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/271120"
-   ]
-  },
-  {
-   "number": 272761,
-   "title": "typescript.tsdk not resolved correctly when it starts with the same name as the parent directory",
-   "url": "https://github.com/microsoft/vscode/issues/272761",
-   "labels": [
-    "bug",
-    "help wanted",
-    "typescript"
-   ],
-   "updatedAt": "2026-11-28T09:20:25Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
-   "verdict": "discard",
-   "reason": "PR #295060 by @shtse8 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/295060",
-    "https://github.com/microsoft/vscode/pull/305215",
-    "https://github.com/microsoft/vscode/pull/329962",
-    "https://github.com/microsoft/vscode/pull/350834",
-    "https://github.com/mwskwong/mwskwong.com/pull/71"
    ]
   },
   {

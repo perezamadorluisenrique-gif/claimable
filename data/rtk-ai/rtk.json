@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 86093,
  "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
- "visitedAt": "2026-12-17T05:56:38.234Z",
+ "visitedAt": "2026-12-24T11:32:39.210Z",
  "issues": [
   {
    "number": 294,
@@ -132,6 +132,27 @@
    ]
   },
   {
+   "number": 725,
+   "title": "feat: version check notification (no auto-update)",
+   "url": "https://github.com/rtk-ai/rtk/issues/725",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "P2-important",
+    "effort-medium",
+    "priority:low",
+    "area:cli"
+   ],
+   "updatedAt": "2026-12-18T16:39:35Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "PR #5442 by @pszymkowiak is already open against this issue",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/pull/5442"
+   ]
+  },
+  {
    "number": 845,
    "title": "Feature: add support for kiro-cli",
    "url": "https://github.com/rtk-ai/rtk/issues/845",
@@ -188,16 +209,13 @@
     "priority:low",
     "area:cli"
    ],
-   "updatedAt": "2026-10-31T17:08:29Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "reservations",
-   "reason": "only 22% of recently closed PRs were merged — most contributions get rejected or abandoned here",
+   "updatedAt": "2026-12-24T06:17:46Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "PR #5442 by @pszymkowiak is already open against this issue",
    "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/issues/995",
-    "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
+    "https://github.com/rtk-ai/rtk/pull/5442"
    ]
   },
   {
@@ -586,6 +604,27 @@
    ]
   },
   {
+   "number": 1904,
+   "title": "Add support for systemctl, python3, ssh, adb, pgrep, pactl, xrandr, pkill",
+   "url": "https://github.com/rtk-ai/rtk/issues/1904",
+   "labels": [
+    "enhancement",
+    "help wanted",
+    "area:cli",
+    "priority:medium",
+    "platform:linux"
+   ],
+   "updatedAt": "2026-12-21T15:27:34Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "PR #5577 by @kosiara is already open against this issue",
+   "evidence": [
+    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/rtk-ai/rtk/pull/5577",
+    "https://github.com/rtk-ai/rtk/pull/5578"
+   ]
+  },
+  {
    "number": 1954,
    "title": "semgrep: filesystem-deletion rule lacks paths:exclude for src/hooks/",
    "url": "https://github.com/rtk-ai/rtk/issues/1954",
@@ -650,26 +689,6 @@
     "https://github.com/rtk-ai/rtk/issues/1994",
     "https://github.com/rtk-ai/rtk/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/rtk-ai/rtk/blob/HEAD/README.md"
-   ]
-  },
-  {
-   "number": 2136,
-   "title": "Feature Request: Support for Grok Build CLI",
-   "url": "https://github.com/rtk-ai/rtk/issues/2136",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "priority:low",
-    "area:cli",
-    "needs-info"
-   ],
-   "updatedAt": "2026-09-24T02:47:20Z",
-   "checkedAt": "2026-12-07T11:37:27.583Z",
-   "verdict": "discard",
-   "reason": "PR #4074 by @jamescazzetta is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/4074"
    ]
   },
   {
@@ -1027,12 +1046,11 @@
     "priority:high",
     "area:cli"
    ],
-   "updatedAt": "2026-11-28T17:49:01Z",
-   "checkedAt": "2026-12-01T02:14:09.053Z",
+   "updatedAt": "2026-12-20T23:12:37Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #4253 by @BeeKnown is already open against this issue",
    "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/4253",
     "https://github.com/rtk-ai/rtk/pull/4544"
@@ -2386,27 +2404,6 @@
    ]
   },
   {
-   "number": 4362,
-   "title": "rtk go test -C DIR fails: -json is injected before -C",
-   "url": "https://github.com/rtk-ai/rtk/issues/4362",
-   "labels": [
-    "bug",
-    "good first issue",
-    "priority:high",
-    "area:cli"
-   ],
-   "updatedAt": "2026-09-30T13:46:48Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
-   "verdict": "discard",
-   "reason": "PR #3520 by @LimJiAn is already open against this issue",
-   "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/rtk-ai/rtk/pull/3520",
-    "https://github.com/rtk-ai/rtk/pull/4495"
-   ]
-  },
-  {
    "number": 4365,
    "title": "Add support for launchctl (macOS service management, no equivalent request yet)",
    "url": "https://github.com/rtk-ai/rtk/issues/4365",
@@ -3183,12 +3180,11 @@
     "area:cli",
     "platform:windows"
    ],
-   "updatedAt": "2026-10-27T12:29:36Z",
-   "checkedAt": "2026-11-11T22:03:46.308Z",
+   "updatedAt": "2026-12-24T06:46:06Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "discard",
    "reason": "PR #4626 by @qwist1233-cpu is already open against this issue",
    "evidence": [
-    "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/rtk-ai/rtk/pull/4626"
    ]

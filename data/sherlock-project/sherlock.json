@@ -4,7 +4,7 @@
  "language": "Python",
  "stars": 108643,
  "description": "Hunt down social media accounts by username across social networks",
- "visitedAt": "2026-12-17T05:56:38.234Z",
+ "visitedAt": "2026-12-24T11:32:39.210Z",
  "issues": [
   {
    "number": 2547,
@@ -15,12 +15,11 @@
     "good first issue",
     "false positive"
    ],
-   "updatedAt": "2025-10-02T23:40:27Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-20T16:35:42Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
    "verdict": "reservations",
-   "reason": "only 18% of recently closed PRs were merged — most contributions get rejected or abandoned here (+1 more)",
+   "reason": "open 15 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say",
    "evidence": [
-    "https://github.com/sherlock-project/sherlock/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/sherlock-project/sherlock/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/sherlock-project/sherlock/issues/2547"
    ]

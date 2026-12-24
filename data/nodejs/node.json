@@ -4,7 +4,7 @@
  "language": "JavaScript",
  "stars": 123459,
  "description": "Node.js JavaScript runtime ✨🐢🚀✨",
- "visitedAt": "2026-12-17T05:56:38.234Z",
+ "visitedAt": "2026-12-24T11:32:39.210Z",
  "issues": [
   {
    "number": 12606,
@@ -213,15 +213,16 @@
     "buffer",
     "regression"
    ],
-   "updatedAt": "2026-10-14T03:01:24Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "reservations",
-   "reason": "PR #164 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
+   "updatedAt": "2026-12-23T23:06:08Z",
+   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "verdict": "discard",
+   "reason": "PR #67987 by @rajendra0000 is already open against this issue",
    "evidence": [
     "https://github.com/nodejs/node/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/websockets/bufferutil/pull/164",
-    "https://github.com/nodejs/node/issues/55422#issuecomment-5492467816",
-    "https://github.com/nodejs/node/issues/55422"
+    "https://github.com/nodejs/node/pull/67987",
+    "https://github.com/nodejs/node/pull/68568",
+    "https://github.com/nodejs/node/pull/68580",
+    "https://github.com/websockets/bufferutil/pull/164"
    ]
   },
   {
