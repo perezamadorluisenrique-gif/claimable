@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 140823,
  "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
- "visitedAt": "2026-12-18T16:16:48.890Z",
+ "visitedAt": "2026-12-25T19:52:45.513Z",
  "issues": [
   {
    "number": 97,
@@ -41,14 +41,14 @@
     "Help Wanted",
     "Idea-New PowerToy"
    ],
-   "updatedAt": "2026-01-29T19:28:24Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
+   "updatedAt": "2026-12-23T18:54:31Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
-   "reason": "PR #51524 by @cal4 is already open against this issue",
+   "reason": "PR #48974 by @RushilJalal is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/51524",
     "https://github.com/microsoft/PowerToys/issues/48974",
+    "https://github.com/microsoft/PowerToys/issues/51524",
     "https://github.com/microsoft/PowerToys/issues/28769"
    ]
   },
@@ -122,13 +122,14 @@
     "Status-In progress",
     "Product-Image Resizer"
    ],
-   "updatedAt": "2026-12-08T13:34:23Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "updatedAt": "2026-12-25T14:28:23Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
    "reason": "PR #51434 by @dark13b is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/PowerToys/issues/51434",
+    "https://github.com/microsoft/PowerToys/issues/24698",
     "https://github.com/microsoft/PowerToys/issues/1934"
    ]
   },
@@ -283,16 +284,15 @@
     "Help Wanted",
     "Product-File Explorer"
    ],
-   "updatedAt": "2025-05-12T15:50:59Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
+   "updatedAt": "2026-12-25T15:34:24Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
-   "reason": "PR #39416 by @Aurel100 is already open against this issue",
+   "reason": "PR #17370 by @facusoto is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/17370",
     "https://github.com/microsoft/PowerToys/issues/39416",
-    "https://github.com/microsoft/PowerToys/issues/13419",
-    "https://github.com/microsoft/PowerToys/issues/50146",
-    "https://github.com/microsoft/PowerToys/issues/48004"
+    "https://github.com/microsoft/PowerToys/issues/13419"
    ]
   },
   {
@@ -1020,27 +1020,6 @@
    ]
   },
   {
-   "number": 20339,
-   "title": "Quick Accent Other Currency Keys",
-   "url": "https://github.com/microsoft/PowerToys/issues/20339",
-   "labels": [
-    "Idea-Enhancement",
-    "Help Wanted",
-    "Product-Quick Accent"
-   ],
-   "updatedAt": "2024-11-04T16:33:12Z",
-   "checkedAt": "2026-11-27T02:52:56.544Z",
-   "verdict": "reservations",
-   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/20339",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
    "number": 21375,
    "title": "Better labeling for Keyboard Manager Remap of NumPad non 0-9 keys",
    "url": "https://github.com/microsoft/PowerToys/issues/21375",
@@ -1121,6 +1100,42 @@
     "https://github.com/microsoft/PowerToys/issues/22547",
     "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
+   ]
+  },
+  {
+   "number": 23571,
+   "title": "No .tga support for Power Resize",
+   "url": "https://github.com/microsoft/PowerToys/issues/23571",
+   "labels": [
+    "Idea-Enhancement",
+    "Help Wanted",
+    "Status-In progress",
+    "Product-Image Resizer"
+   ],
+   "updatedAt": "2026-12-24T14:30:33Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
+   "verdict": "discard",
+   "reason": "PR #53060 by @ychph is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/pull/53060"
+   ]
+  },
+  {
+   "number": 23993,
+   "title": "network port usage app",
+   "url": "https://github.com/microsoft/PowerToys/issues/23993",
+   "labels": [
+    "Help Wanted",
+    "Idea-New PowerToy"
+   ],
+   "updatedAt": "2026-12-21T15:06:36Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
+   "verdict": "discard",
+   "reason": "PR #28769 by @crutkas is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/PowerToys/issues/28769"
    ]
   },
   {
@@ -1589,28 +1604,6 @@
    ]
   },
   {
-   "number": 35621,
-   "title": "Left hand nav - phase two for better discovery",
-   "url": "https://github.com/microsoft/PowerToys/issues/35621",
-   "labels": [
-    "Idea-Enhancement",
-    "Help Wanted",
-    "Product-Settings"
-   ],
-   "updatedAt": "2024-11-02T16:12:06Z",
-   "checkedAt": "2026-11-27T02:52:56.544Z",
-   "verdict": "reservations",
-   "reason": "PR #35559 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
-   "evidence": [
-    "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/pull/35559",
-    "https://github.com/microsoft/PowerToys/issues/35621",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
-   ]
-  },
-  {
    "number": 38007,
    "title": "Allow X in place of * for calculator",
    "url": "https://github.com/microsoft/PowerToys/issues/38007",
@@ -1644,15 +1637,13 @@
     "CmdPal-Inbox Extensions",
     "CmdPal - Shell"
    ],
-   "updatedAt": "2025-12-01T03:53:06Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
-   "verdict": "reservations",
-   "reason": "the project requires disclosing AI assistance: \"Label it clearly as AI\" — not optional; skipping it can sink the PR and your standing in the project",
+   "updatedAt": "2026-12-22T22:09:54Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
+   "verdict": "discard",
+   "reason": "already assigned to @jiripolasek",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/PowerToys/issues/38277",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
+    "https://github.com/microsoft/PowerToys/issues/38277"
    ]
   },
   {
@@ -1829,8 +1820,8 @@
     "Help Wanted",
     "Product-Text Extractor"
    ],
-   "updatedAt": "2026-12-17T13:50:44Z",
-   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "updatedAt": "2026-12-20T08:43:37Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
    "reason": "PR #28769 by @crutkas is already open against this issue",
    "evidence": [
@@ -1929,16 +1920,17 @@
     "Area-Enterprise",
     "Product-Awake"
    ],
-   "updatedAt": "2026-10-12T20:15:45Z",
-   "checkedAt": "2026-11-12T19:57:47.710Z",
+   "updatedAt": "2026-12-22T14:32:15Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @raihua 197 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+1 more)",
+   "reason": "1 stale claim, the most recent by @raihua 240 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+1 more)",
    "evidence": [
     "https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/PowerToys/issues/40546#issuecomment-4349190187",
     "https://github.com/microsoft/PowerToys/issues/40546",
     "https://github.com/microsoft/PowerToys/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md"
+    "https://github.com/microsoft/PowerToys/blob/HEAD/README.md",
+    "https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md"
    ]
   },
   {

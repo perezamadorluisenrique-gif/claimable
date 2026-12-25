@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 139828,
  "description": "The Go programming language",
- "visitedAt": "2026-12-22T16:50:40.449Z",
+ "visitedAt": "2026-12-25T19:52:45.513Z",
  "issues": [
   {
    "number": 7175,
@@ -50,8 +50,8 @@
     "compiler/runtime",
     "cgo"
    ],
-   "updatedAt": "2026-11-17T14:34:45Z",
-   "checkedAt": "2026-11-18T14:03:59.541Z",
+   "updatedAt": "2026-12-22T20:24:15Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -629,24 +629,6 @@
    ]
   },
   {
-   "number": 51305,
-   "title": "make.bash: clarify that CGO_ENABLED=0 sets default into resulting compiler",
-   "url": "https://github.com/golang/go/issues/51305",
-   "labels": [
-    "Documentation",
-    "help wanted",
-    "NeedsFix",
-    "cgo"
-   ],
-   "updatedAt": "2026-10-27T03:09:36Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 53532,
    "title": "cmd/go: `go build` fails to read vcs info when .git is owned by a different user",
    "url": "https://github.com/golang/go/issues/53532",
@@ -775,8 +757,8 @@
     "gopls",
     "Analysis"
    ],
-   "updatedAt": "2026-12-12T08:20:51Z",
-   "checkedAt": "2026-12-13T08:37:12.222Z",
+   "updatedAt": "2026-12-22T22:32:22Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -864,24 +846,6 @@
     "compiler/runtime"
    ],
    "updatedAt": "2026-11-04T14:39:36Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 62541,
-   "title": "runtime: deadlock while stopping the world (most recently openbsd/amd64)",
-   "url": "https://github.com/golang/go/issues/62541",
-   "labels": [
-    "help wanted",
-    "OS-OpenBSD",
-    "NeedsInvestigation",
-    "compiler/runtime"
-   ],
-   "updatedAt": "2026-10-27T13:44:31Z",
    "checkedAt": "2026-11-11T15:17:00.117Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
@@ -1182,6 +1146,24 @@
    ]
   },
   {
+   "number": 77338,
+   "title": "x/debug/dwtest: 10 TestDwarfVariableLocations subtests fail",
+   "url": "https://github.com/golang/go/issues/77338",
+   "labels": [
+    "help wanted",
+    "NeedsFix",
+    "compiler/runtime",
+    "BugReport"
+   ],
+   "updatedAt": "2026-12-22T21:43:07Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 78342,
    "title": "cmd/compile: exponential compile-time with nested generic instantiations",
    "url": "https://github.com/golang/go/issues/78342",
@@ -1193,6 +1175,24 @@
    ],
    "updatedAt": "2026-11-24T20:35:41Z",
    "checkedAt": "2026-11-25T04:19:06.926Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/golang/go/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 79209,
+   "title": "runtime: TestFinalizerOrCleanupDeadlock/Finalizer/Panic failures",
+   "url": "https://github.com/golang/go/issues/79209",
+   "labels": [
+    "help wanted",
+    "compiler/runtime",
+    "FixPending",
+    "Automation"
+   ],
+   "updatedAt": "2026-12-25T03:38:10Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

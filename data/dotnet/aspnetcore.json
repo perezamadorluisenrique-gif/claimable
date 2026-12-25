@@ -4,7 +4,7 @@
  "language": "C#",
  "stars": 38509,
  "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.",
- "visitedAt": "2026-12-18T16:16:48.890Z",
+ "visitedAt": "2026-12-25T19:52:45.513Z",
  "issues": [
   {
    "number": 2396,
@@ -18,15 +18,15 @@
     "affected-few",
     "area-middleware"
    ],
-   "updatedAt": "2026-05-01T21:22:49Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
+   "updatedAt": "2026-12-23T16:14:47Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
    "reason": "PR #64554 by @davhdavh is already open against this issue",
    "evidence": [
     "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/dotnet/aspnetcore/issues/64554",
-    "https://github.com/dotnet/aspnetcore/issues/25224",
-    "https://github.com/dotnet/aspnetcore/issues/33866"
+    "https://github.com/dotnet/aspnetcore/issues/33866",
+    "https://github.com/dotnet/aspnetcore/issues/25224"
    ]
   },
   {
@@ -492,15 +492,13 @@
     "severity-minor",
     "affected-very-few"
    ],
-   "updatedAt": "2026-05-01T21:20:19Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-25T06:04:46Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
+   "verdict": "discard",
+   "reason": "@TEA-14 claimed it yesterday",
    "evidence": [
     "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/aspnetcore/issues/5321",
-    "https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines",
-    "https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/dotnet/aspnetcore/issues/5321#issuecomment-8057911004"
    ]
   },
   {
@@ -742,15 +740,13 @@
     "affected-very-few",
     "area-middleware"
    ],
-   "updatedAt": "2026-05-01T21:21:12Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-25T18:54:14Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
+   "verdict": "discard",
+   "reason": "@GanB claimed it today",
    "evidence": [
     "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/aspnetcore/issues/6003",
-    "https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines",
-    "https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/dotnet/aspnetcore/issues/6003#issuecomment-8073942595"
    ]
   },
   {
@@ -1291,6 +1287,24 @@
    ]
   },
   {
+   "number": 28366,
+   "title": "SQL Server Distributed Cache Extensions suffering significant performance issues",
+   "url": "https://github.com/dotnet/aspnetcore/issues/28366",
+   "labels": [
+    "help wanted",
+    "feature-caching",
+    "area-middleware"
+   ],
+   "updatedAt": "2026-12-23T03:42:24Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
+   "verdict": "discard",
+   "reason": "@shaswat-builds claimed it 5 days ago",
+   "evidence": [
+    "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/dotnet/aspnetcore/issues/28366#issuecomment-7894459474"
+   ]
+  },
+  {
    "number": 28375,
    "title": "[StackExchange.Redis] Add DefaultReadCommandFlag into RedisCacheOptions for read operations",
    "url": "https://github.com/dotnet/aspnetcore/issues/28375",
@@ -1405,12 +1419,13 @@
     "help wanted",
     "area-networking"
    ],
-   "updatedAt": "2026-05-01T21:18:38Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
+   "updatedAt": "2026-12-23T12:55:56Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
-   "reason": "PR #8565 by @mconnew is already open against this issue",
+   "reason": "PR #70662 by @github-actions[bot] is already open against this issue",
    "evidence": [
     "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/dotnet/aspnetcore/issues/70662",
     "https://github.com/dotnet/aspnetcore/issues/8565"
    ]
   },
@@ -2072,10 +2087,10 @@
     "good first issue",
     "design-proposal"
    ],
-   "updatedAt": "2026-12-10T21:28:06Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "updatedAt": "2026-12-21T16:27:36Z",
+   "checkedAt": "2026-12-25T19:52:45.513Z",
    "verdict": "discard",
-   "reason": "@BryanAndy claimed it yesterday",
+   "reason": "@BryanAndy claimed it 15 days ago",
    "evidence": [
     "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/dotnet/aspnetcore/issues/61826",
@@ -2135,25 +2150,6 @@
    "evidence": [
     "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/dotnet/aspnetcore/pull/67894"
-   ]
-  },
-  {
-   "number": 67285,
-   "title": "ParameterView unchecked type casts when splatting provides unhelpful error messages",
-   "url": "https://github.com/dotnet/aspnetcore/issues/67285",
-   "labels": [
-    "help wanted",
-    "area-blazor",
-    "design-proposal",
-    "copilot-candidate"
-   ],
-   "updatedAt": "2026-12-08T00:01:59Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
-   "verdict": "discard",
-   "reason": "PR #68790 by @SergioAlmeida29 is already open against this issue",
-   "evidence": [
-    "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/aspnetcore/pull/68790"
    ]
   },
   {
