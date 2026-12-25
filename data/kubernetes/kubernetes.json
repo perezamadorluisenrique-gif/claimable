@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 128976,
  "description": "Production-Grade Container Scheduling and Management",
- "visitedAt": "2026-12-24T11:32:39.210Z",
+ "visitedAt": "2026-12-25T13:54:08.857Z",
  "issues": [
   {
    "number": 7961,
@@ -661,11 +661,12 @@
     "lifecycle/frozen",
     "triage/accepted"
    ],
-   "updatedAt": "2026-10-09T21:24:32Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-25T11:14:40Z",
+   "checkedAt": "2026-12-25T13:54:08.857Z",
    "verdict": "discard",
    "reason": "already assigned to @Adarsh-Me",
    "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/106493",
     "https://github.com/kubernetes/kubernetes/pull/108327",
@@ -1528,11 +1529,12 @@
     "priority/important-longterm",
     "triage/accepted"
    ],
-   "updatedAt": "2026-10-09T10:03:06Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-25T11:14:38Z",
+   "checkedAt": "2026-12-25T13:54:08.857Z",
    "verdict": "discard",
    "reason": "already assigned to @Adarsh-Me",
    "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/136602",
     "https://github.com/kubernetes/enhancements/pull/5875",
@@ -1712,13 +1714,15 @@
     "sig/testing",
     "triage/accepted"
    ],
-   "updatedAt": "2026-10-09T12:24:26Z",
-   "checkedAt": "2026-11-11T15:17:00.117Z",
+   "updatedAt": "2026-12-25T11:14:36Z",
+   "checkedAt": "2026-12-25T13:54:08.857Z",
    "verdict": "discard",
    "reason": "already assigned to @Adarsh-Me",
    "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/kubernetes/kubernetes/issues/134862"
+    "https://github.com/kubernetes/kubernetes/issues/134862",
+    "https://github.com/kubernetes/kubernetes/issues/134862#issuecomment-8064423263"
    ]
   },
   {

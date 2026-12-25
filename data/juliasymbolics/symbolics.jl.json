@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1542,
  "description": "Symbolic programming for the next generation of numerical software",
- "visitedAt": "2026-12-24T11:32:39.210Z",
+ "visitedAt": "2026-12-25T13:54:08.857Z",
  "issues": [
   {
    "number": 13,
@@ -49,6 +49,24 @@
    ]
   },
   {
+   "number": 2144,
+   "title": "Known gaps in lazy vector-calculus operators on array expressions (matrix slices, Curl of unknown-length products, conditionals, complex Grad)",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2144",
+   "labels": [
+    "enhancement",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-25T09:54:26Z",
+   "checkedAt": "2026-12-25T13:54:08.857Z",
+   "verdict": "discard",
+   "reason": "PR #2182 by @ChrisRackauckas-Claude is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2182",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2140"
+   ]
+  },
+  {
    "number": 2174,
    "title": "Preserve generated C discriminant accuracy across cubic coefficient substitutions",
    "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2174",
@@ -57,13 +75,14 @@
     "help wanted",
     "regression"
    ],
-   "updatedAt": "2026-12-17T07:23:19Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "updatedAt": "2026-12-25T08:03:17Z",
+   "checkedAt": "2026-12-25T13:54:08.857Z",
    "verdict": "discard",
    "reason": "PR #2086 by @ChrisRackauckas-Claude is already open against this issue",
    "evidence": [
     "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2086"
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2086",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2254"
    ]
   },
   {
@@ -111,14 +130,13 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-17T07:23:27Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.sciml.ai/Symbolics/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-25T06:29:09Z",
+   "checkedAt": "2026-12-25T13:54:08.857Z",
+   "verdict": "discard",
+   "reason": "PR #2252 by @ChrisRackauckas-Claude is already open against this issue",
    "evidence": [
     "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2191",
-    "https://docs.sciml.ai/Symbolics/stable/"
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2252"
    ]
   },
   {
@@ -174,6 +192,22 @@
     "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223",
     "https://docs.sciml.ai/Symbolics/stable/",
     "https://github.com/JuliaSymbolics/Symbolics.jl/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
+   "number": 2251,
+   "title": "Unreadable docs example",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2251",
+   "labels": [
+    "good first issue"
+   ],
+   "updatedAt": "2026-12-25T10:14:00Z",
+   "checkedAt": "2026-12-25T13:54:08.857Z",
+   "verdict": "discard",
+   "reason": "PR #2253 by @ChrisRackauckas-Claude is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2253"
    ]
   }
  ]
