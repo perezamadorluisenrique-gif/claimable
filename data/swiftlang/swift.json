@@ -4,7 +4,7 @@
  "language": "Swift",
  "stars": 70548,
  "description": "The Swift Programming Language",
- "visitedAt": "2026-12-19T06:17:00.941Z",
+ "visitedAt": "2026-12-26T13:12:41.766Z",
  "issues": [
   {
    "number": 42961,
@@ -16,14 +16,13 @@
     "good first issue",
     "nfc"
    ],
-   "updatedAt": "2023-03-10T17:08:25Z",
-   "checkedAt": "2026-11-13T16:28:29.473Z",
-   "verdict": "reservations",
-   "reason": "open 133 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say",
+   "updatedAt": "2026-12-19T20:25:04Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
+   "verdict": "discard",
+   "reason": "PR #95729 by @RinMcPeak is already open against this issue",
    "evidence": [
     "https://github.com/swiftlang/swift/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/swiftlang/swift/issues/42961",
-    "https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/swiftlang/swift/pull/95729"
    ]
   },
   {
@@ -76,7 +75,7 @@
     "nfc"
    ],
    "updatedAt": "2023-03-10T17:08:27Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -96,7 +95,7 @@
     "nfc"
    ],
    "updatedAt": "2023-03-10T17:08:27Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -136,7 +135,7 @@
     "good first issue"
    ],
    "updatedAt": "2025-07-02T18:50:18Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -191,6 +190,26 @@
    ]
   },
   {
+   "number": 43724,
+   "title": "[SR-1111] Non-optimized builds should avoid redundant thick_to_objc_metatype conversions",
+   "url": "https://github.com/swiftlang/swift/issues/43724",
+   "labels": [
+    "improvement",
+    "compiler",
+    "good first issue",
+    "IRGen",
+    "non-optimized only"
+   ],
+   "updatedAt": "2026-12-21T04:26:07Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
+   "verdict": "discard",
+   "reason": "@Palak-crafts claimed it 5 days ago",
+   "evidence": [
+    "https://github.com/swiftlang/swift/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/swiftlang/swift/issues/43724#issuecomment-7901542549"
+   ]
+  },
+  {
    "number": 44300,
    "title": "[SR-1691] Run longer tests first",
    "url": "https://github.com/swiftlang/swift/issues/44300",
@@ -200,7 +219,7 @@
     "python"
    ],
    "updatedAt": "2026-01-14T16:43:44Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -318,7 +337,7 @@
     "crash"
    ],
    "updatedAt": "2023-04-17T00:29:43Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -524,7 +543,7 @@
     "standard library"
    ],
    "updatedAt": "2026-08-01T08:39:37Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -568,7 +587,7 @@
     "IDE support"
    ],
    "updatedAt": "2022-11-11T17:52:33Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -588,7 +607,7 @@
     "diagnostics quality"
    ],
    "updatedAt": "2025-02-25T03:13:29Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -626,7 +645,7 @@
     "good first issue"
    ],
    "updatedAt": "2025-06-16T08:46:54Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -667,7 +686,7 @@
     "standard library"
    ],
    "updatedAt": "2023-12-22T07:38:12Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -798,6 +817,27 @@
    ]
   },
   {
+   "number": 49699,
+   "title": "[SR-7151] Generalize CaseIterable Synthesis for Availability",
+   "url": "https://github.com/swiftlang/swift/issues/49699",
+   "labels": [
+    "improvement",
+    "compiler",
+    "good first issue",
+    "feature",
+    "derived conformances"
+   ],
+   "updatedAt": "2022-11-07T14:43:09Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
+   "verdict": "viable",
+   "reason": "no blockers found — but read the thread before you start",
+   "evidence": [
+    "https://github.com/swiftlang/swift/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/swiftlang/swift/issues/49699",
+    "https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
    "number": 49778,
    "title": "[SR-7230] Improve error message for statement that begins with open brace",
    "url": "https://github.com/swiftlang/swift/issues/49778",
@@ -918,7 +958,7 @@
     "type checker"
    ],
    "updatedAt": "2026-11-25T14:02:02Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -979,7 +1019,7 @@
     "Android"
    ],
    "updatedAt": "2025-01-16T11:50:20Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -1018,7 +1058,7 @@
     "standard library"
    ],
    "updatedAt": "2025-06-16T08:47:03Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -1076,7 +1116,7 @@
     "type checker"
    ],
    "updatedAt": "2025-06-16T08:44:42Z",
-   "checkedAt": "2026-12-19T06:17:00.941Z",
+   "checkedAt": "2026-12-26T13:12:41.766Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
@@ -1287,23 +1327,6 @@
     "https://github.com/swiftlang/swift/issues/56194#issuecomment-6364842641",
     "https://github.com/swiftlang/swift/issues/56194",
     "https://github.com/swiftlang/swift/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 56366,
-   "title": "[SR-13969] [docs] Describe how to quickly compile a minimal multi-module project",
-   "url": "https://github.com/swiftlang/swift/issues/56366",
-   "labels": [
-    "compiler",
-    "good first issue"
-   ],
-   "updatedAt": "2025-06-30T19:09:57Z",
-   "checkedAt": "2026-11-13T16:28:29.473Z",
-   "verdict": "discard",
-   "reason": "PR #82640 by @twhitt14 is already open against this issue",
-   "evidence": [
-    "https://github.com/swiftlang/swift/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/swiftlang/swift/pull/82640"
    ]
   },
   {
@@ -2037,32 +2060,6 @@
     "https://github.com/swiftlang/swift/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/swiftlang/swift/pull/87989",
     "https://github.com/swiftlang/swift/pull/92190"
-   ]
-  },
-  {
-   "number": 88338,
-   "title": "Error says `@preconcurrency` only applies in inheritance clauses",
-   "url": "https://github.com/swiftlang/swift/issues/88338",
-   "labels": [
-    "compiler",
-    "good first issue",
-    "diagnostics quality",
-    "type checker",
-    "TypeResolver",
-    "attributes",
-    "@preconcurrency",
-    "swift 6.3"
-   ],
-   "updatedAt": "2026-10-23T10:55:44Z",
-   "checkedAt": "2026-11-13T16:28:29.473Z",
-   "verdict": "discard",
-   "reason": "PR #88356 by @sakshar2303 is already open against this issue",
-   "evidence": [
-    "https://github.com/swiftlang/swift/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/swiftlang/swift/pull/88356",
-    "https://github.com/swiftlang/swift/pull/88585",
-    "https://github.com/swiftlang/swift/pull/92072",
-    "https://github.com/swiftlang/swift/pull/93581"
    ]
   },
   {
