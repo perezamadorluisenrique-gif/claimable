@@ -4,7 +4,7 @@
  "language": "Elixir",
  "stars": 2285,
  "description": "A cloud-native, multi-tenant Postgres connection pooler.",
- "visitedAt": "2026-12-19T21:23:24.383Z",
+ "visitedAt": "2026-12-26T21:54:25.072Z",
  "issues": [
   {
    "number": 90,
@@ -50,32 +50,12 @@
     "help wanted"
    ],
    "updatedAt": "2026-05-19T00:02:26Z",
-   "checkedAt": "2026-12-19T21:23:24.383Z",
+   "checkedAt": "2026-12-26T21:54:25.072Z",
    "verdict": "viable",
    "reason": "no blockers found — but read the thread before you start",
    "evidence": [
     "https://github.com/supabase/supavisor/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/supabase/supavisor/issues/93",
-    "https://github.com/supabase/supavisor/blob/HEAD/README.md"
-   ]
-  },
-  {
-   "number": 343,
-   "title": "Prepend application_name from client to application_name set by DbHandler only in session mode",
-   "url": "https://github.com/supabase/supavisor/issues/343",
-   "labels": [
-    "enhancement",
-    "good first issue"
-   ],
-   "updatedAt": "2026-07-13T14:39:17Z",
-   "checkedAt": "2026-11-14T03:20:07.172Z",
-   "verdict": "reservations",
-   "reason": "PR #1037 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
-   "evidence": [
-    "https://github.com/supabase/supavisor/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/supabase/supavisor/pull/1037",
-    "https://github.com/supabase/supavisor/issues/343#issuecomment-4338006041",
-    "https://github.com/supabase/supavisor/issues/343",
     "https://github.com/supabase/supavisor/blob/HEAD/README.md"
    ]
   }
