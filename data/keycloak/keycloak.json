@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-26T00:03:46.118Z",
+ "visitedAt": "2026-12-27T01:33:20.237Z",
  "issues": [
   {
    "number": 9769,
@@ -110,26 +110,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55666"
-   ]
-  },
-  {
-   "number": 26581,
-   "title": "Check MySQL configuration `sql_generate_invisible_primary_key`",
-   "url": "https://github.com/keycloak/keycloak/issues/26581",
-   "labels": [
-    "kind/enhancement",
-    "area/storage",
-    "help wanted",
-    "team/core-shared"
-   ],
-   "updatedAt": "2026-11-04T10:45:40Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54632 by @marsluca is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54632",
-    "https://github.com/keycloak/keycloak/pull/26539"
    ]
   },
   {
@@ -402,6 +382,27 @@
    ]
   },
   {
+   "number": 38473,
+   "title": "OrganizationProvider.getMembersStream doesn't return federated members",
+   "url": "https://github.com/keycloak/keycloak/issues/38473",
+   "labels": [
+    "kind/bug",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-bump",
+    "priority/normal",
+    "area/organizations"
+   ],
+   "updatedAt": "2026-12-26T11:09:44Z",
+   "checkedAt": "2026-12-27T01:33:20.237Z",
+   "verdict": "discard",
+   "reason": "PR #37401 by @pedroigor is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/37401"
+   ]
+  },
+  {
    "number": 38696,
    "title": "Support for subgroups when evaluating permissions for the parent group",
    "url": "https://github.com/keycloak/keycloak/issues/38696",
@@ -488,29 +489,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56517"
-   ]
-  },
-  {
-   "number": 40118,
-   "title": "credential_type is not set for password logins in LOGIN events",
-   "url": "https://github.com/keycloak/keycloak/issues/40118",
-   "labels": [
-    "area/authentication",
-    "kind/enhancement",
-    "help wanted",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "status/expired-by-bot",
-    "team/core-authn"
-   ],
-   "updatedAt": "2026-11-04T10:45:06Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54631 by @marsluca is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54631"
    ]
   },
   {
@@ -892,6 +870,28 @@
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/52392",
     "https://github.com/keycloak/keycloak/pull/56224"
+   ]
+  },
+  {
+   "number": 52352,
+   "title": "ClassNotFound PersistenceManager when starting server",
+   "url": "https://github.com/keycloak/keycloak/issues/52352",
+   "labels": [
+    "kind/bug",
+    "area/adapter/jee",
+    "help wanted",
+    "priority/low",
+    "status/auto-expire",
+    "status/auto-bump",
+    "team/core-protocols"
+   ],
+   "updatedAt": "2026-12-26T18:43:58Z",
+   "checkedAt": "2026-12-27T01:33:20.237Z",
+   "verdict": "discard",
+   "reason": "@Krut369 claimed it today",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/52352#issuecomment-8100521515"
    ]
   },
   {

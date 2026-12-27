@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-26T00:03:46.118Z",
+ "visitedAt": "2026-12-27T01:33:20.237Z",
  "issues": [
   {
    "number": 2162,
@@ -652,8 +652,8 @@
     "help wanted",
     "triaged: documentation"
    ],
-   "updatedAt": "2026-12-11T11:47:44Z",
-   "checkedAt": "2026-12-12T04:14:41.336Z",
+   "updatedAt": "2026-12-26T12:32:16Z",
+   "checkedAt": "2026-12-27T01:33:20.237Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -869,6 +869,24 @@
    ]
   },
   {
+   "number": 32351,
+   "title": "CMS -noattr signatures without a separate digest use the wrong content source in several modes",
+   "url": "https://github.com/openssl/openssl/issues/32351",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 4.0"
+   ],
+   "updatedAt": "2026-12-27T01:21:40Z",
+   "checkedAt": "2026-12-27T01:33:20.237Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 32373,
    "title": "nc_email_eai (v3_ncons.c:708-719): mailbox-form excluded rfc822Name never matches a SmtpUTF8Mailbox SAN → wrong accept",
    "url": "https://github.com/openssl/openssl/issues/32373",
@@ -999,26 +1017,6 @@
    ],
    "updatedAt": "2026-10-19T09:21:06Z",
    "checkedAt": "2026-12-09T12:49:42.289Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 33304,
-   "title": "Allocation-error reporting re-enters base initialization and error-state TLS setup",
-   "url": "https://github.com/openssl/openssl/issues/33304",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.6",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-10T10:30:43Z",
-   "checkedAt": "2026-12-10T19:44:53.681Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
