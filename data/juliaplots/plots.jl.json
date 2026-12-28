@@ -4,103 +4,11 @@
  "language": "Julia",
  "stars": 1959,
  "description": "Powerful convenience for Julia visualizations and data analysis",
- "visitedAt": "2026-12-21T02:10:59.300Z",
+ "visitedAt": "2026-12-28T08:12:44.943Z",
  "issues": [
   {
-   "number": 676,
-   "title": "improvements for `plotattr`",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/676",
-   "labels": [
-    "good first issue",
-    "vizcon",
-    "low priority"
-   ],
-   "updatedAt": "2026-12-20T21:09:51Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "discard",
-   "reason": "PR #5648 by @Ininterrompue is already open against this issue",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/5648"
-   ]
-  },
-  {
-   "number": 1244,
-   "title": "Polar plots radial axis limits. PGFPlots ",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/1244",
-   "labels": [
-    "help wanted",
-    "PGFPlotsX"
-   ],
-   "updatedAt": "2026-12-11T18:28:32Z",
-   "checkedAt": "2026-12-14T00:58:48.370Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/1244",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 2707,
-   "title": "Annotations do not pick up the Juno theme font color",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/2707",
-   "labels": [
-    "good first issue",
-    "PlotThemes"
-   ],
-   "updatedAt": "2026-12-20T12:34:06Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @Jay-sanjay 1183 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+1 more)",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/2707#issuecomment-1732664068",
-    "https://github.com/JuliaPlots/Plots.jl/issues/2707",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 2851,
-   "title": "way to modify series labels after plot creation",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/2851",
-   "labels": [
-    "enhancement",
-    "good first issue"
-   ],
-   "updatedAt": "2026-12-16T13:38:26Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/2851",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 2859,
-   "title": "series type pixel",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/2859",
-   "labels": [
-    "discussion",
-    "good first issue",
-    "extension / feature"
-   ],
-   "updatedAt": "2026-12-16T13:38:10Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "reservations",
-   "reason": "labelled `discussion` — scope may not be settled yet (+1 more)",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/2859",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
    "number": 3513,
-   "title": "skip writing GR figures to disk",
+   "title": "(GR) skip writing figures to disk",
    "url": "https://github.com/JuliaPlots/Plots.jl/issues/3513",
    "labels": [
     "enhancement",
@@ -109,71 +17,15 @@
     "performance",
     "Pluto"
    ],
-   "updatedAt": "2026-12-16T13:31:25Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-26T21:30:38Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "discard",
+   "reason": "already assigned to @AJ0070",
    "evidence": [
     "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaPlots/Plots.jl/pull/6320",
     "https://github.com/JuliaPlots/Plots.jl/issues/3513",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 4127,
-   "title": "RTL text is not rendered correctly ",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/4127",
-   "labels": [
-    "help wanted",
-    "GR"
-   ],
-   "updatedAt": "2026-12-16T13:17:53Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/4127",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 4313,
-   "title": "unicode `barplot`",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/4313",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "UnicodePlots"
-   ],
-   "updatedAt": "2026-12-16T13:26:29Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/4313",
-    "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 4531,
-   "title": "make it easier to have custom labels for levels in contour plot",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/4531",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "extension / feature",
-    "contour"
-   ],
-   "updatedAt": "2026-12-16T13:27:14Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "reservations",
-   "reason": "open 50 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+1 more)",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/4531",
-    "https://docs.juliaplots.org/stable/"
+    "https://github.com/JuliaPlots/Plots.jl/issues/3513#issuecomment-8090757421"
    ]
   },
   {
@@ -186,72 +38,20 @@
     "BREAKING",
     "meta"
    ],
-   "updatedAt": "2026-12-16T13:25:47Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "discard",
-   "reason": "PR #4904 by @BeastyBlacksmith is already open against this issue",
+   "updatedAt": "2026-12-27T17:48:46Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "reservations",
+   "reason": "PR #4721 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+6 more)",
    "evidence": [
     "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/pull/4904",
-    "https://github.com/JuliaPlots/PlotUtils.jl/pull/167",
     "https://github.com/JuliaPlots/Plots.jl/pull/4721",
     "https://github.com/JuliaPlots/Plots.jl/pull/4866",
-    "https://github.com/JuliaPlots/Plots.jl/pull/6101"
-   ]
-  },
-  {
-   "number": 4867,
-   "title": "Plots in VSCode shows no error when it should show",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/4867",
-   "labels": [
-    "good first issue",
-    "GR",
-    "vscode"
-   ],
-   "updatedAt": "2026-12-16T13:22:04Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.juliaplots.org/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/issues/4867",
+    "https://github.com/JuliaPlots/Plots.jl/pull/6101",
+    "https://github.com/JuliaPlots/Plots.jl/pull/6576",
+    "https://github.com/JuliaPlots/Plots.jl/pull/6582",
+    "https://github.com/JuliaPlots/Plots.jl/issues/4565",
+    "https://github.com/JuliaPlots/Plots.jl/issues/4565#issuecomment-1880765595",
     "https://docs.juliaplots.org/stable/"
-   ]
-  },
-  {
-   "number": 5226,
-   "title": "a theme, similar to Mathematica's monochrome theme",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/5226",
-   "labels": [
-    "good first issue",
-    "PlotThemes"
-   ],
-   "updatedAt": "2026-12-20T12:33:45Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
-   "verdict": "discard",
-   "reason": "PR #6243 by @flaviomartil is already open against this issue",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/pull/6243"
-   ]
-  },
-  {
-   "number": 5645,
-   "title": "Table shows unevaluated Markdown ",
-   "url": "https://github.com/JuliaPlots/Plots.jl/issues/5645",
-   "labels": [
-    "help wanted",
-    "documentation"
-   ],
-   "updatedAt": "2026-12-11T13:46:03Z",
-   "checkedAt": "2026-12-14T00:58:48.370Z",
-   "verdict": "reservations",
-   "reason": "PR #5995 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
-   "evidence": [
-    "https://github.com/JuliaPlots/Plots.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaPlots/Plots.jl/pull/5995",
-    "https://github.com/JuliaPlots/Plots.jl/issues/5645",
-    "https://docs.juliaplots.org/latest/generated/graph_attributes/"
    ]
   }
  ]

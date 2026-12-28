@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 106999,
  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
- "visitedAt": "2026-12-27T01:33:20.237Z",
+ "visitedAt": "2026-12-28T08:12:44.943Z",
  "issues": [
   {
    "number": 789,
@@ -1361,25 +1361,6 @@
    ]
   },
   {
-   "number": 7624,
-   "title": "opencode runs die on a permission prompt: OD probes for a flag opencode dropped",
-   "url": "https://github.com/nexu-io/open-design/issues/7624",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-11-11T03:47:09Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "discard",
-   "reason": "PR #7625 by @koeseo is already open against this issue",
-   "evidence": [
-    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/pull/7625",
-    "https://github.com/nexu-io/open-design/pull/7631",
-    "https://github.com/nexu-io/open-design/pull/9408"
-   ]
-  },
-  {
    "number": 7660,
    "title": "Instagram and Xiaohongshu share options are misaligned",
    "url": "https://github.com/nexu-io/open-design/issues/7660",
@@ -2435,8 +2416,8 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-03T18:33:28Z",
-   "checkedAt": "2026-12-04T19:08:37.156Z",
+   "updatedAt": "2026-12-28T01:38:24Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
    "verdict": "discard",
    "reason": "PR #9755 by @Boulea7 is already open against this issue",
    "evidence": [
@@ -2560,8 +2541,8 @@
     "help wanted",
     "feature"
    ],
-   "updatedAt": "2026-12-03T17:47:02Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "updatedAt": "2026-12-28T01:29:10Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
    "verdict": "discard",
    "reason": "PR #9783 by @Boulea7 is already open against this issue",
    "evidence": [
@@ -2725,8 +2706,8 @@
     "help wanted",
     "feature"
    ],
-   "updatedAt": "2026-12-20T06:42:24Z",
-   "checkedAt": "2026-12-20T13:24:49.669Z",
+   "updatedAt": "2026-12-27T06:44:21Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
    "verdict": "discard",
    "reason": "PR #9968 by @AnxForever is already open against this issue",
    "evidence": [
@@ -2830,15 +2811,33 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-12-26T09:35:09Z",
-   "checkedAt": "2026-12-27T01:33:20.237Z",
+   "updatedAt": "2026-12-28T05:53:21Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
    "verdict": "discard",
-   "reason": "PR #10204 by @yunxiu0621 is already open against this issue",
+   "reason": "PR #10213 by @mawy610 is already open against this issue",
    "evidence": [
     "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nexu-io/open-design/issues/10204",
+    "https://github.com/nexu-io/open-design/issues/10213",
     "https://github.com/nexu-io/open-design/issues/10194",
     "https://github.com/nexu-io/open-design/issues/10181"
+   ]
+  },
+  {
+   "number": 10223,
+   "title": "[Bug]: Windows folder picker damages paths with non-ASCII characters, and Project locations can create the wrong folder",
+   "url": "https://github.com/nexu-io/open-design/issues/10223",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-28T06:49:24Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "discard",
+   "reason": "PR #10224 by @RisenPharaoh is already open against this issue",
+   "evidence": [
+    "https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nexu-io/open-design/pull/10224"
    ]
   }
  ]

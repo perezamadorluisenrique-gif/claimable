@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-27T01:33:20.237Z",
+ "visitedAt": "2026-12-28T08:12:44.943Z",
  "issues": [
   {
    "number": 9769,
@@ -71,6 +71,25 @@
    ]
   },
   {
+   "number": 14516,
+   "title": "The predefined mapper \"groups\" is predefined incorrectly",
+   "url": "https://github.com/keycloak/keycloak/issues/14516",
+   "labels": [
+    "kind/enhancement",
+    "area/admin/api",
+    "help wanted",
+    "team/core-iam"
+   ],
+   "updatedAt": "2026-12-27T17:33:45Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "discard",
+   "reason": "@prasanthdeva claimed it yesterday",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/14516#issuecomment-8126330644"
+   ]
+  },
+  {
    "number": 16597,
    "title": "The client set in the evaluation is not the client set to the `azp` claim when running the evaluation tool",
    "url": "https://github.com/keycloak/keycloak/issues/16597",
@@ -89,6 +108,50 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55494"
+   ]
+  },
+  {
+   "number": 21604,
+   "title": "Extend 'reccomended' config from TypeScript ESLint",
+   "url": "https://github.com/keycloak/keycloak/issues/21604",
+   "labels": [
+    "help wanted",
+    "kind/task"
+   ],
+   "updatedAt": "2026-12-27T20:24:52Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "reservations",
+   "reason": "PR #21602 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/21602",
+    "https://github.com/keycloak/keycloak/issues/21604",
+    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
+    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
+    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 23276,
+   "title": "Avoid dependent modules rebuilt for Quarkus IT",
+   "url": "https://github.com/keycloak/keycloak/issues/23276",
+   "labels": [
+    "area/testsuite",
+    "kind/enhancement",
+    "area/dist/quarkus",
+    "help wanted",
+    "team/cloud-native"
+   ],
+   "updatedAt": "2026-12-27T20:24:28Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/23276",
+    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
+    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
+    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
    ]
   },
   {
@@ -177,13 +240,13 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-11-20T02:56:24Z",
-   "checkedAt": "2026-11-21T02:20:11.484Z",
+   "updatedAt": "2026-12-27T06:13:29Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
    "verdict": "discard",
-   "reason": "@ksquare0608 claimed it yesterday",
+   "reason": "PR #56598 by @AbhijitK20 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/30202#issuecomment-7028898143"
+    "https://github.com/keycloak/keycloak/pull/56598"
    ]
   },
   {
@@ -260,10 +323,10 @@
     "team/core-shared",
     "priority/low"
    ],
-   "updatedAt": "2026-12-25T13:02:12Z",
-   "checkedAt": "2026-12-26T00:03:46.118Z",
+   "updatedAt": "2026-12-27T07:20:12Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
    "verdict": "discard",
-   "reason": "@Kumaragurumpk2 claimed it 16 days ago",
+   "reason": "@Kumaragurumpk2 claimed it 19 days ago",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/33687#issuecomment-7563057149",
@@ -738,28 +801,6 @@
    ]
   },
   {
-   "number": 51360,
-   "title": "Duplicate realm roles in access token when multiple client scopes with `User Realm Roles` protocol mapper are requested",
-   "url": "https://github.com/keycloak/keycloak/issues/51360",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-11-04T14:27:32Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54642 by @yuminn-k is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54642"
-   ]
-  },
-  {
    "number": 51365,
    "title": "DCR: Validate URIs based on application type",
    "url": "https://github.com/keycloak/keycloak/issues/51365",
@@ -936,6 +977,29 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54847"
+   ]
+  },
+  {
+   "number": 53003,
+   "title": "\"Cannot parse the JSON\" error on Sessions tab on client.",
+   "url": "https://github.com/keycloak/keycloak/issues/53003",
+   "labels": [
+    "kind/bug",
+    "area/admin/api",
+    "help wanted",
+    "team/core-shared",
+    "priority/low",
+    "status/auto-expire",
+    "status/auto-bump",
+    "team/core-protocols"
+   ],
+   "updatedAt": "2026-12-27T18:18:29Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "discard",
+   "reason": "PR #56603 by @krishna6431 is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56603"
    ]
   },
   {
@@ -1186,30 +1250,6 @@
    ]
   },
   {
-   "number": 54504,
-   "title": "Component update without providerType crashes with a 500",
-   "url": "https://github.com/keycloak/keycloak/issues/54504",
-   "labels": [
-    "kind/bug",
-    "area/admin/api",
-    "help wanted",
-    "team/core-shared",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-11-04T11:39:10Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54501 by @Angel-Tornero is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54501",
-    "https://github.com/keycloak/keycloak/pull/54636"
-   ]
-  },
-  {
    "number": 54516,
    "title": "AuthZEN: 401 responses omit the WWW-Authenticate header",
    "url": "https://github.com/keycloak/keycloak/issues/54516",
@@ -1297,50 +1337,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55677"
-   ]
-  },
-  {
-   "number": 54607,
-   "title": "Importing SAML IdP metadata whose KeyInfo has no X509Certificate returns HTTP 500",
-   "url": "https://github.com/keycloak/keycloak/issues/54607",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "area/identity-brokering",
-    "team/core-iam",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump"
-   ],
-   "updatedAt": "2026-11-05T12:09:55Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54678 by @abdallahfahel-iam is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54678"
-   ]
-  },
-  {
-   "number": 54608,
-   "title": "Token exchange returns HTTP 500 when the subject token payload is the JSON literal `null` and the jwt-claim-enforcer executor is active",
-   "url": "https://github.com/keycloak/keycloak/issues/54608",
-   "labels": [
-    "area/oidc",
-    "kind/bug",
-    "help wanted",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "team/core-protocols"
-   ],
-   "updatedAt": "2026-11-04T22:57:43Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54663 by @Inf1mum is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54663"
    ]
   },
   {

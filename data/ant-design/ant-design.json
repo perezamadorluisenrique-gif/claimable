@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 100145,
  "description": "An enterprise-class UI design language and React UI library",
- "visitedAt": "2026-12-21T02:10:59.300Z",
+ "visitedAt": "2026-12-28T08:12:44.943Z",
  "issues": [
   {
    "number": 8579,
@@ -468,6 +468,24 @@
    ]
   },
   {
+   "number": 37148,
+   "title": "Screen reader incorrectly reads form labels in browse mode",
+   "url": "https://github.com/ant-design/ant-design/issues/37148",
+   "labels": [
+    "help wanted",
+    "Inactive",
+    "⌨️ Accessibility"
+   ],
+   "updatedAt": "2026-12-23T15:38:41Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "discard",
+   "reason": "PR #60273 by @archit15singh is already open against this issue",
+   "evidence": [
+    "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/ant-design/ant-design/pull/60273"
+   ]
+  },
+  {
    "number": 37157,
    "title": "关于Image.PreviewGroup挂载到指定节点后，鼠标不在图片放大界面上触发wheel事件监听时也会导致图片放大缩小",
    "url": "https://github.com/ant-design/ant-design/issues/37157",
@@ -537,24 +555,6 @@
    "evidence": [
     "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/ant-design/ant-design/issues/38918",
-    "https://github.com/ant-design/ant-design/wiki/Development"
-   ]
-  },
-  {
-   "number": 40440,
-   "title": "在Windows 10 系统，2K显示器，使用系统推荐缩放 125% 下 ，浏览器缩放 100%，导致 Input 高度缩减0.4px",
-   "url": "https://github.com/ant-design/ant-design/issues/40440",
-   "labels": [
-    "help wanted",
-    "Inactive"
-   ],
-   "updatedAt": "2024-05-01T00:06:56Z",
-   "checkedAt": "2026-12-14T00:58:48.370Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/ant-design/ant-design/wiki/Development) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ant-design/ant-design/issues/40440",
     "https://github.com/ant-design/ant-design/wiki/Development"
    ]
   },
@@ -784,6 +784,25 @@
    "evidence": [
     "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/ant-design/ant-design/issues/46413",
+    "https://github.com/ant-design/ant-design/wiki/Development"
+   ]
+  },
+  {
+   "number": 46886,
+   "title": "v5 Menu 的手风琴效果异常抖动，v4 没问题",
+   "url": "https://github.com/ant-design/ant-design/issues/46886",
+   "labels": [
+    "🐛 Bug",
+    "help wanted",
+    "Inactive"
+   ],
+   "updatedAt": "2026-12-27T17:06:45Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/ant-design/ant-design/wiki/Development) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/ant-design/ant-design/issues/46886",
     "https://github.com/ant-design/ant-design/wiki/Development"
    ]
   },
@@ -1294,26 +1313,6 @@
    ]
   },
   {
-   "number": 50320,
-   "title": "Using `dropdownRender` in `Dropdown` to wrap menu in JSX breaks keyboard focus inside menu",
-   "url": "https://github.com/ant-design/ant-design/issues/50320",
-   "labels": [
-    "help wanted",
-    "Inactive",
-    "⌨️ Accessibility"
-   ],
-   "updatedAt": "2024-09-16T00:08:17Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "reservations",
-   "reason": "PR #268 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+2 more)",
-   "evidence": [
-    "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/react-component/dropdown/pull/268",
-    "https://github.com/ant-design/ant-design/issues/50320",
-    "https://github.com/ant-design/ant-design/wiki/Development"
-   ]
-  },
-  {
    "number": 50554,
    "title": "Range slider works incorrectly",
    "url": "https://github.com/ant-design/ant-design/issues/50554",
@@ -1439,14 +1438,13 @@
     "help wanted",
     "Inactive"
    ],
-   "updatedAt": "2024-12-16T00:09:10Z",
-   "checkedAt": "2026-11-14T22:28:38.603Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/ant-design/ant-design/wiki/Development) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "updatedAt": "2026-12-23T19:32:29Z",
+   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "discard",
+   "reason": "PR #60282 by @DafaZakhulhaq27 is already open against this issue",
    "evidence": [
     "https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ant-design/ant-design/issues/51621",
-    "https://github.com/ant-design/ant-design/wiki/Development"
+    "https://github.com/ant-design/ant-design/pull/60282"
    ]
   },
   {
