@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1542,
  "description": "Symbolic programming for the next generation of numerical software",
- "visitedAt": "2026-12-27T20:45:43.507Z",
+ "visitedAt": "2026-12-29T02:26:59.824Z",
  "issues": [
   {
    "number": 13,
@@ -209,6 +209,63 @@
    "evidence": [
     "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2253"
+   ]
+  },
+  {
+   "number": 2285,
+   "title": "[P2] Document partial-fraction support for some irrational roots",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2285",
+   "labels": [
+    "documentation",
+    "good first issue"
+   ],
+   "updatedAt": "2026-12-28T11:01:47Z",
+   "checkedAt": "2026-12-29T02:26:59.824Z",
+   "verdict": "discard",
+   "reason": "PR #2289 by @XIOQIGE is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2289"
+   ]
+  },
+  {
+   "number": 2287,
+   "title": "Preserve BigFloat precision through second-order cispi expansion",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2287",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-28T12:58:23Z",
+   "checkedAt": "2026-12-29T02:26:59.824Z",
+   "verdict": "reservations",
+   "reason": "the files this issue points at total 98 KB (largest: diff.jl 84 KB, register_derivatives.jl 13 KB) — whatever the difficulty label says, this is not a small change (+1 more)",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/blob/HEAD/src/diff.jl",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/blob/HEAD/src/register_derivatives.jl",
+    "https://docs.sciml.ai/Symbolics/stable/",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/blob/HEAD/AGENTS.md"
+   ]
+  },
+  {
+   "number": 2288,
+   "title": "Preserve concrete symbolic phase result types in derivative rules",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2288",
+   "labels": [
+    "bug",
+    "good first issue",
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-28T12:57:57Z",
+   "checkedAt": "2026-12-29T02:26:59.824Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://docs.sciml.ai/Symbolics/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://docs.sciml.ai/Symbolics/stable/",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/blob/HEAD/AGENTS.md"
    ]
   }
  ]

@@ -4,7 +4,7 @@
  "language": "Python",
  "stars": 96681,
  "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
- "visitedAt": "2026-12-27T20:45:43.507Z",
+ "visitedAt": "2026-12-29T02:26:59.824Z",
  "issues": [
   {
    "number": 16353,
@@ -161,8 +161,8 @@
     "feature request",
     "batch-invariance"
    ],
-   "updatedAt": "2026-12-26T15:00:35Z",
-   "checkedAt": "2026-12-26T18:08:35.815Z",
+   "updatedAt": "2026-12-29T01:52:42Z",
+   "checkedAt": "2026-12-29T02:26:59.824Z",
    "verdict": "discard",
    "reason": "already assigned to @bwasti, @PaulZhang12, @yewentao256, @sfeng33",
    "evidence": [
@@ -364,16 +364,16 @@
     "help wanted",
     "feature request"
    ],
-   "updatedAt": "2026-12-04T16:41:29Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "updatedAt": "2026-12-28T16:48:36Z",
+   "checkedAt": "2026-12-29T02:26:59.824Z",
    "verdict": "discard",
    "reason": "PR #33745 by @rajachan is already open against this issue",
    "evidence": [
-    "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/vllm-project/vllm/pull/33745",
     "https://github.com/Jackie2049/vllm/pull/6",
     "https://github.com/vllm-project/vllm/pull/48323",
+    "https://github.com/vllm-project/vllm/pull/78172",
     "https://github.com/vllm-project/vllm/pull/43733",
     "https://github.com/vllm-project/vllm/pull/54483"
    ]
@@ -411,8 +411,8 @@
     "multi-modality",
     "kimi"
    ],
-   "updatedAt": "2026-12-27T06:37:48Z",
-   "checkedAt": "2026-12-27T20:45:43.507Z",
+   "updatedAt": "2026-12-28T03:39:28Z",
+   "checkedAt": "2026-12-29T02:26:59.824Z",
    "verdict": "discard",
    "reason": "PR #44394 by @harsha20032020 is already open against this issue",
    "evidence": [
@@ -580,8 +580,8 @@
    "labels": [
     "help wanted"
    ],
-   "updatedAt": "2026-12-27T16:31:22Z",
-   "checkedAt": "2026-12-27T20:45:43.507Z",
+   "updatedAt": "2026-12-29T01:25:09Z",
+   "checkedAt": "2026-12-29T02:26:59.824Z",
    "verdict": "discard",
    "reason": "PR #77195 by @Etelis is already open against this issue",
    "evidence": [
