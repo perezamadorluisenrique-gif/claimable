@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-28T08:12:44.943Z",
+ "visitedAt": "2026-12-29T11:05:43.597Z",
  "issues": [
   {
    "number": 2162,
@@ -531,8 +531,8 @@
     "help wanted",
     "triaged: feature"
    ],
-   "updatedAt": "2026-12-18T09:26:42Z",
-   "checkedAt": "2026-12-18T16:16:48.890Z",
+   "updatedAt": "2026-12-29T07:21:50Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -744,6 +744,23 @@
    ]
   },
   {
+   "number": 33847,
+   "title": "RSA key generation should reject moduli larger than OPENSSL_RSA_MAX_MODULUS_BITS",
+   "url": "https://github.com/openssl/openssl/issues/33847",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug"
+   ],
+   "updatedAt": "2026-12-29T03:27:32Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 34039,
    "title": "SSL_CTX_new_ex failure path frees the global keylog BIO without the lock or a reference (enable-sslkeylog)",
    "url": "https://github.com/openssl/openssl/issues/34039",
@@ -867,8 +884,8 @@
     "branch: 4.0",
     "branch: 4.1"
    ],
-   "updatedAt": "2026-12-24T14:48:37Z",
-   "checkedAt": "2026-12-24T23:29:11.370Z",
+   "updatedAt": "2026-12-28T18:20:26Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1011,54 +1028,6 @@
    ]
   },
   {
-   "number": 34376,
-   "title": "`tls_decrypt_ticket()` frees the decrypted session ticket (containing the TLS 1.3 resumption PSK) without `OPENSSL_cleanse()`",
-   "url": "https://github.com/openssl/openssl/issues/34376",
-   "labels": [
-    "help wanted",
-    "triaged: feature"
-   ],
-   "updatedAt": "2026-12-14T09:47:58Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34384,
-   "title": "TLS 1.3 external-PSK 0-RTT bypasses stateful anti-replay protection",
-   "url": "https://github.com/openssl/openssl/issues/34384",
-   "labels": [
-    "help wanted",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-12-14T09:49:01Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34386,
-   "title": "TLS 1.3: stateless-cookie transcript rebuild drops the ECH extension from the HelloRetryRequest, diverging the server transcript from the one the client hashed",
-   "url": "https://github.com/openssl/openssl/issues/34386",
-   "labels": [
-    "help wanted",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-12-14T09:49:23Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 34387,
    "title": "demos/http3: ossl-nghttp3-demo-server answers HEAD with content and aborts on a second request on a connection",
    "url": "https://github.com/openssl/openssl/issues/34387",
@@ -1069,38 +1038,6 @@
    ],
    "updatedAt": "2026-12-14T19:00:49Z",
    "checkedAt": "2026-12-16T06:35:36.802Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34397,
-   "title": "[TLS 1.3] RSASSA-PSS: MGF1 digest not constrained to the signature scheme's hash for RSA-PSS (rsa_pss_pss_*) certificate keys",
-   "url": "https://github.com/openssl/openssl/issues/34397",
-   "labels": [
-    "help wanted",
-    "triaged: feature"
-   ],
-   "updatedAt": "2026-12-14T09:51:16Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34399,
-   "title": "TLS 1.3 client: NULL dereference instead of SHA-256 default for external PSK sessions returned by psk_use_session_cb",
-   "url": "https://github.com/openssl/openssl/issues/34399",
-   "labels": [
-    "help wanted",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-12-14T09:51:58Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1695,8 +1632,8 @@
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-27T20:25:21Z",
-   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "updatedAt": "2026-12-28T16:44:35Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1713,6 +1650,43 @@
    ],
    "updatedAt": "2026-12-28T04:55:42Z",
    "checkedAt": "2026-12-28T08:12:44.943Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34594,
+   "title": "Server still issues unresumable tickets when servername_cb clears SSL_VERIFY_PEER",
+   "url": "https://github.com/openssl/openssl/issues/34594",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-28T13:39:05Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34596,
+   "title": "Documentation mismatches in SSL_export_keying_material and SSL_CTX_set_psk_client_callback",
+   "url": "https://github.com/openssl/openssl/issues/34596",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "triaged: documentation",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-28T09:32:45Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1800,6 +1774,26 @@
    ]
   },
   {
+   "number": 34607,
+   "title": "Concurrent first use of a library context can leave aliases of one algorithm with different name numbers",
+   "url": "https://github.com/openssl/openssl/issues/34607",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-28T09:46:21Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 34632,
    "title": "crypto/threads_pthread.c has wrong cast (unsigned int) at line 1237",
    "url": "https://github.com/openssl/openssl/issues/34632",
@@ -1855,8 +1849,8 @@
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-27T20:30:00Z",
-   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "updatedAt": "2026-12-28T16:29:16Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1921,8 +1915,8 @@
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-27T12:33:02Z",
-   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "updatedAt": "2026-12-28T12:20:04Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -2001,8 +1995,8 @@
     "help wanted",
     "triaged: cleanup"
    ],
-   "updatedAt": "2026-12-27T20:39:04Z",
-   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "updatedAt": "2026-12-28T13:49:25Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -2132,8 +2126,27 @@
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-27T20:54:41Z",
-   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "updatedAt": "2026-12-29T10:07:29Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34739,
+   "title": "riscv64: AES_set_encrypt_key with a NULL key returns with the wrong sp (3.5 to 4.1)",
+   "url": "https://github.com/openssl/openssl/issues/34739",
+   "labels": [
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-28T14:05:35Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

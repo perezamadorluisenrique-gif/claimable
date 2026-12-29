@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-28T08:12:44.943Z",
+ "visitedAt": "2026-12-29T11:05:43.597Z",
  "issues": [
   {
    "number": 9769,
@@ -23,6 +23,25 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/51071"
+   ]
+  },
+  {
+   "number": 14332,
+   "title": "Client policies are not applied to OIDC compliant logout requests",
+   "url": "https://github.com/keycloak/keycloak/issues/14332",
+   "labels": [
+    "area/oidc",
+    "kind/enhancement",
+    "help wanted",
+    "team/core-clients"
+   ],
+   "updatedAt": "2026-12-29T05:32:30Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "verdict": "discard",
+   "reason": "@rishcx claimed it today",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/14332#issuecomment-8175561549"
    ]
   },
   {
@@ -80,13 +99,36 @@
     "help wanted",
     "team/core-iam"
    ],
-   "updatedAt": "2026-12-27T17:33:45Z",
-   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "updatedAt": "2026-12-28T13:50:11Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
-   "reason": "@prasanthdeva claimed it yesterday",
+   "reason": "@prasanthdeva claimed it 2 days ago",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/14516#issuecomment-8126330644"
+   ]
+  },
+  {
+   "number": 15567,
+   "title": "Client credentials hashing (encryption / decryption)",
+   "url": "https://github.com/keycloak/keycloak/issues/15567",
+   "labels": [
+    "priority/important",
+    "area/storage",
+    "help wanted",
+    "team/core-clients",
+    "team/core-shared",
+    "kind/weakness"
+   ],
+   "updatedAt": "2026-12-28T11:30:52Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "verdict": "discard",
+   "reason": "PR #39933 by @rodrigo-speller is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/39933",
+    "https://github.com/keycloak/keycloak/issues/54036",
+    "https://github.com/keycloak/keycloak/issues/42516"
    ]
   },
   {
@@ -323,14 +365,13 @@
     "team/core-shared",
     "priority/low"
    ],
-   "updatedAt": "2026-12-27T07:20:12Z",
-   "checkedAt": "2026-12-28T08:12:44.943Z",
+   "updatedAt": "2026-12-28T12:50:49Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
-   "reason": "@Kumaragurumpk2 claimed it 19 days ago",
+   "reason": "PR #56608 by @M4yur20 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/33687#issuecomment-7563057149",
-    "https://github.com/keycloak/keycloak/issues/33687#issuecomment-8066959100"
+    "https://github.com/keycloak/keycloak/pull/56608"
    ]
   },
   {
@@ -456,8 +497,8 @@
     "priority/normal",
     "area/organizations"
    ],
-   "updatedAt": "2026-12-26T11:09:44Z",
-   "checkedAt": "2026-12-27T01:33:20.237Z",
+   "updatedAt": "2026-12-28T16:03:25Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "PR #37401 by @pedroigor is already open against this issue",
    "evidence": [
@@ -1025,28 +1066,6 @@
    ]
   },
   {
-   "number": 53164,
-   "title": "Identity provider mappers can create users with null username, which cannot be edited or deleted",
-   "url": "https://github.com/keycloak/keycloak/issues/53164",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "area/identity-brokering",
-    "team/core-iam",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-11-06T09:16:18Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #53485 by @ItsRoy69 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/53485"
-   ]
-  },
-  {
    "number": 53261,
    "title": "Resource indicators: refresh of an offline token ignores the resource parameter and widens aud",
    "url": "https://github.com/keycloak/keycloak/issues/53261",
@@ -1268,29 +1287,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/54517"
-   ]
-  },
-  {
-   "number": 54532,
-   "title": "Group names with invisible Unicode characters (e.g. U+2060 WORD JOINER) are accepted without validation and silently break UMA authorization",
-   "url": "https://github.com/keycloak/keycloak/issues/54532",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "team/core-iam",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "area/organizations"
-   ],
-   "updatedAt": "2026-11-05T19:16:44Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54719 by @siddhant-pardeshi is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54719",
-    "https://github.com/keycloak/keycloak/pull/54828"
    ]
   },
   {
@@ -2076,8 +2072,8 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-22T17:59:22Z",
-   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "updatedAt": "2026-12-28T18:07:32Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "PR #56206 by @wangentong50-cmyk is already open against this issue",
    "evidence": [
@@ -2163,8 +2159,8 @@
     "priority/low",
     "status/auto-bump"
    ],
-   "updatedAt": "2026-12-23T15:27:25Z",
-   "checkedAt": "2026-12-23T23:01:21.420Z",
+   "updatedAt": "2026-12-28T14:46:48Z",
+   "checkedAt": "2026-12-29T11:05:43.597Z",
    "verdict": "discard",
    "reason": "PR #56446 by @zealbala is already open against this issue",
    "evidence": [
