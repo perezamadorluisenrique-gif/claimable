@@ -4,7 +4,7 @@
  "language": "Julia",
  "stars": 1542,
  "description": "Symbolic programming for the next generation of numerical software",
- "visitedAt": "2026-12-29T02:26:59.824Z",
+ "visitedAt": "2026-12-30T07:57:00.521Z",
  "issues": [
   {
    "number": 13,
@@ -31,15 +31,35 @@
    ]
   },
   {
+   "number": 202,
+   "title": "InexactError (Int64 overflow) in expand()",
+   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/202",
+   "labels": [
+    "bug",
+    "help wanted",
+    "state: Waiting for other work"
+   ],
+   "updatedAt": "2026-12-29T20:40:54Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
+   "verdict": "discard",
+   "reason": "PR #1275 by @AayushSabharwal is already open against this issue",
+   "evidence": [
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1275",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1291"
+   ]
+  },
+  {
    "number": 1284,
    "title": "`symbolic_solve` using Groebner OOM crashes",
    "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/1284",
    "labels": [
     "help wanted",
-    "performance"
+    "performance",
+    "state: Needs a maintainer"
    ],
-   "updatedAt": "2026-12-22T20:10:01Z",
-   "checkedAt": "2026-12-23T10:10:45.728Z",
+   "updatedAt": "2026-12-29T14:59:02Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "discard",
    "reason": "already assigned to @n0rbed",
    "evidence": [
@@ -54,15 +74,17 @@
    "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2144",
    "labels": [
     "enhancement",
-    "help wanted"
+    "help wanted",
+    "state: Paused"
    ],
-   "updatedAt": "2026-12-25T09:54:26Z",
-   "checkedAt": "2026-12-25T13:54:08.857Z",
+   "updatedAt": "2026-12-29T20:41:05Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "discard",
    "reason": "PR #2182 by @ChrisRackauckas-Claude is already open against this issue",
    "evidence": [
     "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2182",
+    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/1985",
     "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2140"
    ]
   },
@@ -73,10 +95,11 @@
    "labels": [
     "bug",
     "help wanted",
-    "regression"
+    "regression",
+    "state: Has a PR"
    ],
-   "updatedAt": "2026-12-25T08:03:17Z",
-   "checkedAt": "2026-12-25T13:54:08.857Z",
+   "updatedAt": "2026-12-29T14:59:15Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "discard",
    "reason": "PR #2086 by @ChrisRackauckas-Claude is already open against this issue",
    "evidence": [
@@ -92,10 +115,11 @@
    "labels": [
     "bug",
     "good first issue",
-    "help wanted"
+    "help wanted",
+    "state: Needs a maintainer"
    ],
-   "updatedAt": "2026-12-17T07:22:55Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "updatedAt": "2026-12-29T14:59:17Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "discard",
    "reason": "PR #2179 by @ChrisRackauckas-Claude is already open against this issue",
    "evidence": [
@@ -110,10 +134,11 @@
    "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2184",
    "labels": [
     "bug",
-    "help wanted"
+    "help wanted",
+    "state: Paused"
    ],
-   "updatedAt": "2026-12-17T07:23:08Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "updatedAt": "2026-12-29T20:41:09Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "discard",
    "reason": "PR #2086 by @ChrisRackauckas-Claude is already open against this issue",
    "evidence": [
@@ -123,33 +148,17 @@
    ]
   },
   {
-   "number": 2191,
-   "title": "semilinear_form returns a zero coefficient for a quotient containing an element of an array-valued term",
-   "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2191",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-12-26T18:23:02Z",
-   "checkedAt": "2026-12-27T20:45:43.507Z",
-   "verdict": "discard",
-   "reason": "PR #2252 by @ChrisRackauckas-Claude is already open against this issue",
-   "evidence": [
-    "https://github.com/JuliaSymbolics/Symbolics.jl/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/JuliaSymbolics/Symbolics.jl/pull/2252"
-   ]
-  },
-  {
    "number": 2193,
    "title": "`build_function` with `ShardedForm`: infinite recursion when `ncalls == 1` or `cutoff < 1`, and an error for empty outputs",
    "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2193",
    "labels": [
     "bug",
     "good first issue",
-    "help wanted"
+    "help wanted",
+    "state: Has a PR"
    ],
-   "updatedAt": "2026-12-17T07:23:50Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "updatedAt": "2026-12-29T14:59:24Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "discard",
    "reason": "PR #2196 by @ChrisRackauckas-Claude is already open against this issue",
    "evidence": [
@@ -164,10 +173,11 @@
    "labels": [
     "bug",
     "good first issue",
-    "help wanted"
+    "help wanted",
+    "state: Waiting for other work"
    ],
-   "updatedAt": "2026-12-17T07:23:39Z",
-   "checkedAt": "2026-12-21T02:10:59.300Z",
+   "updatedAt": "2026-12-29T14:59:26Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "discard",
    "reason": "PR #2195 by @ChrisRackauckas-Claude is already open against this issue",
    "evidence": [
@@ -181,10 +191,11 @@
    "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2223",
    "labels": [
     "bug",
-    "help wanted"
+    "help wanted",
+    "state: Paused"
    ],
-   "updatedAt": "2026-12-23T17:07:56Z",
-   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "updatedAt": "2026-12-29T14:59:33Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://docs.sciml.ai/Symbolics/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
@@ -200,10 +211,11 @@
    "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2251",
    "labels": [
     "documentation",
-    "good first issue"
+    "good first issue",
+    "state: Waiting for other work"
    ],
-   "updatedAt": "2026-12-27T06:49:49Z",
-   "checkedAt": "2026-12-27T20:45:43.507Z",
+   "updatedAt": "2026-12-29T19:32:51Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "discard",
    "reason": "PR #2253 by @ChrisRackauckas-Claude is already open against this issue",
    "evidence": [
@@ -217,10 +229,11 @@
    "url": "https://github.com/JuliaSymbolics/Symbolics.jl/issues/2285",
    "labels": [
     "documentation",
-    "good first issue"
+    "good first issue",
+    "state: Paused"
    ],
-   "updatedAt": "2026-12-28T11:01:47Z",
-   "checkedAt": "2026-12-29T02:26:59.824Z",
+   "updatedAt": "2026-12-29T14:59:36Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "discard",
    "reason": "PR #2289 by @XIOQIGE is already open against this issue",
    "evidence": [
@@ -235,10 +248,11 @@
    "labels": [
     "bug",
     "good first issue",
-    "help wanted"
+    "help wanted",
+    "state: Paused"
    ],
-   "updatedAt": "2026-12-28T12:58:23Z",
-   "checkedAt": "2026-12-29T02:26:59.824Z",
+   "updatedAt": "2026-12-29T14:59:38Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "reservations",
    "reason": "the files this issue points at total 98 KB (largest: diff.jl 84 KB, register_derivatives.jl 13 KB) — whatever the difficulty label says, this is not a small change (+1 more)",
    "evidence": [
@@ -256,10 +270,11 @@
    "labels": [
     "bug",
     "good first issue",
-    "help wanted"
+    "help wanted",
+    "state: Paused"
    ],
-   "updatedAt": "2026-12-28T12:57:57Z",
-   "checkedAt": "2026-12-29T02:26:59.824Z",
+   "updatedAt": "2026-12-29T14:59:40Z",
+   "checkedAt": "2026-12-30T07:57:00.521Z",
    "verdict": "reservations",
    "reason": "setup instructions live outside the repository (https://docs.sciml.ai/Symbolics/stable/) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
