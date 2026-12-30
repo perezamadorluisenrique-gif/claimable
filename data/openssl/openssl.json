@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 31402,
  "description": "General purpose TLS and crypto library",
- "visitedAt": "2026-12-29T11:05:43.597Z",
+ "visitedAt": "2026-12-30T16:10:50.725Z",
  "issues": [
   {
    "number": 2162,
@@ -76,6 +76,22 @@
    ]
   },
   {
+   "number": 20676,
+   "title": "Fuzz testing for s_client advanced command mode",
+   "url": "https://github.com/openssl/openssl/issues/20676",
+   "labels": [
+    "help wanted",
+    "triaged: feature"
+   ],
+   "updatedAt": "2026-12-29T13:36:03Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
    "number": 21620,
    "title": "Certificate decoding is overly liberal",
    "url": "https://github.com/openssl/openssl/issues/21620",
@@ -87,41 +103,6 @@
    ],
    "updatedAt": "2026-12-22T18:39:43Z",
    "checkedAt": "2026-12-22T22:00:28.503Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 23704,
-   "title": "Integer overflow in bn_rand.c (undefined behaviour)",
-   "url": "https://github.com/openssl/openssl/issues/23704",
-   "labels": [
-    "help wanted",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-12-15T02:19:42Z",
-   "checkedAt": "2026-12-16T06:35:36.802Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 26045,
-   "title": "The result of the openssl pkcs8 command execution was not as expected",
-   "url": "https://github.com/openssl/openssl/issues/26045",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.3",
-    "branch: 3.4"
-   ],
-   "updatedAt": "2026-12-14T11:58:07Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -164,39 +145,6 @@
    ]
   },
   {
-   "number": 26686,
-   "title": "A problem when using sm2 keys to generate signature.",
-   "url": "https://github.com/openssl/openssl/issues/26686",
-   "labels": [
-    "help wanted",
-    "triaged: documentation"
-   ],
-   "updatedAt": "2026-12-14T12:02:29Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 27030,
-   "title": "Windows ARM64 crash on stack corruption when compiled in release",
-   "url": "https://github.com/openssl/openssl/issues/27030",
-   "labels": [
-    "help wanted",
-    "triaged: bug",
-    "waiting-for: contributor response"
-   ],
-   "updatedAt": "2026-12-14T13:42:58Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 27041,
    "title": "Suggestion: add anatomy of repository structure to developer documentation",
    "url": "https://github.com/openssl/openssl/issues/27041",
@@ -214,24 +162,6 @@
     "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/openssl/openssl/pull/30295",
     "https://github.com/openssl/openssl/pull/30959"
-   ]
-  },
-  {
-   "number": 27485,
-   "title": "nmake test fails for two tests among 31 tests",
-   "url": "https://github.com/openssl/openssl/issues/27485",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.5"
-   ],
-   "updatedAt": "2026-12-14T12:14:15Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
    ]
   },
   {
@@ -364,22 +294,6 @@
    ]
   },
   {
-   "number": 31451,
-   "title": "3.5.7: intermittent link failure building fuzz/acert-test on solaris64-x86_64-gcc under parallel make (Poly1305_* unresolved against ./libcrypto.so)",
-   "url": "https://github.com/openssl/openssl/issues/31451",
-   "labels": [
-    "help wanted",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-12-14T12:10:47Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 31608,
    "title": "Const cast in EVP_EC_gen",
    "url": "https://github.com/openssl/openssl/issues/31608",
@@ -446,8 +360,8 @@
     "branch: 4.0",
     "branch: 4.1"
    ],
-   "updatedAt": "2026-12-03T14:28:04Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
+   "updatedAt": "2026-12-29T20:03:31Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -533,6 +447,22 @@
    ],
    "updatedAt": "2026-12-29T07:21:50Z",
    "checkedAt": "2026-12-29T11:05:43.597Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 33041,
+   "title": "Cleanup in EVP_SKEY from PKCS#12 files processing",
+   "url": "https://github.com/openssl/openssl/issues/33041",
+   "labels": [
+    "help wanted",
+    "triaged: bug"
+   ],
+   "updatedAt": "2026-12-29T13:35:03Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -839,23 +769,6 @@
    ]
   },
   {
-   "number": 34182,
-   "title": "Backport request: aa4802204 (empty-file pkeyutl sign/verify) missing from openssl-3.5",
-   "url": "https://github.com/openssl/openssl/issues/34182",
-   "labels": [
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.5"
-   ],
-   "updatedAt": "2026-12-15T08:25:16Z",
-   "checkedAt": "2026-12-16T06:35:36.802Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 34188,
    "title": "3.5.10 regression on AIX: `-binitfini::OPENSSL_cleanup` in `module_ldflags` makes `legacy.so` unload call libcrypto's `OPENSSL_cleanup` (test_evp_kdf fails)",
    "url": "https://github.com/openssl/openssl/issues/34188",
@@ -893,45 +806,6 @@
    ]
   },
   {
-   "number": 34240,
-   "title": "Keyless tag forgery in stitched AES-CBC-HMAC-SHA and RC4-HMAC-MD5 if MAC key is set before cipher key (MAC key silently discarded)",
-   "url": "https://github.com/openssl/openssl/issues/34240",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.5",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-14T10:12:51Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34271,
-   "title": "`PKCS5_v2_PBE_keyivgen_ex()` pops an error mark that it does not set",
-   "url": "https://github.com/openssl/openssl/issues/34271",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-14T10:17:00Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 34311,
    "title": "doc/API: should keygen \"seed\" / \"dhkem-ikm\" persist across repeated EVP_PKEY_generate() calls on the same context?",
    "url": "https://github.com/openssl/openssl/issues/34311",
@@ -952,65 +826,6 @@
    ]
   },
   {
-   "number": 34312,
-   "title": "doc/API: undocumented cross-mode semantics of EVP_CipherInit_ex2(ctx, NULL, key_or_NULL, NULL, -1, NULL) on a reused context",
-   "url": "https://github.com/openssl/openssl/issues/34312",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: documentation",
-    "branch: 3.5",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-14T10:30:32Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34313,
-   "title": "doc/API: should TS_VERIFY_CTX_init() be called only on an empty context, or free owned fields?",
-   "url": "https://github.com/openssl/openssl/issues/34313",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: documentation",
-    "branch: 3.5",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-14T10:36:36Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34314,
-   "title": "doc/API: AES-CCM omitting the total-length EVP_CipherUpdate() call without AAD — manual MUST vs demos/cipher/aesccm.c and reused contexts",
-   "url": "https://github.com/openssl/openssl/issues/34314",
-   "labels": [
-    "help wanted",
-    "triaged: bug",
-    "branch: 3.5",
-    "branch: 4.0",
-    "branch: 4.1"
-   ],
-   "updatedAt": "2026-12-14T10:38:31Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 34375,
    "title": "Public helper to extract URI subjectAltNames",
    "url": "https://github.com/openssl/openssl/issues/34375",
@@ -1021,72 +836,6 @@
    ],
    "updatedAt": "2026-12-15T13:45:22Z",
    "checkedAt": "2026-12-16T06:35:36.802Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34387,
-   "title": "demos/http3: ossl-nghttp3-demo-server answers HEAD with content and aborts on a second request on a connection",
-   "url": "https://github.com/openssl/openssl/issues/34387",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-12-14T19:00:49Z",
-   "checkedAt": "2026-12-16T06:35:36.802Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34404,
-   "title": "TLS 1.3: KEM shared secret retained in the server SSL_CONNECTION after handshake secret derivation",
-   "url": "https://github.com/openssl/openssl/issues/34404",
-   "labels": [
-    "help wanted",
-    "triaged: feature"
-   ],
-   "updatedAt": "2026-12-14T09:52:54Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34405,
-   "title": "TLS 1.3 Finished secrets are not erased after the Finished MAC is computed",
-   "url": "https://github.com/openssl/openssl/issues/34405",
-   "labels": [
-    "help wanted",
-    "triaged: feature"
-   ],
-   "updatedAt": "2026-12-14T09:56:51Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
-   "number": 34408,
-   "title": "AES-OCB with AES-NI reads one L_ entry past the table after split updates",
-   "url": "https://github.com/openssl/openssl/issues/34408",
-   "labels": [
-    "branch: master",
-    "help wanted",
-    "triaged: bug"
-   ],
-   "updatedAt": "2026-12-14T11:29:31Z",
-   "checkedAt": "2026-12-14T15:42:21.542Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -1849,8 +1598,8 @@
     "help wanted",
     "triaged: bug"
    ],
-   "updatedAt": "2026-12-28T16:29:16Z",
-   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "updatedAt": "2026-12-30T15:06:59Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -2145,8 +1894,253 @@
     "branch: 4.0",
     "branch: 4.1"
    ],
-   "updatedAt": "2026-12-28T14:05:35Z",
-   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "updatedAt": "2026-12-30T05:58:00Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34750,
+   "title": "PKCS#7 signing does not work with provider keys that sign a digest (works with CMS)",
+   "url": "https://github.com/openssl/openssl/issues/34750",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-29T21:01:09Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34751,
+   "title": "openssl ts -reply ignores signer_digest of the configuration (always SHA-256)",
+   "url": "https://github.com/openssl/openssl/issues/34751",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-29T21:08:19Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34753,
+   "title": "PKCS#7 and CMS key transport fail for SM2 and other non-RSA provider keys",
+   "url": "https://github.com/openssl/openssl/issues/34753",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-29T21:17:42Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34763,
+   "title": "Internal provider store error during OSSL_LIB_CTX_free()",
+   "url": "https://github.com/openssl/openssl/issues/34763",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-30T13:38:36Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34764,
+   "title": "Wrong alert for a short record with encrypt_then_mac",
+   "url": "https://github.com/openssl/openssl/issues/34764",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-30T11:21:47Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34771,
+   "title": "CMS: -sign_receipt fails for messages signed with ML-DSA or SLH-DSA-SHAKE (no XOF length in cms_msgSigDigest)",
+   "url": "https://github.com/openssl/openssl/issues/34771",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-30T11:27:57Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34776,
+   "title": "Alert is sent in a record with version 0x0200",
+   "url": "https://github.com/openssl/openssl/issues/34776",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-30T11:30:48Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34790,
+   "title": "OSSL_HTTP_open() restarts overall_timeout across connection setup and exchange (up to 3x the configured timeout)",
+   "url": "https://github.com/openssl/openssl/issues/34790",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-30T11:43:04Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34796,
+   "title": "TLS 1.3 client silently drops a post-Finished plaintext change_cipher_spec (regression in 3.6.5)",
+   "url": "https://github.com/openssl/openssl/issues/34796",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 3.5",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-30T12:38:41Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34797,
+   "title": "OCSP response validity check with X509_V_FLAG_OCSP_RESP_CHECK ignores X509_STORE_CTX_set_time()",
+   "url": "https://github.com/openssl/openssl/issues/34797",
+   "labels": [
+    "branch: master",
+    "help wanted",
+    "triaged: bug",
+    "branch: 4.0",
+    "branch: 4.1"
+   ],
+   "updatedAt": "2026-12-30T12:31:03Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34806,
+   "title": "Name Constraints bypass in X.509 validation (crypto/x509/v3_ncons.c): dNSName alternative encodings escape excluded/permitted subtrees",
+   "url": "https://github.com/openssl/openssl/issues/34806",
+   "labels": [
+    "help wanted",
+    "triaged: bug"
+   ],
+   "updatedAt": "2026-12-30T12:04:18Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34813,
+   "title": "Uninitialised HKEY closed in get_windows_regdirs() when the registry key is missing",
+   "url": "https://github.com/openssl/openssl/issues/34813",
+   "labels": [
+    "help wanted",
+    "triaged: bug"
+   ],
+   "updatedAt": "2026-12-30T12:09:04Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
+   "evidence": [
+    "https://github.com/openssl/openssl/pulls?q=is%3Apr+is%3Aclosed"
+   ]
+  },
+  {
+   "number": 34816,
+   "title": "SSL_get_finished and SSL_get_peer_finished are not documented",
+   "url": "https://github.com/openssl/openssl/issues/34816",
+   "labels": [
+    "help wanted",
+    "triaged: documentation"
+   ],
+   "updatedAt": "2026-12-30T12:11:04Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

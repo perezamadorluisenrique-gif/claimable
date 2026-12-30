@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-29T11:05:43.597Z",
+ "visitedAt": "2026-12-30T16:10:50.725Z",
  "issues": [
   {
    "number": 9769,
@@ -26,6 +26,30 @@
    ]
   },
   {
+   "number": 10655,
+   "title": "Impersonate does not work with separate admin hostname",
+   "url": "https://github.com/keycloak/keycloak/issues/10655",
+   "labels": [
+    "kind/enhancement",
+    "area/admin/api",
+    "help wanted",
+    "team/core-iam",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-29T21:22:20Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "reservations",
+   "reason": "1 stale claim, the most recent by @twobiers 551 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/10655#issuecomment-3012730778",
+    "https://github.com/keycloak/keycloak/issues/10655",
+    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
+    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
+    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
    "number": 14332,
    "title": "Client policies are not applied to OIDC compliant logout requests",
    "url": "https://github.com/keycloak/keycloak/issues/14332",
@@ -35,13 +59,13 @@
     "help wanted",
     "team/core-clients"
    ],
-   "updatedAt": "2026-12-29T05:32:30Z",
-   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "updatedAt": "2026-12-29T12:05:37Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
    "verdict": "discard",
-   "reason": "@rishcx claimed it today",
+   "reason": "PR #56637 by @rishcx is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/14332#issuecomment-8175561549"
+    "https://github.com/keycloak/keycloak/pull/56637"
    ]
   },
   {
@@ -197,6 +221,25 @@
    ]
   },
   {
+   "number": 26023,
+   "title": "Partial Import in Admin Console does not recognise resource \"identityProviderMappers\"",
+   "url": "https://github.com/keycloak/keycloak/issues/26023",
+   "labels": [
+    "kind/enhancement",
+    "area/core",
+    "help wanted",
+    "team/core-iam"
+   ],
+   "updatedAt": "2026-12-29T13:41:29Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "PR #56645 by @Krayorn is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56645"
+   ]
+  },
+  {
    "number": 26354,
    "title": "LDAP sync mistakenly thinks group contains group when it contains user",
    "url": "https://github.com/keycloak/keycloak/issues/26354",
@@ -289,26 +332,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56598"
-   ]
-  },
-  {
-   "number": 32113,
-   "title": "AdminEvents are showing ClientEntity IDs instead of Client IDs",
-   "url": "https://github.com/keycloak/keycloak/issues/32113",
-   "labels": [
-    "kind/enhancement",
-    "area/core",
-    "help wanted",
-    "team/core-clients",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-11-06T18:22:39Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #47064 by @shawkins is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/47064"
    ]
   },
   {
@@ -497,13 +520,13 @@
     "priority/normal",
     "area/organizations"
    ],
-   "updatedAt": "2026-12-28T16:03:25Z",
-   "checkedAt": "2026-12-29T11:05:43.597Z",
+   "updatedAt": "2026-12-29T11:43:56Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
    "verdict": "discard",
-   "reason": "PR #37401 by @pedroigor is already open against this issue",
+   "reason": "PR #56636 by @silverdavi is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/37401"
+    "https://github.com/keycloak/keycloak/pull/56636"
    ]
   },
   {
@@ -586,8 +609,8 @@
     "priority/low",
     "status/auto-bump"
    ],
-   "updatedAt": "2026-12-22T14:52:37Z",
-   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "updatedAt": "2026-12-29T12:45:10Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
    "verdict": "discard",
    "reason": "PR #56517 by @SaikrishnaPavuluri is already open against this issue",
    "evidence": [
@@ -641,30 +664,6 @@
    ]
   },
   {
-   "number": 43037,
-   "title": "Enable self-sovereign system support (RISC-V/OpenPOWER)",
-   "url": "https://github.com/keycloak/keycloak/issues/43037",
-   "labels": [
-    "kind/feature",
-    "area/admin/ui",
-    "help wanted",
-    "status/triage",
-    "team/core-shared",
-    "status/labeled-by-bot"
-   ],
-   "updatedAt": "2026-11-06T20:14:05Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/43037",
-    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
-    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
-    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 44347,
    "title": "CIBA Authentication Error Response Returns 400 Instead of 403 for access_denied",
    "url": "https://github.com/keycloak/keycloak/issues/44347",
@@ -701,8 +700,8 @@
     "priority/normal",
     "status/bumped-by-bot"
    ],
-   "updatedAt": "2026-11-16T15:13:21Z",
-   "checkedAt": "2026-11-17T04:31:55.832Z",
+   "updatedAt": "2026-12-30T11:19:04Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
    "verdict": "discard",
    "reason": "PR #55230 by @Aschenbath is already open against this issue",
    "evidence": [
@@ -730,28 +729,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56455"
-   ]
-  },
-  {
-   "number": 45412,
-   "title": "Nonsense LDAP queries from GET /admin/realms/{realm}/clients/{client-uuid}/roles/{role-name}/users",
-   "url": "https://github.com/keycloak/keycloak/issues/45412",
-   "labels": [
-    "kind/bug",
-    "area/ldap",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-11-06T11:55:52Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "already assigned to @ybai08",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/45412",
-    "https://github.com/keycloak/keycloak/issues/45412#issuecomment-6666582931"
    ]
   },
   {
@@ -933,28 +910,6 @@
    ]
   },
   {
-   "number": 52293,
-   "title": "LDAP-Sync does not report error if authentification fails",
-   "url": "https://github.com/keycloak/keycloak/issues/52293",
-   "labels": [
-    "kind/bug",
-    "area/ldap",
-    "help wanted",
-    "team/core-iam",
-    "priority/low",
-    "status/reopened"
-   ],
-   "updatedAt": "2026-12-23T12:54:03Z",
-   "checkedAt": "2026-12-23T23:01:21.420Z",
-   "verdict": "discard",
-   "reason": "PR #52392 by @rishabhsvats is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/52392",
-    "https://github.com/keycloak/keycloak/pull/56224"
-   ]
-  },
-  {
    "number": 52352,
    "title": "ClassNotFound PersistenceManager when starting server",
    "url": "https://github.com/keycloak/keycloak/issues/52352",
@@ -1088,6 +1043,30 @@
    ]
   },
   {
+   "number": 53280,
+   "title": "Downscope assertion grant enforcer strips the client's own scope mappings and dedicated mappers",
+   "url": "https://github.com/keycloak/keycloak/issues/53280",
+   "labels": [
+    "area/oidc",
+    "kind/bug",
+    "help wanted",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal",
+    "team/core-authn",
+    "team/core-protocols"
+   ],
+   "updatedAt": "2026-12-29T13:22:52Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "PR #56642 by @muhammedogz is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56642",
+    "https://github.com/keycloak/keycloak/pull/53285"
+   ]
+  },
+  {
    "number": 53515,
    "title": "[CIMD] The hostname line on the consent screen is hard-coded English and cannot be localised",
    "url": "https://github.com/keycloak/keycloak/issues/53515",
@@ -1139,20 +1118,18 @@
     "kind/bug",
     "area/admin/ui",
     "help wanted",
+    "team/core-iam",
+    "team/production-readiness",
     "priority/low",
     "status/auto-bump"
    ],
-   "updatedAt": "2026-11-17T21:07:59Z",
-   "checkedAt": "2026-11-18T14:03:59.541Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @Sagar07Kr 31 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
+   "updatedAt": "2026-12-30T09:12:16Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "PR #56667 by @devraselmahmud is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/54008#issuecomment-6245692546",
-    "https://github.com/keycloak/keycloak/issues/54008",
-    "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
-    "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
-    "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/keycloak/keycloak/pull/56667"
    ]
   },
   {
@@ -1835,6 +1812,28 @@
    ]
   },
   {
+   "number": 55713,
+   "title": "Admin API v2: client policy auto-configure changes are not persisted",
+   "url": "https://github.com/keycloak/keycloak/issues/55713",
+   "labels": [
+    "kind/bug",
+    "area/admin/api",
+    "help wanted",
+    "team/cloud-native",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-29T15:02:18Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "PR #55722 by @crumohr is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/55722"
+   ]
+  },
+  {
    "number": 55740,
    "title": "LDAP: concurrent first logins of the same user fail with duplicate key on USER_ENTITY (HTTP 500 with brute force detection)",
    "url": "https://github.com/keycloak/keycloak/issues/55740",
@@ -2038,28 +2037,6 @@
    ]
   },
   {
-   "number": 56021,
-   "title": "organization:* pins a user with one organization to it across token refreshes",
-   "url": "https://github.com/keycloak/keycloak/issues/56021",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "area/organizations"
-   ],
-   "updatedAt": "2026-12-23T13:40:08Z",
-   "checkedAt": "2026-12-23T23:01:21.420Z",
-   "verdict": "discard",
-   "reason": "PR #56023 by @MitchellNeedham is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/56023"
-   ]
-  },
-  {
    "number": 56172,
    "title": "Reading public realm metadata creates a persistent RSA signing key in an ES256-only realm",
    "url": "https://github.com/keycloak/keycloak/issues/56172",
@@ -2145,27 +2122,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56538"
-   ]
-  },
-  {
-   "number": 56335,
-   "title": "Admin Console: opening a client's Credentials tab without manage permission breaks the whole UI with a full-screen \"permission denied\"",
-   "url": "https://github.com/keycloak/keycloak/issues/56335",
-   "labels": [
-    "kind/bug",
-    "area/admin/ui",
-    "help wanted",
-    "team/core-iam",
-    "priority/low",
-    "status/auto-bump"
-   ],
-   "updatedAt": "2026-12-28T14:46:48Z",
-   "checkedAt": "2026-12-29T11:05:43.597Z",
-   "verdict": "discard",
-   "reason": "PR #56446 by @zealbala is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/56446"
    ]
   },
   {
@@ -2345,6 +2301,30 @@
    ]
   },
   {
+   "number": 56527,
+   "title": "Admin API v2: null OIDC loginFlows on PUT/PATCH causes a null dereference",
+   "url": "https://github.com/keycloak/keycloak/issues/56527",
+   "labels": [
+    "kind/bug",
+    "area/admin/api",
+    "help wanted",
+    "team/cloud-native",
+    "priority/low",
+    "status/auto-expire",
+    "status/auto-bump",
+    "area/admin/api-v2"
+   ],
+   "updatedAt": "2026-12-29T15:55:37Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "PR #55168 by @shawkins is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/55168",
+    "https://github.com/keycloak/keycloak/pull/56561"
+   ]
+  },
+  {
    "number": 56533,
    "title": "Kubernetes truststore initialization fails at startup when the data directory is read-only",
    "url": "https://github.com/keycloak/keycloak/issues/56533",
@@ -2362,6 +2342,27 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56553"
+   ]
+  },
+  {
+   "number": 56638,
+   "title": "FGAP v2 user exclusions ignored for administrators without query roles",
+   "url": "https://github.com/keycloak/keycloak/issues/56638",
+   "labels": [
+    "kind/bug",
+    "area/admin/fine-grained-permissions",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-30T14:02:50Z",
+   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "verdict": "discard",
+   "reason": "PR #56639 by @pedroigor is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56639"
    ]
   }
  ]
