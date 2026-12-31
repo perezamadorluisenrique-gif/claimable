@@ -4,7 +4,7 @@
  "language": "Ruby",
  "stars": 13614,
  "description": "Fluentd: Unified Logging Layer (project under CNCF)",
- "visitedAt": "2026-12-30T00:43:10.386Z",
+ "visitedAt": "2026-12-31T02:46:18.412Z",
  "issues": [
   {
    "number": 5876,
@@ -22,24 +22,6 @@
    "evidence": [
     "https://github.com/fluent/fluentd/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/fluent/fluentd/pull/5893"
-   ]
-  },
-  {
-   "number": 5877,
-   "title": "config: an empty YAML file stops the startup with NoMethodError",
-   "url": "https://github.com/fluent/fluentd/issues/5877",
-   "labels": [
-    "bug",
-    "help wanted",
-    "good first issue"
-   ],
-   "updatedAt": "2026-12-29T11:27:50Z",
-   "checkedAt": "2026-12-30T00:43:10.386Z",
-   "verdict": "discard",
-   "reason": "PR #5889 by @flaviomartil is already open against this issue",
-   "evidence": [
-    "https://github.com/fluent/fluentd/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/fluent/fluentd/pull/5889"
    ]
   },
   {
@@ -61,24 +43,6 @@
    ]
   },
   {
-   "number": 5879,
-   "title": "parser: a `bool` field with invalid UTF-8 makes in_tail drop the whole line",
-   "url": "https://github.com/fluent/fluentd/issues/5879",
-   "labels": [
-    "bug",
-    "help wanted",
-    "good first issue"
-   ],
-   "updatedAt": "2026-12-29T14:14:40Z",
-   "checkedAt": "2026-12-30T00:43:10.386Z",
-   "verdict": "discard",
-   "reason": "@Sunny1004-7 claimed it today",
-   "evidence": [
-    "https://github.com/fluent/fluentd/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/fluent/fluentd/issues/5879#issuecomment-8188366522"
-   ]
-  },
-  {
    "number": 5880,
    "title": "parser: `%:z` in `time_format` is ignored with `utc true` or `timezone`, and the time is wrong",
    "url": "https://github.com/fluent/fluentd/issues/5880",
@@ -94,24 +58,6 @@
    "evidence": [
     "https://github.com/fluent/fluentd/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/fluent/fluentd/pull/5892"
-   ]
-  },
-  {
-   "number": 5881,
-   "title": "config: a second relative `!include` in YAML is ignored when the first file is in a subdirectory",
-   "url": "https://github.com/fluent/fluentd/issues/5881",
-   "labels": [
-    "bug",
-    "help wanted",
-    "good first issue"
-   ],
-   "updatedAt": "2026-12-29T11:32:34Z",
-   "checkedAt": "2026-12-30T00:43:10.386Z",
-   "verdict": "discard",
-   "reason": "PR #5886 by @leninworld is already open against this issue",
-   "evidence": [
-    "https://github.com/fluent/fluentd/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/fluent/fluentd/pull/5886"
    ]
   },
   {
@@ -148,42 +94,6 @@
    "evidence": [
     "https://github.com/fluent/fluentd/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/fluent/fluentd/pull/5888"
-   ]
-  },
-  {
-   "number": 5884,
-   "title": "buffer: a number and a string in the same chunk key send the whole batch to `@ERROR`",
-   "url": "https://github.com/fluent/fluentd/issues/5884",
-   "labels": [
-    "bug",
-    "help wanted",
-    "good first issue"
-   ],
-   "updatedAt": "2026-12-29T12:07:30Z",
-   "checkedAt": "2026-12-30T00:43:10.386Z",
-   "verdict": "discard",
-   "reason": "PR #5891 by @leninworld is already open against this issue",
-   "evidence": [
-    "https://github.com/fluent/fluentd/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/fluent/fluentd/pull/5891"
-   ]
-  },
-  {
-   "number": 5885,
-   "title": "time: `timezone` with a zone name is off by one hour around the daylight saving time change",
-   "url": "https://github.com/fluent/fluentd/issues/5885",
-   "labels": [
-    "bug",
-    "help wanted",
-    "good first issue"
-   ],
-   "updatedAt": "2026-12-29T11:28:13Z",
-   "checkedAt": "2026-12-30T00:43:10.386Z",
-   "verdict": "discard",
-   "reason": "PR #5887 by @kanalia7355 is already open against this issue",
-   "evidence": [
-    "https://github.com/fluent/fluentd/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/fluent/fluentd/pull/5887"
    ]
   }
  ]
