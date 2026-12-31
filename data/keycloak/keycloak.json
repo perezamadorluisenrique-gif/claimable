@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-30T16:10:50.725Z",
+ "visitedAt": "2026-12-31T18:49:17.473Z",
  "issues": [
   {
    "number": 9769,
@@ -437,6 +437,28 @@
     "https://github.com/osac-project/docs/pull/38",
     "https://github.com/keycloak/keycloak/pull/55026",
     "https://github.com/keycloak/keycloak/pull/35013"
+   ]
+  },
+  {
+   "number": 35797,
+   "title": "Custom user storage provider with Entra ID group mapping - Duplicate key violation ",
+   "url": "https://github.com/keycloak/keycloak/issues/35797",
+   "labels": [
+    "kind/enhancement",
+    "area/storage",
+    "help wanted",
+    "team/core-iam",
+    "priority/low",
+    "status/auto-expire",
+    "status/auto-bump"
+   ],
+   "updatedAt": "2026-12-30T18:35:10Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #56684 by @imawais004 is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56684"
    ]
   },
   {
@@ -954,28 +976,6 @@
    ]
   },
   {
-   "number": 52899,
-   "title": "ResetCredentialsActionToken still requires int expiration despite migration to Time.currentTimeSeconds()",
-   "url": "https://github.com/keycloak/keycloak/issues/52899",
-   "labels": [
-    "area/authentication",
-    "kind/bug",
-    "help wanted",
-    "status/auto-expire",
-    "status/auto-bump",
-    "priority/normal",
-    "team/core-authn"
-   ],
-   "updatedAt": "2026-11-08T14:48:22Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54847 by @ChethankumarGS is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54847"
-   ]
-  },
-  {
    "number": 53003,
    "title": "\"Cannot parse the JSON\" error on Sessions tab on client.",
    "url": "https://github.com/keycloak/keycloak/issues/53003",
@@ -1123,8 +1123,8 @@
     "priority/low",
     "status/auto-bump"
    ],
-   "updatedAt": "2026-12-30T09:12:16Z",
-   "checkedAt": "2026-12-30T16:10:50.725Z",
+   "updatedAt": "2026-12-30T21:21:05Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #56667 by @devraselmahmud is already open against this issue",
    "evidence": [
@@ -2037,6 +2037,28 @@
    ]
   },
   {
+   "number": 56071,
+   "title": "Attribute NAME validation counts UTF-16 units while the SQL Server VARCHAR(255) columns count UTF-8 bytes, returning HTTP 500",
+   "url": "https://github.com/keycloak/keycloak/issues/56071",
+   "labels": [
+    "kind/bug",
+    "area/admin/api",
+    "help wanted",
+    "team/core-iam",
+    "status/auto-expire",
+    "status/auto-bump",
+    "priority/normal"
+   ],
+   "updatedAt": "2026-12-31T18:29:54Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "@Tarantula471 claimed it 19 days ago",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/56071#issuecomment-7648047236"
+   ]
+  },
+  {
    "number": 56172,
    "title": "Reading public realm metadata creates a persistent RSA signing key in an ES256-only realm",
    "url": "https://github.com/keycloak/keycloak/issues/56172",
@@ -2342,27 +2364,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/56553"
-   ]
-  },
-  {
-   "number": 56638,
-   "title": "FGAP v2 user exclusions ignored for administrators without query roles",
-   "url": "https://github.com/keycloak/keycloak/issues/56638",
-   "labels": [
-    "kind/bug",
-    "area/admin/fine-grained-permissions",
-    "help wanted",
-    "team/core-iam",
-    "status/auto-bump",
-    "priority/normal"
-   ],
-   "updatedAt": "2026-12-30T14:02:50Z",
-   "checkedAt": "2026-12-30T16:10:50.725Z",
-   "verdict": "discard",
-   "reason": "PR #56639 by @pedroigor is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/56639"
    ]
   }
  ]

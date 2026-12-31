@@ -4,69 +4,8 @@
  "language": "Python",
  "stars": 85219,
  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of ta",
- "visitedAt": "2026-12-24T11:32:39.210Z",
+ "visitedAt": "2026-12-31T18:49:17.473Z",
  "issues": [
-  {
-   "number": 1180,
-   "title": "基于gemini模型的 OpenAI 兼容网关无法调用tools工具，报错Unable to submit request because function call `default_api:web_fetch` in the 5. content block is missing a `thought_signature`",
-   "url": "https://github.com/bytedance/deer-flow/issues/1180",
-   "labels": [
-    "bug",
-    "help wanted",
-    "active-pr"
-   ],
-   "updatedAt": "2026-12-09T03:29:06Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
-   "verdict": "discard",
-   "reason": "PR #4793 by @chensimian is already open against this issue",
-   "evidence": [
-    "https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/bytedance/deer-flow/pull/4793",
-    "https://github.com/bytedance/deer-flow/pull/6631",
-    "https://github.com/volcengine/OpenViking/pull/5880",
-    "https://github.com/bytedance/deer-flow/pull/1205"
-   ]
-  },
-  {
-   "number": 1199,
-   "title": "关于飞书通道的问题",
-   "url": "https://github.com/bytedance/deer-flow/issues/1199",
-   "labels": [
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-07T08:33:22Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
-   "verdict": "reservations",
-   "reason": "PR #1608 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+5 more)",
-   "evidence": [
-    "https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/bytedance/deer-flow/pull/1608",
-    "https://github.com/bytedance/deer-flow/pull/5168",
-    "https://github.com/bytedance/deer-flow/pull/7357",
-    "https://github.com/bytedance/deer-flow/issues/1199#issuecomment-5478829013",
-    "https://github.com/bytedance/deer-flow/issues/1199",
-    "https://github.com/bytedance/deer-flow/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/bytedance/deer-flow/blob/HEAD/README.md",
-    "https://docs.byteplus.com/en/docs/InfoQuest/What_is_Info_Quest"
-   ]
-  },
-  {
-   "number": 1979,
-   "title": "unprocessable_entity_error",
-   "url": "https://github.com/bytedance/deer-flow/issues/1979",
-   "labels": [
-    "help wanted",
-    "stale"
-   ],
-   "updatedAt": "2026-12-20T03:22:10Z",
-   "checkedAt": "2026-12-24T11:32:39.210Z",
-   "verdict": "discard",
-   "reason": "already assigned to @foreleven, @hetaoBackend",
-   "evidence": [
-    "https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/bytedance/deer-flow/issues/1979"
-   ]
-  },
   {
    "number": 2117,
    "title": "Feature: Unified Workspace File Explorer and Linear File History",
@@ -82,48 +21,6 @@
    "evidence": [
     "https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/bytedance/deer-flow/issues/2117"
-   ]
-  },
-  {
-   "number": 2318,
-   "title": "release/2.0-rc当前分支多租户分级权限管理",
-   "url": "https://github.com/bytedance/deer-flow/issues/2318",
-   "labels": [
-    "enhancement",
-    "help wanted",
-    "stale"
-   ],
-   "updatedAt": "2026-12-17T03:20:44Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
-   "verdict": "discard",
-   "reason": "already assigned to @foreleven, @hetaoBackend",
-   "evidence": [
-    "https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/bytedance/deer-flow/issues/2318"
-   ]
-  },
-  {
-   "number": 2634,
-   "title": "[RFC] DeerFlow SkillScan: Phased Safety Scanning for Skills",
-   "url": "https://github.com/bytedance/deer-flow/issues/2634",
-   "labels": [
-    "help wanted",
-    "RFC",
-    "stale"
-   ],
-   "updatedAt": "2026-12-15T03:28:58Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
-   "verdict": "discard",
-   "reason": "already assigned to @ShenAC-SAC",
-   "evidence": [
-    "https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/bytedance/deer-flow/pull/3033",
-    "https://github.com/bytedance/deer-flow/pull/3924",
-    "https://github.com/bytedance/deer-flow/pull/4265",
-    "https://github.com/bytedance/deer-flow/pull/4644",
-    "https://github.com/bytedance/deer-flow/pull/7081",
-    "https://github.com/bytedance/deer-flow/pull/7128",
-    "https://github.com/bytedance/deer-flow/issues/2634"
    ]
   },
   {

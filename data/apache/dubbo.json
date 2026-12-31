@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 41578,
  "description": "The java implementation of Apache Dubbo. An RPC and microservice framework.",
- "visitedAt": "2026-12-24T11:32:39.210Z",
+ "visitedAt": "2026-12-31T18:49:17.473Z",
  "issues": [
   {
    "number": 1923,
@@ -24,6 +24,22 @@
     "https://github.com/apache/dubbo/issues/1923#issuecomment-1543320019",
     "https://github.com/Netflix/Hystrix/wiki/How-it-Works#CircuitBreaker",
     "https://github.com/apache/dubbo/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 7830,
+   "title": "Unit test cases Improvement Project",
+   "url": "https://github.com/apache/dubbo/issues/7830",
+   "labels": [
+    "help wanted"
+   ],
+   "updatedAt": "2026-12-31T08:21:06Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #16958 by @SudeepTerode is already open against this issue",
+   "evidence": [
+    "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/apache/dubbo/pull/16958"
    ]
   },
   {
@@ -256,6 +272,25 @@
    ]
   },
   {
+   "number": 13097,
+   "title": "TimeCounterEvent optimization",
+   "url": "https://github.com/apache/dubbo/issues/13097",
+   "labels": [
+    "help wanted",
+    "type/proposal",
+    "component/sdk"
+   ],
+   "updatedAt": "2026-12-29T10:42:38Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "@StarWink0712 claimed it 2 days ago",
+   "evidence": [
+    "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/apache/dubbo/issues/13097",
+    "https://github.com/apache/dubbo/issues/13097#issuecomment-8182804091"
+   ]
+  },
+  {
    "number": 13584,
    "title": "Provide Protobuf definition for MetadataService for easier cross-language communication",
    "url": "https://github.com/apache/dubbo/issues/13584",
@@ -272,47 +307,6 @@
     "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/apache/dubbo/pull/14210",
     "https://github.com/apache/dubbo/issues/13584",
-    "https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide",
-    "https://github.com/apache/dubbo/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 13591,
-   "title": "SingleProtocolConnectionManager conccurrent issue",
-   "url": "https://github.com/apache/dubbo/issues/13591",
-   "labels": [
-    "type/bug",
-    "help wanted",
-    "component/sdk"
-   ],
-   "updatedAt": "2024-04-22T15:32:30Z",
-   "checkedAt": "2026-11-25T15:39:28.337Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/apache/dubbo/issues/13591",
-    "https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide",
-    "https://github.com/apache/dubbo/blob/HEAD/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 13615,
-   "title": "AbstractCacheManager destroy Framework's executorService when shutdown",
-   "url": "https://github.com/apache/dubbo/issues/13615",
-   "labels": [
-    "help wanted",
-    "type/enhancement",
-    "component/sdk"
-   ],
-   "updatedAt": "2024-04-24T07:27:33Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @SoulPancake 1041 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+1 more)",
-   "evidence": [
-    "https://github.com/apache/dubbo/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/apache/dubbo/issues/13615#issuecomment-1879088904",
-    "https://github.com/apache/dubbo/issues/13615",
     "https://github.com/apache/dubbo/wiki/Mailing-list-subscription-guide",
     "https://github.com/apache/dubbo/blob/HEAD/CONTRIBUTING.md"
    ]
@@ -524,8 +518,8 @@
     "good first issue",
     "component/samples"
    ],
-   "updatedAt": "2026-12-17T07:48:54Z",
-   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "updatedAt": "2026-12-27T19:42:40Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #1298 by @Fusob2077 is already open against this issue",
    "evidence": [

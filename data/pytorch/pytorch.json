@@ -4,7 +4,7 @@
  "language": "Python",
  "stars": 105318,
  "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
- "visitedAt": "2026-12-24T11:32:39.210Z",
+ "visitedAt": "2026-12-31T18:49:17.473Z",
  "issues": [
   {
    "number": 6662,
@@ -309,26 +309,6 @@
    ]
   },
   {
-   "number": 85234,
-   "title": "c10d all_gather aborts with Signal 8 (SIGFPE) when tensor.numel() == 0",
-   "url": "https://github.com/pytorch/pytorch/issues/85234",
-   "labels": [
-    "oncall: distributed",
-    "good first issue",
-    "module: c10d",
-    "bot-triaged",
-    "oncall: distributed infra",
-    "ptd-bot-triaged"
-   ],
-   "updatedAt": "2026-07-16T17:09:46Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
-   "verdict": "discard",
-   "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
-   "evidence": [
-    "https://github.com/pytorch/pytorch/pulls?q=is%3Apr+is%3Aclosed"
-   ]
-  },
-  {
    "number": 89197,
    "title": "Collective operations do not work with `torch.BoolTensor`s on `gloo` and raise `Invalid scalar type`",
    "url": "https://github.com/pytorch/pytorch/issues/89197",
@@ -379,8 +359,8 @@
     "module: mkl",
     "module: linear algebra"
    ],
-   "updatedAt": "2026-10-21T17:00:43Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-31T11:00:47Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -450,8 +430,8 @@
     "enhancement",
     "better-engineering"
    ],
-   "updatedAt": "2026-11-03T21:50:54Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-26T18:24:08Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -507,8 +487,8 @@
     "module: aotdispatch",
     "module: pt2-dispatcher"
    ],
-   "updatedAt": "2026-11-10T05:37:03Z",
-   "checkedAt": "2026-11-10T23:25:58.547Z",
+   "updatedAt": "2026-12-28T09:27:12Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [
@@ -746,8 +726,8 @@
     "bot-triaged",
     "oncall: distributed infra"
    ],
-   "updatedAt": "2026-12-17T03:53:27Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
+   "updatedAt": "2026-12-27T06:14:23Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "the last 50 closed PRs were all closed without merging — contributions are not landing here",
    "evidence": [

@@ -4,7 +4,7 @@
  "language": "JavaScript",
  "stars": 123459,
  "description": "Node.js JavaScript runtime ✨🐢🚀✨",
- "visitedAt": "2026-12-24T11:32:39.210Z",
+ "visitedAt": "2026-12-31T18:49:17.473Z",
  "issues": [
   {
    "number": 12606,
@@ -32,8 +32,8 @@
     "help wanted",
     "timers"
    ],
-   "updatedAt": "2026-09-30T01:35:53Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T01:10:42Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "reservations",
    "reason": "PR #4061 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+6 more)",
    "evidence": [
@@ -213,15 +213,13 @@
     "buffer",
     "regression"
    ],
-   "updatedAt": "2026-12-23T23:06:08Z",
-   "checkedAt": "2026-12-24T11:32:39.210Z",
+   "updatedAt": "2026-12-24T14:54:23Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #67987 by @rajendra0000 is already open against this issue",
    "evidence": [
     "https://github.com/nodejs/node/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nodejs/node/pull/67987",
-    "https://github.com/nodejs/node/pull/68568",
-    "https://github.com/nodejs/node/pull/68580",
     "https://github.com/websockets/bufferutil/pull/164"
    ]
   },
@@ -251,18 +249,18 @@
     "v8 engine",
     "never-stale"
    ],
-   "updatedAt": "2026-12-03T07:49:54Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "updatedAt": "2026-12-31T03:19:33Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #66379 by @avivkeller is already open against this issue",
    "evidence": [
     "https://github.com/nodejs/node/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nodejs/node/pull/66379",
-    "https://github.com/nodejs/node/pull/66936",
     "https://github.com/nodejs/node/pull/67017",
     "https://github.com/nodejs/node/pull/67388",
     "https://github.com/nodejs/node/pull/67392",
     "https://github.com/nodejs/node/pull/67394",
+    "https://github.com/nodejs/node/pull/66936",
     "https://github.com/nodejs/node/pull/66944",
     "https://github.com/nodejs/node/pull/67741"
    ]

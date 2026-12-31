@@ -4,108 +4,8 @@
  "language": "TypeScript",
  "stars": 195263,
  "description": "Visual Studio Code",
- "visitedAt": "2026-12-24T11:32:39.210Z",
+ "visitedAt": "2026-12-31T18:49:17.473Z",
  "issues": [
-  {
-   "number": 164,
-   "title": "Better drag and drop / clipboard integration of files across applications",
-   "url": "https://github.com/microsoft/vscode/issues/164",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "upstream",
-    "workbench-os-integration",
-    "workbench-dnd",
-    "upstream-issue-linked"
-   ],
-   "updatedAt": "2026-11-11T14:34:04Z",
-   "checkedAt": "2026-11-17T22:54:58.137Z",
-   "verdict": "discard",
-   "reason": "already assigned to @lramos15",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/97347",
-    "https://github.com/microsoft/vscode/issues/164"
-   ]
-  },
-  {
-   "number": 23991,
-   "title": "Keyboard mappings with `setxkbmap` on Linux not working",
-   "url": "https://github.com/microsoft/vscode/issues/23991",
-   "labels": [
-    "bug",
-    "help wanted",
-    "keybindings",
-    "linux"
-   ],
-   "updatedAt": "2026-11-29T18:22:51Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
-   "verdict": "discard",
-   "reason": "already assigned to @alexdima",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/23991"
-   ]
-  },
-  {
-   "number": 24043,
-   "title": "Neo keyboard layout: Some Keys stopped working",
-   "url": "https://github.com/microsoft/vscode/issues/24043",
-   "labels": [
-    "bug",
-    "help wanted",
-    "linux",
-    "keyboard-layout"
-   ],
-   "updatedAt": "2026-11-29T04:11:34Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
-   "verdict": "discard",
-   "reason": "already assigned to @alexdima, @ulugbekna",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/node-native-keymap/pull/19",
-    "https://github.com/microsoft/vscode/pull/351016",
-    "https://github.com/microsoft/vscode/issues/24043"
-   ]
-  },
-  {
-   "number": 42475,
-   "title": "Extensions: \"group\" should provide intellisense to show valid groups to contribute menus to",
-   "url": "https://github.com/microsoft/vscode/issues/42475",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "menus"
-   ],
-   "updatedAt": "2026-11-19T14:27:59Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "PR #316224 by @RealThanhNguyxn is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/316224"
-   ]
-  },
-  {
-   "number": 43671,
-   "title": "\"Download Now\" button should respect the used installation method on Linux",
-   "url": "https://github.com/microsoft/vscode/issues/43671",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "install-update",
-    "linux"
-   ],
-   "updatedAt": "2026-09-29T19:26:22Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @dmitrivMS",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/43671",
-    "https://github.com/microsoft/vscode/issues/43671#issuecomment-412338086"
-   ]
-  },
   {
    "number": 52210,
    "title": "Add prompt to \"test on insiders\" to issue reporter",
@@ -127,41 +27,22 @@
    ]
   },
   {
-   "number": 58515,
-   "title": "Use the modifier properties on mouse event instead of tracking keydown/keyup",
-   "url": "https://github.com/microsoft/vscode/issues/58515",
+   "number": 58987,
+   "title": "moving TypeScript files in explorer fails to update/prompt imports when containing folder is moved",
+   "url": "https://github.com/microsoft/vscode/issues/58987",
    "labels": [
+    "bug",
     "help wanted",
-    "debt",
-    "editor-drag-and-drop"
+    "typescript"
    ],
-   "updatedAt": "2026-09-10T09:14:38Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:15:16Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #324285 by @arham766 is already open against this issue",
+   "reason": "PR #338197 by @maximilliangrand is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/324285",
-    "https://github.com/microsoft/vscode/pull/335428"
-   ]
-  },
-  {
-   "number": 64530,
-   "title": "Highlight file containing definition",
-   "url": "https://github.com/microsoft/vscode/issues/64530",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "references-viewlet"
-   ],
-   "updatedAt": "2026-10-31T11:01:30Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #338453 by @le700 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/338453",
-    "https://github.com/microsoft/vscode/pull/345349"
+    "https://github.com/microsoft/vscode/pull/338197"
    ]
   },
   {
@@ -171,13 +52,15 @@
    "labels": [
     "bug",
     "help wanted",
+    "macos",
     "webview"
    ],
-   "updatedAt": "2026-09-30T20:17:20Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:15:11Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @mjbvz",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/71800"
    ]
@@ -202,23 +85,84 @@
    ]
   },
   {
-   "number": 100274,
-   "title": "Git - Support `subst` drives",
-   "url": "https://github.com/microsoft/vscode/issues/100274",
+   "number": 85781,
+   "title": "JavaScript: Improve indentation on insert with trailing newline",
+   "url": "https://github.com/microsoft/vscode/issues/85781",
+   "labels": [
+    "help wanted",
+    "typescript",
+    "javascript",
+    "editor-autoindent",
+    "under-discussion",
+    "tree-sitter-autoindent-candidate"
+   ],
+   "updatedAt": "2026-12-31T06:20:09Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #182934 by @russelldavis is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/182934"
+   ]
+  },
+  {
+   "number": 88369,
+   "title": "Git - 'Revert selected ranges' should work on individual lines, not hunks",
+   "url": "https://github.com/microsoft/vscode/issues/88369",
    "labels": [
     "bug",
     "help wanted",
-    "git",
-    "windows"
+    "git"
    ],
-   "updatedAt": "2026-09-10T14:13:57Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-28T02:37:04Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @lszomoru",
+   "reason": "PR #354985 by @dmitrivMS is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/Sumit1993/mage-memory/pull/182",
-    "https://github.com/microsoft/vscode/issues/100274"
+    "https://github.com/microsoft/vscode/pull/354985"
+   ]
+  },
+  {
+   "number": 90874,
+   "title": "Parameter hints should not use aria.alert",
+   "url": "https://github.com/microsoft/vscode/issues/90874",
+   "labels": [
+    "help wanted",
+    "debt",
+    "accessibility",
+    "editor-parameter-hints"
+   ],
+   "updatedAt": "2026-12-31T09:15:10Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @meganrogge",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/90874"
+   ]
+  },
+  {
+   "number": 98603,
+   "title": "Custom editors cannot be opened when a single-folder workspace has Been Extended To A Multi-Folder Workspace",
+   "url": "https://github.com/microsoft/vscode/issues/98603",
+   "labels": [
+    "bug",
+    "help wanted",
+    "webview",
+    "custom-editors"
+   ],
+   "updatedAt": "2026-12-31T09:15:05Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dmitrivMS",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/98603"
    ]
   },
   {
@@ -237,6 +181,28 @@
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/101519"
+   ]
+  },
+  {
+   "number": 105603,
+   "title": "Copy/paste from custom titlebar doesn't work in markdown previews",
+   "url": "https://github.com/microsoft/vscode/issues/105603",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext",
+    "windows",
+    "webview",
+    "titlebar"
+   ],
+   "updatedAt": "2026-12-31T08:28:49Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dmitrivMS",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/105603"
    ]
   },
   {
@@ -289,21 +255,23 @@
    ]
   },
   {
-   "number": 113609,
-   "title": "Git - quick diff indicator does not work with global textconv",
-   "url": "https://github.com/microsoft/vscode/issues/113609",
+   "number": 109147,
+   "title": "Dispatching KeyboardEvent on Webview fails to work only on Windows.",
+   "url": "https://github.com/microsoft/vscode/issues/109147",
    "labels": [
     "bug",
     "help wanted",
-    "git"
+    "windows",
+    "webview"
    ],
-   "updatedAt": "2026-07-23T01:38:37Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:14:59Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #327079 by @MohammedAlmajhali is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/327079"
+    "https://github.com/microsoft/vscode/issues/109147"
    ]
   },
   {
@@ -327,39 +295,23 @@
    ]
   },
   {
-   "number": 120989,
-   "title": "[folding] Decorate fold indicators with error color/iconography",
-   "url": "https://github.com/microsoft/vscode/issues/120989",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "editor-folding"
-   ],
-   "updatedAt": "2026-08-27T02:20:19Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #190682 by @gjsjohnmurray is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/190682"
-   ]
-  },
-  {
-   "number": 122719,
-   "title": "Git - Cannot push branch after branch is deleted from the remote",
-   "url": "https://github.com/microsoft/vscode/issues/122719",
+   "number": 121379,
+   "title": "Webviews disables Alt key menu navigation",
+   "url": "https://github.com/microsoft/vscode/issues/121379",
    "labels": [
     "bug",
     "help wanted",
-    "git"
+    "windows",
+    "webview"
    ],
-   "updatedAt": "2026-10-08T14:28:49Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:14:50Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @lszomoru",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/122719"
+    "https://github.com/microsoft/vscode/issues/121379"
    ]
   },
   {
@@ -378,6 +330,26 @@
    "evidence": [
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/301136"
+   ]
+  },
+  {
+   "number": 124423,
+   "title": "Allow defining save as file types for custom editors",
+   "url": "https://github.com/microsoft/vscode/issues/124423",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "api",
+    "custom-editors"
+   ],
+   "updatedAt": "2026-12-31T09:14:49Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #345806 by @CarlosEmerito is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/345806"
    ]
   },
   {
@@ -403,6 +375,29 @@
    ]
   },
   {
+   "number": 134336,
+   "title": "Restore all windows when closing them all at once",
+   "url": "https://github.com/microsoft/vscode/issues/134336",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "linux",
+    "windows",
+    "workbench-window",
+    "confirmed",
+    "wayland"
+   ],
+   "updatedAt": "2026-12-30T09:26:55Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @rzhao271",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/134336"
+   ]
+  },
+  {
    "number": 135792,
    "title": "Deleted files from explorer should match styling from deletions on disk",
    "url": "https://github.com/microsoft/vscode/issues/135792",
@@ -422,40 +417,63 @@
    ]
   },
   {
-   "number": 136185,
-   "title": "Git - The git branch name is garbled   in vscode status bar",
-   "url": "https://github.com/microsoft/vscode/issues/136185",
+   "number": 137502,
+   "title": "Markdown renderer unescape is not totally fixed",
+   "url": "https://github.com/microsoft/vscode/issues/137502",
    "labels": [
     "bug",
     "help wanted",
-    "git"
+    "markdown-ext",
+    "markdown-core"
    ],
-   "updatedAt": "2026-11-30T23:18:45Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-31T09:14:39Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @lszomoru",
+   "reason": "PR #344710 by @gioboa is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/136185"
+    "https://github.com/microsoft/vscode/pull/344710"
    ]
   },
   {
-   "number": 139634,
-   "title": "`code` CLI still opens duplicate VSCode instance in the macOS dock",
-   "url": "https://github.com/microsoft/vscode/issues/139634",
+   "number": 137632,
+   "title": "With `md.supportHtml = true` and VS Code Remote SSH, a single img tag on compleition items cannot be loaded",
+   "url": "https://github.com/microsoft/vscode/issues/137632",
    "labels": [
     "bug",
     "help wanted",
-    "macos",
-    "workbench-os-integration"
+    "markdown-ext",
+    "markdown-core"
    ],
-   "updatedAt": "2026-10-30T13:56:51Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:14:36Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @rzhao271",
+   "reason": "PR #344709 by @gioboa is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/139634"
+    "https://github.com/microsoft/vscode/pull/344709",
+    "https://github.com/Myriad-Dreamin/tinymist/pull/1878"
+   ]
+  },
+  {
+   "number": 140424,
+   "title": "Webview find doesn't play nicely with keyboard",
+   "url": "https://github.com/microsoft/vscode/issues/140424",
+   "labels": [
+    "bug",
+    "help wanted",
+    "webview"
+   ],
+   "updatedAt": "2026-12-31T09:14:35Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #340986 by @caglarkc is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/340986"
    ]
   },
   {
@@ -513,34 +531,17 @@
    "labels": [
     "bug",
     "help wanted",
+    "web",
     "custom-editors"
    ],
-   "updatedAt": "2026-10-21T19:35:46Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:14:34Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #343326 by @Arham-Begani is already open against this issue",
+   "reason": "already assigned to @lramos15",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/343326"
-   ]
-  },
-  {
-   "number": 143423,
-   "title": "Both custom editors are reloaded when clicking on a diff tab if it's already opened",
-   "url": "https://github.com/microsoft/vscode/issues/143423",
-   "labels": [
-    "bug",
-    "help wanted",
-    "workbench-tabs",
-    "custom-editors"
-   ],
-   "updatedAt": "2026-08-24T14:00:54Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @mjbvz",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/143423"
+    "https://github.com/microsoft/vscode/issues/141801"
    ]
   },
   {
@@ -572,13 +573,34 @@
     "help wanted",
     "markdown-ext"
    ],
-   "updatedAt": "2026-11-23T07:43:42Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
+   "updatedAt": "2026-12-31T09:14:31Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @mjbvz",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/143984"
+   ]
+  },
+  {
+   "number": 146334,
+   "title": "Markdown preview switches to latest open markdown document",
+   "url": "https://github.com/microsoft/vscode/issues/146334",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext"
+   ],
+   "updatedAt": "2026-12-31T09:14:28Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dmitrivMS",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/146334",
+    "https://github.com/microsoft/vscode/issues/146334#issuecomment-1152680164"
    ]
   },
   {
@@ -604,25 +626,22 @@
    ]
   },
   {
-   "number": 147718,
-   "title": "Markdown preview resets when switching tabs",
-   "url": "https://github.com/microsoft/vscode/issues/147718",
+   "number": 149041,
+   "title": "`retainContextWhenHidden` does not work with `when` clauses for Webview Views",
+   "url": "https://github.com/microsoft/vscode/issues/149041",
    "labels": [
     "bug",
     "help wanted",
-    "markdown-ext"
+    "webview-views"
    ],
-   "updatedAt": "2026-10-26T17:39:03Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:14:23Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #307245 by @yogeshwaran-c is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/307245",
-    "https://github.com/microsoft/vscode/pull/166932",
-    "https://github.com/microsoft/vscode/pull/345112",
-    "https://github.com/samrobn/markdown-preview-styles/pull/9",
-    "https://github.com/microsoft/vscode/pull/334681"
+    "https://github.com/microsoft/vscode/issues/149041"
    ]
   },
   {
@@ -635,33 +654,115 @@
     "good first issue",
     "notebook"
    ],
-   "updatedAt": "2026-08-21T14:47:01Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T07:19:16Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #303184 by @Redslayer112 is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/303184",
     "https://github.com/microsoft/vscode/pull/305606",
-    "https://github.com/microsoft/vscode/pull/319247"
+    "https://github.com/microsoft/vscode/pull/319247",
+    "https://github.com/microsoft/vscode/pull/352766"
    ]
   },
   {
-   "number": 160987,
-   "title": "[scss] Wrongly shown selector in SCSS",
-   "url": "https://github.com/microsoft/vscode/issues/160987",
+   "number": 151292,
+   "title": "Workbench navigation commands stop working inside WebView when switching to another editor and back",
+   "url": "https://github.com/microsoft/vscode/issues/151292",
    "labels": [
     "bug",
     "help wanted",
-    "css-less-scss"
+    "webview"
    ],
-   "updatedAt": "2026-11-09T04:34:33Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:14:18Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #545 by @xnervwang is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode-css-languageservice/pull/545"
+    "https://github.com/microsoft/vscode/issues/151292"
+   ]
+  },
+  {
+   "number": 156031,
+   "title": "Typing a star in a comment block will lead to an extra end symbol",
+   "url": "https://github.com/microsoft/vscode/issues/156031",
+   "labels": [
+    "bug",
+    "help wanted",
+    "editor-comments"
+   ],
+   "updatedAt": "2026-12-31T09:14:12Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #226074 by @BABA983 is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/226074",
+    "https://github.com/microsoft/vscode/pull/319405"
+   ]
+  },
+  {
+   "number": 162770,
+   "title": "errors thrown by openerService.resolveExternalUri not surfaced to MainThreadWindow.$asExternalUri in VS Code Web",
+   "url": "https://github.com/microsoft/vscode/issues/162770",
+   "labels": [
+    "bug",
+    "help wanted",
+    "opener"
+   ],
+   "updatedAt": "2026-12-31T09:14:05Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #325925 by @NgoQuocViet2001 is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/325925",
+    "https://github.com/rocketride-org/rocketride-server/pull/1993"
+   ]
+  },
+  {
+   "number": 163939,
+   "title": "Support validating all markdown files in a workspace",
+   "url": "https://github.com/microsoft/vscode/issues/163939",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "markdown-ext"
+   ],
+   "updatedAt": "2026-12-31T09:14:02Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #352118 by @TharunBabu-05 is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/352118"
+   ]
+  },
+  {
+   "number": 165339,
+   "title": "Blocked popups are not handled in Chrome on Github Codespace",
+   "url": "https://github.com/microsoft/vscode/issues/165339",
+   "labels": [
+    "bug",
+    "help wanted",
+    "web",
+    "opener"
+   ],
+   "updatedAt": "2026-12-31T09:13:59Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @lramos15",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/165339"
    ]
   },
   {
@@ -707,98 +808,119 @@
    ]
   },
   {
-   "number": 172722,
-   "title": "Git - provide action `push --set-upstream` when remote ref is delete",
-   "url": "https://github.com/microsoft/vscode/issues/172722",
+   "number": 172127,
+   "title": "Make \"Go to match\" more discoverable",
+   "url": "https://github.com/microsoft/vscode/issues/172127",
+   "labels": [
+    "help wanted",
+    "polish",
+    "editor-find"
+   ],
+   "updatedAt": "2026-12-31T06:19:29Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #305716 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/305716",
+    "https://github.com/microsoft/vscode/pull/349611"
+   ]
+  },
+  {
+   "number": 174295,
+   "title": "Multiple Import Organizers results in corrupted code",
+   "url": "https://github.com/microsoft/vscode/issues/174295",
+   "labels": [
+    "bug",
+    "help wanted",
+    "editor-code-actions"
+   ],
+   "updatedAt": "2026-12-31T09:13:11Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #328186 by @vivekjm is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/328186",
+    "https://github.com/prettier/prettier-vscode/pull/4027"
+   ]
+  },
+  {
+   "number": 174999,
+   "title": "Allow me to search for markdown headers without manually inserting `-` delimiters",
+   "url": "https://github.com/microsoft/vscode/issues/174999",
    "labels": [
     "help wanted",
     "feature-request",
-    "git"
+    "markdown-ext"
    ],
-   "updatedAt": "2026-10-12T15:58:37Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:13:06Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #340984 by @yuki-nakano-520 is already open against this issue",
+   "reason": "PR #352116 by @TharunBabu-05 is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/340984"
+    "https://github.com/microsoft/vscode/pull/352116"
    ]
   },
   {
-   "number": 174486,
-   "title": "VS Code reports incorrect size of the terminal until the terminal is manually resized",
-   "url": "https://github.com/microsoft/vscode/issues/174486",
+   "number": 177784,
+   "title": "Right click in WebView causes focus to shift to the last active Tree View Item",
+   "url": "https://github.com/microsoft/vscode/issues/177784",
    "labels": [
     "bug",
     "help wanted",
-    "terminal-layout"
+    "webview"
    ],
-   "updatedAt": "2026-10-03T22:19:32Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:59Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #339514 by @nkramber is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/339514"
+    "https://github.com/microsoft/vscode/issues/177784"
    ]
   },
   {
-   "number": 174537,
-   "title": "Support HISTTIMEFORMAT in bash shell integration ",
-   "url": "https://github.com/microsoft/vscode/issues/174537",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "terminal-shell-bash"
-   ],
-   "updatedAt": "2026-10-04T20:23:01Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #307795 by @yogeshwaran-c is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/307795"
-   ]
-  },
-  {
-   "number": 175062,
-   "title": "Git - Clone of ssh-style URL fails b/c path does not strip username/hostname components",
-   "url": "https://github.com/microsoft/vscode/issues/175062",
+   "number": 182642,
+   "title": "Clipboard APIs do not work inside iframes in webviews",
+   "url": "https://github.com/microsoft/vscode/issues/182642",
    "labels": [
     "bug",
     "help wanted",
-    "git",
-    "team-low-hanging"
+    "webview"
    ],
-   "updatedAt": "2026-10-24T09:09:20Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:52Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #297582 by @yogeshwaran-c is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/297582",
-    "https://github.com/microsoft/vscode/pull/318518"
+    "https://github.com/microsoft/vscode/issues/182642"
    ]
   },
   {
-   "number": 182679,
-   "title": "GitHub - improving git error message for fatal error in commit_refs",
-   "url": "https://github.com/microsoft/vscode/issues/182679",
+   "number": 182744,
+   "title": "Undo/Redo <input /> is not working in vscode.CustomTextEditorProvider",
+   "url": "https://github.com/microsoft/vscode/issues/182744",
    "labels": [
     "bug",
     "help wanted",
-    "git",
-    "papercut :drop_of_blood:"
+    "custom-editors"
    ],
-   "updatedAt": "2026-10-04T06:27:29Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:51Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #301115 by @murataslan1 is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/301115",
-    "https://github.com/microsoft/vscode/pull/339358",
-    "https://github.com/microsoft/vscode/pull/339577"
+    "https://github.com/microsoft/vscode/issues/182744"
    ]
   },
   {
@@ -811,11 +933,12 @@
     "good first issue",
     "webview"
    ],
-   "updatedAt": "2026-08-21T20:41:03Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T07:21:03Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #197188 by @robincaloudis is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/197188",
     "https://github.com/microsoft/vscode/pull/285633",
@@ -825,42 +948,22 @@
    ]
   },
   {
-   "number": 182979,
-   "title": "Terminal panel overwrites `terminalEditorActive` context key when a terminal editor is present",
-   "url": "https://github.com/microsoft/vscode/issues/182979",
+   "number": 183441,
+   "title": "Focus on already opened editor instead of default editor provided by extension",
+   "url": "https://github.com/microsoft/vscode/issues/183441",
    "labels": [
     "bug",
     "help wanted",
-    "confirmed",
-    "terminal-editors"
+    "custom-editors"
    ],
-   "updatedAt": "2026-11-06T21:38:49Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:47Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #308430 by @yogeshwaran-c is already open against this issue",
+   "reason": "already assigned to @lramos15",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/308430",
-    "https://github.com/microsoft/vscode/pull/304802"
-   ]
-  },
-  {
-   "number": 183972,
-   "title": "Nonce does not appear to work on fish shell",
-   "url": "https://github.com/microsoft/vscode/issues/183972",
-   "labels": [
-    "bug",
-    "help wanted",
-    "confirmed",
-    "terminal-shell-fish"
-   ],
-   "updatedAt": "2026-10-09T17:53:36Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #313195 by @yogeshwaran-c is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/313195"
+    "https://github.com/microsoft/vscode/issues/183441"
    ]
   },
   {
@@ -872,90 +975,136 @@
     "help wanted",
     "custom-editors"
    ],
-   "updatedAt": "2026-09-12T09:46:56Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:46Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #338098 by @ahcrm-core is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/338098",
-    "https://github.com/microsoft/vscode/pull/345363",
     "https://github.com/zknpr/SQLite-Explorer/pull/551"
    ]
   },
   {
-   "number": 189951,
-   "title": "explorer.excludeGitIgnore stops at the first .gitgnore file it finds instead of walking up the tree to the git repo root",
-   "url": "https://github.com/microsoft/vscode/issues/189951",
+   "number": 184326,
+   "title": "Clipboard access is blocked when not via a user gesture",
+   "url": "https://github.com/microsoft/vscode/issues/184326",
    "labels": [
     "bug",
     "help wanted",
-    "file-explorer"
+    "webview",
+    "regression",
+    "papercut :drop_of_blood:",
+    "live-preview"
    ],
-   "updatedAt": "2026-08-16T05:25:23Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:45Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #331059 by @martincheck is already open against this issue",
+   "reason": "already assigned to @deepak1556, @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/331059",
-    "https://github.com/microsoft/vscode/pull/344347"
+    "https://github.com/microsoft/vscode/issues/184326"
    ]
   },
   {
-   "number": 191897,
-   "title": "[css] Wrong selector hover when using :has() ",
-   "url": "https://github.com/microsoft/vscode/issues/191897",
+   "number": 186043,
+   "title": "Support opening links in a new window from within webviews",
+   "url": "https://github.com/microsoft/vscode/issues/186043",
    "labels": [
-    "bug",
     "help wanted",
-    "css-less-scss"
+    "feature-request",
+    "webview",
+    "keep"
    ],
-   "updatedAt": "2026-11-14T01:59:17Z",
-   "checkedAt": "2026-11-17T22:54:58.137Z",
+   "updatedAt": "2026-12-31T09:12:42Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @aeschli",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/191897",
-    "https://github.com/microsoft/vscode/issues/191897#issuecomment-6869807503"
+    "https://github.com/microsoft/vscode/issues/186043"
    ]
   },
   {
-   "number": 194322,
-   "title": "Process Explorer memory usage doesn't add up to Activity Monitor",
-   "url": "https://github.com/microsoft/vscode/issues/194322",
+   "number": 186815,
+   "title": "Markdown Preview - Ghost Elements",
+   "url": "https://github.com/microsoft/vscode/issues/186815",
    "labels": [
     "bug",
     "help wanted",
-    "workbench-diagnostics"
+    "upstream",
+    "markdown-ext"
    ],
-   "updatedAt": "2026-08-17T03:13:44Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:40Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #331139 by @aidaodedjl is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/331139",
-    "https://github.com/microsoft/vscode/pull/331297"
+    "https://github.com/microsoft/vscode/issues/186815"
    ]
   },
   {
-   "number": 194816,
-   "title": "Command to open view container doesn't toggle properly",
-   "url": "https://github.com/microsoft/vscode/issues/194816",
+   "number": 188257,
+   "title": "Disposing a webview view when extension host is restarted",
+   "url": "https://github.com/microsoft/vscode/issues/188257",
    "labels": [
     "bug",
     "help wanted",
+    "webview-views"
+   ],
+   "updatedAt": "2026-12-31T07:06:43Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #225982 by @BABA983 is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/225982"
+   ]
+  },
+  {
+   "number": 188338,
+   "title": "option to create non-existent file not shown when markdown-preview-editor enabled as default",
+   "url": "https://github.com/microsoft/vscode/issues/188338",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext"
+   ],
+   "updatedAt": "2026-12-31T09:12:32Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dmitrivMS",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/188338"
+   ]
+  },
+  {
+   "number": 193558,
+   "title": "Only on macOS , some drag-and-drop interactions fail within iframe in extension's webview",
+   "url": "https://github.com/microsoft/vscode/issues/193558",
+   "labels": [
+    "bug",
+    "help wanted",
+    "macos",
     "webview"
    ],
-   "updatedAt": "2026-10-13T15:27:52Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:28Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #341316 by @yuki-nakano-520 is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/341316"
+    "https://github.com/Lemoncode/quickmock/pull/860",
+    "https://github.com/microsoft/vscode/issues/193558"
    ]
   },
   {
@@ -965,52 +1114,95 @@
    "labels": [
     "help wanted",
     "feature-request",
-    "api"
+    "api",
+    "webview"
    ],
-   "updatedAt": "2026-10-23T03:14:38Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:27Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #343585 by @XY-code1 is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/343585"
    ]
   },
   {
-   "number": 197374,
-   "title": "Markdown preview is not automatically opened when md file is opened via command-line and no VS code instance was already running",
-   "url": "https://github.com/microsoft/vscode/issues/197374",
+   "number": 196172,
+   "title": "Relative path does not in Typescript/Javascript cells in vscode Notebooks.",
+   "url": "https://github.com/microsoft/vscode/issues/196172",
    "labels": [
     "bug",
     "help wanted",
-    "custom-editors"
+    "notebook"
    ],
-   "updatedAt": "2026-12-09T19:15:48Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "updatedAt": "2026-12-31T07:06:59Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @mjbvz",
+   "reason": "PR #307796 by @yogeshwaran-c is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/197374"
+    "https://github.com/microsoft/vscode/pull/307796"
    ]
   },
   {
-   "number": 199953,
-   "title": "Aux window: should change the cursor style within the dropping area",
-   "url": "https://github.com/microsoft/vscode/issues/199953",
+   "number": 199998,
+   "title": "Entering Markdown Preview doesn't retain Alt key state for editor buttons",
+   "url": "https://github.com/microsoft/vscode/issues/199998",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext",
+    "webview"
+   ],
+   "updatedAt": "2026-12-31T09:12:20Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #327497 by @kakiuwang-ui is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/327497"
+   ]
+  },
+  {
+   "number": 200687,
+   "title": "trackFocus is a busy loop",
+   "url": "https://github.com/microsoft/vscode/issues/200687",
+   "labels": [
+    "bug",
+    "help wanted",
+    "debt",
+    "webview"
+   ],
+   "updatedAt": "2026-12-31T09:31:21Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dmitrivMS",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/200687"
+   ]
+  },
+  {
+   "number": 200923,
+   "title": "Don't prompt for user confirmation when workspace typescript.tsserver.nodePath is set to \"node\"",
+   "url": "https://github.com/microsoft/vscode/issues/200923",
    "labels": [
     "help wanted",
     "feature-request",
-    "workbench-dnd",
-    "workbench-auxwindow"
+    "typescript"
    ],
-   "updatedAt": "2026-11-13T12:21:16Z",
-   "checkedAt": "2026-11-17T22:54:58.137Z",
+   "updatedAt": "2026-12-31T09:12:15Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #296448 by @murataslan1 is already open against this issue",
+   "reason": "already assigned to @dbaeumer",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/296448"
+    "https://github.com/microsoft/vscode/issues/200923"
    ]
   },
   {
@@ -1023,90 +1215,214 @@
     "api",
     "webview"
    ],
-   "updatedAt": "2026-12-09T04:40:02Z",
-   "checkedAt": "2026-12-10T04:12:04.472Z",
+   "updatedAt": "2026-12-25T12:45:31Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #352696 by @lumpen-mya is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/352696"
    ]
   },
   {
-   "number": 202450,
-   "title": "Inside of multiline math expressions in markdown files is not recognized as math/latex context.",
-   "url": "https://github.com/microsoft/vscode/issues/202450",
+   "number": 201936,
+   "title": "Pointer disappear in maximised window with multiple monitors",
+   "url": "https://github.com/microsoft/vscode/issues/201936",
    "labels": [
     "bug",
     "help wanted",
-    "markdown-ext",
-    "grammar",
-    "math"
+    "upstream",
+    "linux",
+    "chromium",
+    "confirmation-pending",
+    "wayland",
+    "multi-monitor"
    ],
-   "updatedAt": "2026-11-29T14:06:14Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-31T02:14:03Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @deepak1556",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/201936"
+   ]
+  },
+  {
+   "number": 202151,
+   "title": "Selecting while preview pane is selected as no effect.",
+   "url": "https://github.com/microsoft/vscode/issues/202151",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext"
+   ],
+   "updatedAt": "2026-12-31T09:12:12Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "already assigned to @dmitrivMS, @Copilot",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/202450"
+    "https://github.com/microsoft/vscode/issues/202151",
+    "https://github.com/microsoft/vscode/issues/202151#issuecomment-1975463608"
    ]
   },
   {
-   "number": 206225,
-   "title": "SCM - Tree view versioned directories decorations ignored",
-   "url": "https://github.com/microsoft/vscode/issues/206225",
+   "number": 209027,
+   "title": "Markdown preview stops updating restarting extension host",
+   "url": "https://github.com/microsoft/vscode/issues/209027",
    "labels": [
     "bug",
     "help wanted",
-    "scm"
+    "markdown-ext"
    ],
-   "updatedAt": "2026-11-08T20:01:46Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:12:02Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #346860 by @sameerihs is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/346860"
+    "https://github.com/microsoft/vscode/issues/209027",
+    "https://github.com/microsoft/vscode/issues/209027#issuecomment-2226380145"
    ]
   },
   {
-   "number": 218406,
-   "title": "Right clicking an item selects a different item",
-   "url": "https://github.com/microsoft/vscode/issues/218406",
+   "number": 209876,
+   "title": "Add run in terminal button to markdown viewer when a code block's language is a shell language",
+   "url": "https://github.com/microsoft/vscode/issues/209876",
    "labels": [
-    "bug",
     "help wanted",
-    "webview",
-    "image-preview"
+    "feature-request",
+    "markdown-ext"
    ],
-   "updatedAt": "2026-11-30T17:58:38Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-31T09:12:00Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @mjbvz",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/218406"
+    "https://github.com/microsoft/vscode/issues/209876"
    ]
   },
   {
-   "number": 223545,
-   "title": "Wrong LaTeX highlighting in markdown",
-   "url": "https://github.com/microsoft/vscode/issues/223545",
+   "number": 213045,
+   "title": "Webview scrollbars are seemingly unstyleable in Insiders",
+   "url": "https://github.com/microsoft/vscode/issues/213045",
    "labels": [
     "bug",
     "help wanted",
-    "markdown-ext",
-    "grammar",
-    "math"
+    "webview"
    ],
-   "updatedAt": "2026-11-29T15:56:02Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-31T07:06:47Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #304800 by @yogeshwaran-c is already open against this issue",
+   "reason": "PR #220121 by @eamodio is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/304800"
+    "https://github.com/microsoft/vscode/pull/220121",
+    "https://github.com/Tencent/cherry-markdown/pull/946"
+   ]
+  },
+  {
+   "number": 214313,
+   "title": "Copying links does not seem to work",
+   "url": "https://github.com/microsoft/vscode/issues/214313",
+   "labels": [
+    "bug",
+    "help wanted",
+    "webview"
+   ],
+   "updatedAt": "2026-12-31T09:30:44Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dmitrivMS",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/214313"
+   ]
+  },
+  {
+   "number": 215589,
+   "title": "Go to definition opens another code editor if custom editor is opened",
+   "url": "https://github.com/microsoft/vscode/issues/215589",
+   "labels": [
+    "bug",
+    "help wanted",
+    "custom-editors"
+   ],
+   "updatedAt": "2026-12-31T09:11:47Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #85254 by @rebornix is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/85254"
+   ]
+  },
+  {
+   "number": 217196,
+   "title": "Refactoring: Editor Hover",
+   "url": "https://github.com/microsoft/vscode/issues/217196",
+   "labels": [
+    "help wanted",
+    "debt",
+    "polish",
+    "editor-hover"
+   ],
+   "updatedAt": "2026-12-31T10:38:43Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #345803 by @CarlosEmerito is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/345803",
+    "https://github.com/microsoft/vscode/pull/235820"
+   ]
+  },
+  {
+   "number": 219807,
+   "title": "File menu save commands get unexpectedly disabled when using a custom editor",
+   "url": "https://github.com/microsoft/vscode/issues/219807",
+   "labels": [
+    "bug",
+    "help wanted",
+    "custom-editors"
+   ],
+   "updatedAt": "2026-12-31T09:11:43Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #109147 by @tamuratak is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/109147"
+   ]
+  },
+  {
+   "number": 224338,
+   "title": "Codelens references for properties of object in root module scope",
+   "url": "https://github.com/microsoft/vscode/issues/224338",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "typescript"
+   ],
+   "updatedAt": "2026-12-31T09:11:42Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #352111 by @TharunBabu-05 is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/352111"
    ]
   },
   {
@@ -1118,32 +1434,14 @@
     "help wanted",
     "javascript"
    ],
-   "updatedAt": "2026-11-09T23:21:25Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:11:35Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #347209 by @GouthamMahesh is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/347209"
-   ]
-  },
-  {
-   "number": 227229,
-   "title": "When \"comment\" text box is focused and \"Review Pull Request\" panel is in a sidebar, `sideBarFocus` does not get set to `true`",
-   "url": "https://github.com/microsoft/vscode/issues/227229",
-   "labels": [
-    "bug",
-    "help wanted",
-    "webview-views"
-   ],
-   "updatedAt": "2026-12-17T11:20:57Z",
-   "checkedAt": "2026-12-24T11:32:39.210Z",
-   "verdict": "discard",
-   "reason": "already assigned to @mjbvz",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/227229",
-    "https://github.com/microsoft/vscode/issues/227229#issuecomment-7804268508"
    ]
   },
   {
@@ -1155,13 +1453,34 @@
     "help wanted",
     "custom-editors"
    ],
-   "updatedAt": "2026-10-30T19:17:23Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:11:25Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #345362 by @rufatazizzade is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/345362"
+    "https://github.com/microsoft/vscode/issues/227849",
+    "https://github.com/microsoft/vscode/issues/227849#issuecomment-6531526424"
+   ]
+  },
+  {
+   "number": 230179,
+   "title": "Contributing a text editor provider raises warning, even when user selects it as 'workbench.editor.defaultBinaryEditor'",
+   "url": "https://github.com/microsoft/vscode/issues/230179",
+   "labels": [
+    "bug",
+    "help wanted",
+    "custom-editors"
+   ],
+   "updatedAt": "2026-12-31T09:11:22Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #354678 by @Jaures-beinjamin is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/354678"
    ]
   },
   {
@@ -1211,99 +1530,140 @@
    ]
   },
   {
-   "number": 234339,
-   "title": "Status bar tooltip - add support for specifying a list of commands",
-   "url": "https://github.com/microsoft/vscode/issues/234339",
+   "number": 233448,
+   "title": "webviewPanel.viewColumn set incorrectly",
+   "url": "https://github.com/microsoft/vscode/issues/233448",
+   "labels": [
+    "bug",
+    "help wanted",
+    "webview"
+   ],
+   "updatedAt": "2026-12-31T09:10:41Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #315506 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/315506",
+    "https://github.com/glitchwerks/vscode-claude-conductor/pull/123"
+   ]
+  },
+  {
+   "number": 235666,
+   "title": "(Web, Safari) Copying and pasting line with colon and no leading space results in URL encoding of pasted text",
+   "url": "https://github.com/microsoft/vscode/issues/235666",
+   "labels": [
+    "bug",
+    "help wanted",
+    "editor-clipboard",
+    "ios-ipados"
+   ],
+   "updatedAt": "2026-12-31T07:06:52Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #313020 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/313020"
+   ]
+  },
+  {
+   "number": 236373,
+   "title": "`editor.action.selectAll` gets triggered for webview editors, preventing them from overriding the keybinding behavior for ctrl/cmd+a",
+   "url": "https://github.com/microsoft/vscode/issues/236373",
+   "labels": [
+    "bug",
+    "help wanted",
+    "webview"
+   ],
+   "updatedAt": "2026-12-31T09:10:36Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dmitrivMS",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/236373"
+   ]
+  },
+  {
+   "number": 236799,
+   "title": "The new paste with imports feature broke line insertion",
+   "url": "https://github.com/microsoft/vscode/issues/236799",
+   "labels": [
+    "bug",
+    "help wanted",
+    "editor-clipboard"
+   ],
+   "updatedAt": "2026-12-31T07:06:56Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #306565 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/306565"
+   ]
+  },
+  {
+   "number": 237861,
+   "title": "Fix `CompletionItem.command` deprecation for built-in js/ts",
+   "url": "https://github.com/microsoft/vscode/issues/237861",
+   "labels": [
+    "help wanted",
+    "javascript",
+    "debt"
+   ],
+   "updatedAt": "2026-12-31T09:10:32Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dbaeumer",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/237861"
+   ]
+  },
+  {
+   "number": 239704,
+   "title": "Hover should scroll when copying with mouse and going out of hover widget",
+   "url": "https://github.com/microsoft/vscode/issues/239704",
    "labels": [
     "help wanted",
     "feature-request",
-    "api",
-    "workbench-status"
+    "editor-hover"
    ],
-   "updatedAt": "2026-11-12T02:21:51Z",
-   "checkedAt": "2026-11-17T22:54:58.137Z",
+   "updatedAt": "2026-12-31T10:10:31Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #347789 by @gjsjohnmurray is already open against this issue",
+   "reason": "PR #261381 by @LeftPhalange is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/347789",
-    "https://github.com/microsoft/vscode/pull/238297"
+    "https://github.com/microsoft/vscode/pull/261381"
    ]
   },
   {
-   "number": 237074,
-   "title": "Support Notebook Cell Level metadata such as Freeze/protect cell / skip execution/collapsed",
-   "url": "https://github.com/microsoft/vscode/issues/237074",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "notebook-serialization",
-    "notebook-execution"
-   ],
-   "updatedAt": "2026-08-04T17:28:05Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @DonJayamanne",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/237074",
-    "https://github.com/microsoft/vscode/issues/237074#issuecomment-5182452273"
-   ]
-  },
-  {
-   "number": 238088,
-   "title": "Terminal GPU acceletion causing GPU page faults on AMD (hangs, soft-timeouts and resets)",
-   "url": "https://github.com/microsoft/vscode/issues/238088",
+   "number": 239765,
+   "title": "Chat participant rendered markdown HTML gets output as raw string before rendered correctly",
+   "url": "https://github.com/microsoft/vscode/issues/239765",
    "labels": [
     "bug",
     "help wanted",
-    "upstream"
+    "chat",
+    "chat-response",
+    "markdown-core"
    ],
-   "updatedAt": "2026-11-28T21:12:28Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-31T09:10:29Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @deepak1556",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/238088"
-   ]
-  },
-  {
-   "number": 239062,
-   "title": "Keyboard Enter for \"Force Checkout\" not working",
-   "url": "https://github.com/microsoft/vscode/issues/239062",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git",
-    "macos"
-   ],
-   "updatedAt": "2026-11-24T08:42:40Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "PR #308735 by @maruthang is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/308735",
-    "https://github.com/microsoft/vscode/pull/319482"
-   ]
-  },
-  {
-   "number": 240436,
-   "title": "DocumentDropEditProvider does not work with notebooks",
-   "url": "https://github.com/microsoft/vscode/issues/240436",
-   "labels": [
-    "bug",
-    "help wanted"
-   ],
-   "updatedAt": "2026-10-21T09:20:23Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @amunger",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/240436",
-    "https://github.com/microsoft/vscode/issues/240436#issuecomment-6312507869"
+    "https://github.com/microsoft/vscode/issues/239765"
    ]
   },
   {
@@ -1326,23 +1686,23 @@
    ]
   },
   {
-   "number": 242399,
-   "title": "VSCode maximized window shifted right and bottom - on WSL2 Linux",
-   "url": "https://github.com/microsoft/vscode/issues/242399",
+   "number": 241802,
+   "title": "Bug: Enter Press After ‘//’ Breaks Line and Converts Code to Comment in JavaScript",
+   "url": "https://github.com/microsoft/vscode/issues/241802",
    "labels": [
     "bug",
     "help wanted",
-    "linux",
-    "WSL",
-    "confirmation-pending"
+    "javascript",
+    "editor-autoindent"
    ],
-   "updatedAt": "2026-08-28T09:04:23Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T07:06:54Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @deepak1556",
+   "reason": "PR #307798 by @yogeshwaran-c is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/242399"
+    "https://github.com/microsoft/vscode/pull/307798"
    ]
   },
   {
@@ -1392,6 +1752,47 @@
    ]
   },
   {
+   "number": 244924,
+   "title": "Some cursor movement events are ignored in webview",
+   "url": "https://github.com/microsoft/vscode/issues/244924",
+   "labels": [
+    "bug",
+    "help wanted",
+    "webview"
+   ],
+   "updatedAt": "2026-12-31T07:06:36Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #310057 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/310057"
+   ]
+  },
+  {
+   "number": 245128,
+   "title": "Markdown URL with text fragment falsely decoded when opening with ctrl + click in editor",
+   "url": "https://github.com/microsoft/vscode/issues/245128",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext"
+   ],
+   "updatedAt": "2026-12-31T07:20:28Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #308738 by @maruthang is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/308738",
+    "https://github.com/microsoft/vscode/pull/324922",
+    "https://github.com/microsoft/vscode/pull/348689",
+    "https://github.com/microsoft/vscode-markdown-languageservice/pull/258"
+   ]
+  },
+  {
    "number": 247088,
    "title": "Allow users to select using `typescript.tsserver.nodePath` after dismissing modal dialog",
    "url": "https://github.com/microsoft/vscode/issues/247088",
@@ -1399,11 +1800,12 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-11-29T21:24:12Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
+   "updatedAt": "2026-12-31T07:20:01Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #316893 by @Derekko-web is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/316893",
     "https://github.com/microsoft/vscode/pull/351073"
@@ -1430,78 +1832,22 @@
    ]
   },
   {
-   "number": 248328,
-   "title": "Git extension API branch `upstream` is undefined when repo was cloned shallow",
-   "url": "https://github.com/microsoft/vscode/issues/248328",
+   "number": 249508,
+   "title": "Can't copy the whole line if there is a null character in it. When trying to copy the entire line, only the part before the null character is copied.",
+   "url": "https://github.com/microsoft/vscode/issues/249508",
    "labels": [
     "bug",
     "help wanted",
-    "git"
+    "editor-clipboard"
    ],
-   "updatedAt": "2026-11-06T15:52:38Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T10:38:51Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #304980 by @yogeshwaran-c is already open against this issue",
+   "reason": "PR #305684 by @yogeshwaran-c is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/304980"
-   ]
-  },
-  {
-   "number": 249624,
-   "title": "[json] JSON Schema anyOf error reporting is misleading",
-   "url": "https://github.com/microsoft/vscode/issues/249624",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "json"
-   ],
-   "updatedAt": "2026-08-22T23:43:56Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @aeschli",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/249624",
-    "https://github.com/microsoft/vscode/issues/249624#issuecomment-5302663100"
-   ]
-  },
-  {
-   "number": 250938,
-   "title": "SCM Graph - add Open File action",
-   "url": "https://github.com/microsoft/vscode/issues/250938",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "scm"
-   ],
-   "updatedAt": "2026-09-29T19:54:30Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #307882 by @yogeshwaran-c is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/307882"
-   ]
-  },
-  {
-   "number": 251233,
-   "title": "[engineering] sourcemap issues",
-   "url": "https://github.com/microsoft/vscode/issues/251233",
-   "labels": [
-    "help wanted",
-    "debt",
-    "vscode-build",
-    "engineering"
-   ],
-   "updatedAt": "2026-09-15T22:14:25Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "already assigned to @dmitrivMS",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/336126",
-    "https://github.com/microsoft/vscode/issues/251233"
+    "https://github.com/microsoft/vscode/pull/305684"
    ]
   },
   {
@@ -1513,11 +1859,12 @@
     "feature-request",
     "editor-parameter-hints"
    ],
-   "updatedAt": "2026-10-05T18:45:25Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:10:16Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @mjbvz",
+   "reason": "already assigned to @dbaeumer",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/252076",
     "https://github.com/microsoft/vscode/issues/252076#issuecomment-3218501003"
@@ -1542,21 +1889,23 @@
    ]
   },
   {
-   "number": 255503,
-   "title": "Unable to abandon task with ${input} variable type command",
-   "url": "https://github.com/microsoft/vscode/issues/255503",
+   "number": 256444,
+   "title": "Drag&Drop within extension from one webview to the other not working with vscode > 1.90.0",
+   "url": "https://github.com/microsoft/vscode/issues/256444",
    "labels": [
     "bug",
     "help wanted",
-    "tasks"
+    "webview"
    ],
-   "updatedAt": "2026-08-06T21:09:35Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:10:11Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #307980 by @maruthang is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/307980"
+    "https://github.com/microsoft/vscode/issues/256444",
+    "https://github.com/microsoft/vscode/issues/256444#issuecomment-4698931418"
    ]
   },
   {
@@ -1588,25 +1937,6 @@
    ]
   },
   {
-   "number": 257960,
-   "title": "Git stash created by lint-staged not visible in VS Code's \"View Stash\" panel",
-   "url": "https://github.com/microsoft/vscode/issues/257960",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git"
-   ],
-   "updatedAt": "2026-10-03T08:55:33Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #301113 by @murataslan1 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/301113",
-    "https://github.com/microsoft/vscode/pull/342132"
-   ]
-  },
-  {
    "number": 260898,
    "title": "`Keybinding` for `Git: Open Containing Folder` doesn't work",
    "url": "https://github.com/microsoft/vscode/issues/260898",
@@ -1626,6 +1956,26 @@
    ]
   },
   {
+   "number": 261880,
+   "title": "Markdown Image Hover Preview broken for file paths exceeding 259",
+   "url": "https://github.com/microsoft/vscode/issues/261880",
+   "labels": [
+    "bug",
+    "help wanted",
+    "markdown-ext",
+    "editor-hover"
+   ],
+   "updatedAt": "2026-12-31T09:10:05Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #309363 by @yogeshwaran-c is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/pull/309363"
+   ]
+  },
+  {
    "number": 262880,
    "title": "SCM Graph - follow Git Worktree selection",
    "url": "https://github.com/microsoft/vscode/issues/262880",
@@ -1642,6 +1992,27 @@
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/351078",
     "https://github.com/pony-factor/sweetiebot-SCM/pull/679"
+   ]
+  },
+  {
+   "number": 264195,
+   "title": "makefile / Markdown syntax highlighting quirks",
+   "url": "https://github.com/microsoft/vscode/issues/264195",
+   "labels": [
+    "bug",
+    "help wanted",
+    "upstream",
+    "markdown-ext",
+    "grammar"
+   ],
+   "updatedAt": "2026-12-31T09:09:59Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "already assigned to @dmitrivMS",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode/issues/264195"
    ]
   },
   {
@@ -1683,39 +2054,42 @@
    ]
   },
   {
-   "number": 265613,
-   "title": "Better integration of pre-commit hooks with Python virtual environments.",
-   "url": "https://github.com/microsoft/vscode/issues/265613",
+   "number": 264957,
+   "title": "Ctrl-P text navigation shortcut does not work inside webview on macOS",
+   "url": "https://github.com/microsoft/vscode/issues/264957",
    "labels": [
+    "bug",
     "help wanted",
-    "feature-request",
-    "git"
+    "macos",
+    "webview"
    ],
-   "updatedAt": "2026-10-28T17:07:46Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:09:54Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @lszomoru",
+   "reason": "PR #285015 by @s21v1d9p is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/issues/265613"
+    "https://github.com/microsoft/vscode/pull/285015"
    ]
   },
   {
-   "number": 265661,
-   "title": "Support for FoldingRangeProviders that don't disable indentation based folding",
-   "url": "https://github.com/microsoft/vscode/issues/265661",
+   "number": 265994,
+   "title": "Markdown Preview: Open markdown links in new tab",
+   "url": "https://github.com/microsoft/vscode/issues/265994",
    "labels": [
     "help wanted",
     "feature-request",
-    "editor-folding"
+    "markdown-ext"
    ],
-   "updatedAt": "2026-10-13T16:26:44Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T07:06:42Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #344055 by @kinqsradio is already open against this issue",
+   "reason": "PR #269523 by @magliocchetti is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/344055"
+    "https://github.com/microsoft/vscode/pull/269523"
    ]
   },
   {
@@ -1739,23 +2113,41 @@
    ]
   },
   {
-   "number": 268378,
-   "title": "ParseError: KaTeX parse error: Expected 'EOF', got '#'",
-   "url": "https://github.com/microsoft/vscode/issues/268378",
+   "number": 268725,
+   "title": "Support `#codebase` for remote  Azure Devops repos that use `vscode-vfs`",
+   "url": "https://github.com/microsoft/vscode/issues/268725",
+   "labels": [
+    "help wanted",
+    "feature-request",
+    "chat-codebase"
+   ],
+   "updatedAt": "2026-12-31T09:09:51Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #1271 by @Copilot is already open against this issue",
+   "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/microsoft/vscode-copilot-chat/pull/1271"
+   ]
+  },
+  {
+   "number": 270403,
+   "title": "cannot open UNC file links in Markdown",
+   "url": "https://github.com/microsoft/vscode/issues/270403",
    "labels": [
     "bug",
     "help wanted",
-    "verification-found",
-    "ai-translated"
+    "markdown-ext"
    ],
-   "updatedAt": "2026-09-04T14:09:53Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T07:06:40Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #39 by @maruthang is already open against this issue",
+   "reason": "PR #307976 by @maruthang is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode-markdown-it-katex/pull/39",
-    "https://github.com/microsoft/vscode/pull/269635"
+    "https://github.com/microsoft/vscode/pull/307976"
    ]
   },
   {
@@ -1785,72 +2177,14 @@
     "bug",
     "help wanted"
    ],
-   "updatedAt": "2026-10-01T10:31:20Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T09:29:08Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "already assigned to @mjbvz",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/issues/271120"
-   ]
-  },
-  {
-   "number": 272922,
-   "title": "[Markdown] Do not auto close angle brackets inside latex blocks",
-   "url": "https://github.com/microsoft/vscode/issues/272922",
-   "labels": [
-    "bug",
-    "help wanted",
-    "markdown-ext",
-    "math"
-   ],
-   "updatedAt": "2026-11-29T18:57:49Z",
-   "checkedAt": "2026-12-02T16:11:44.132Z",
-   "verdict": "discard",
-   "reason": "PR #1 by @1150654748m-dev is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/1150654748m-dev/vscode/pull/1",
-    "https://github.com/microsoft/vscode/pull/309365",
-    "https://github.com/microsoft/vscode/pull/325464",
-    "https://github.com/microsoft/vscode/pull/351028"
-   ]
-  },
-  {
-   "number": 273757,
-   "title": "Git - Use `git mv` when moving and renaming files",
-   "url": "https://github.com/microsoft/vscode/issues/273757",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "git"
-   ],
-   "updatedAt": "2026-08-25T19:38:09Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #279722 by @reena96 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/279722",
-    "https://github.com/reena96/vscode/pull/1"
-   ]
-  },
-  {
-   "number": 274545,
-   "title": "[npm] package.json dependency autocomplete: autocomplete all versions",
-   "url": "https://github.com/microsoft/vscode/issues/274545",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "json"
-   ],
-   "updatedAt": "2026-10-08T06:04:10Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #301018 by @murataslan1 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/301018"
    ]
   },
   {
@@ -1893,222 +2227,41 @@
    ]
   },
   {
-   "number": 275989,
-   "title": "Cloning in VSCode sets absolute worktree path. It breaks git on WSL. How to prevent VSCode from doing this unnecessary behavior?",
-   "url": "https://github.com/microsoft/vscode/issues/275989",
+   "number": 276592,
+   "title": "typescript language features do not resolve tsconfig extends specifier with package exports subpath remapping",
+   "url": "https://github.com/microsoft/vscode/issues/276592",
    "labels": [
     "bug",
     "help wanted",
-    "git"
+    "typescript"
    ],
-   "updatedAt": "2026-11-12T11:55:29Z",
-   "checkedAt": "2026-11-17T22:54:58.137Z",
+   "updatedAt": "2026-12-31T07:06:58Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #300038 by @tiwari91 is already open against this issue",
+   "reason": "PR #308156 by @maruthang is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/300038"
+    "https://github.com/microsoft/vscode/pull/308156"
    ]
   },
   {
-   "number": 276999,
-   "title": "Dragging-n-dropping a file with tilde in the name into terminal",
-   "url": "https://github.com/microsoft/vscode/issues/276999",
+   "number": 282039,
+   "title": "Chat panel blends into release notes when the window is narrow",
+   "url": "https://github.com/microsoft/vscode/issues/282039",
    "labels": [
     "bug",
     "help wanted",
-    "terminal-input"
+    "webview"
    ],
-   "updatedAt": "2026-11-23T21:05:13Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
+   "updatedAt": "2026-12-31T09:09:31Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
-   "reason": "PR #295355 by @4RH1T3CT0R7 is already open against this issue",
+   "reason": "already assigned to @dmitrivMS",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/295355",
-    "https://github.com/microsoft/vscode/pull/305233",
-    "https://github.com/microsoft/vscode/pull/307981",
-    "https://github.com/microsoft/vscode/pull/309187",
-    "https://github.com/microsoft/vscode/pull/316392",
-    "https://github.com/microsoft/vscode/pull/338461"
-   ]
-  },
-  {
-   "number": 277259,
-   "title": "diffEditor.removedTextBorder bug border overlaps a bug that displaces lines",
-   "url": "https://github.com/microsoft/vscode/issues/277259",
-   "labels": [
-    "bug",
-    "help wanted",
-    "diff-editor"
-   ],
-   "updatedAt": "2026-11-23T21:05:02Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "PR #300029 by @tiwari91 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/300029",
-    "https://github.com/microsoft/vscode/pull/305234",
-    "https://github.com/microsoft/vscode/pull/307979"
-   ]
-  },
-  {
-   "number": 278083,
-   "title": "scm.diffDecorationsGutterWidth allow higher values in settings editor",
-   "url": "https://github.com/microsoft/vscode/issues/278083",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "scm"
-   ],
-   "updatedAt": "2026-10-02T13:29:53Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #297032 by @skdas20 is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/297032",
-    "https://github.com/microsoft/vscode/pull/316395",
-    "https://github.com/microsoft/vscode/pull/339300"
-   ]
-  },
-  {
-   "number": 280264,
-   "title": "SCM - include stashes in the graph",
-   "url": "https://github.com/microsoft/vscode/issues/280264",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "scm"
-   ],
-   "updatedAt": "2026-09-28T20:43:59Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #302315 by @iumehara is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/302315"
-   ]
-  },
-  {
-   "number": 280834,
-   "title": "Git Warning Message Incorrectly Styled as Error",
-   "url": "https://github.com/microsoft/vscode/issues/280834",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git"
-   ],
-   "updatedAt": "2026-07-28T20:49:35Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #282274 by @AlexCSalinas is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/282274",
-    "https://github.com/microsoft/vscode/pull/296036",
-    "https://github.com/microsoft/vscode/pull/301090",
-    "https://github.com/microsoft/vscode/pull/305229",
-    "https://github.com/microsoft/vscode/pull/309186",
-    "https://github.com/microsoft/vscode/pull/327894"
-   ]
-  },
-  {
-   "number": 281045,
-   "title": "Built-in git blame editor decorations are not applied when diff editor is opened via third-party extension (e.g. Git Graph / GitLens)",
-   "url": "https://github.com/microsoft/vscode/issues/281045",
-   "labels": [
-    "bug",
-    "help wanted",
-    "git"
-   ],
-   "updatedAt": "2026-11-23T22:57:02Z",
-   "checkedAt": "2026-11-25T04:19:06.926Z",
-   "verdict": "discard",
-   "reason": "PR #287965 by @AndyBodnar is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/287965",
-    "https://github.com/microsoft/vscode/pull/305524",
-    "https://github.com/microsoft/vscode/pull/338454"
-   ]
-  },
-  {
-   "number": 282077,
-   "title": "NES + neovim interaction",
-   "url": "https://github.com/microsoft/vscode/issues/282077",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "NES"
-   ],
-   "updatedAt": "2026-09-01T07:10:14Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #320546 by @arnavnagzirkar is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/320546"
-   ]
-  },
-  {
-   "number": 283151,
-   "title": "Terminal Shell Integration requires update for newer PowerShell 7.4+ ConstrainedLanguage AUDIT mode",
-   "url": "https://github.com/microsoft/vscode/issues/283151",
-   "labels": [
-    "bug",
-    "help wanted",
-    "confirmation-pending",
-    "terminal-shell-integration",
-    "terminal-shell-pwsh"
-   ],
-   "updatedAt": "2026-09-02T11:20:11Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #283178 by @skbtwiz is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/283178",
-    "https://github.com/microsoft/vscode/pull/319252",
-    "https://github.com/microsoft/vscode/pull/328570"
-   ]
-  },
-  {
-   "number": 283975,
-   "title": "Git fetch from other branches",
-   "url": "https://github.com/microsoft/vscode/issues/283975",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "git"
-   ],
-   "updatedAt": "2026-09-01T07:10:06Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #293041 by @sam-shubham is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/293041",
-    "https://github.com/microsoft/vscode/pull/338131"
-   ]
-  },
-  {
-   "number": 286146,
-   "title": "bug: Native support for fish shell in Copilot Chat: Multiline command handling and terminal stability",
-   "url": "https://github.com/microsoft/vscode/issues/286146",
-   "labels": [
-    "help wanted",
-    "feature-request",
-    "terminal-shell-fish"
-   ],
-   "updatedAt": "2026-09-01T07:10:01Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
-   "verdict": "discard",
-   "reason": "PR #286954 by @Anselmoo is already open against this issue",
-   "evidence": [
-    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/vscode/pull/286954"
+    "https://github.com/microsoft/vscode/issues/282039"
    ]
   },
   {
@@ -2120,11 +2273,12 @@
     "help wanted",
     "webview"
    ],
-   "updatedAt": "2026-09-01T07:09:57Z",
-   "checkedAt": "2026-11-10T17:47:07.019Z",
+   "updatedAt": "2026-12-31T07:06:32Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
    "verdict": "discard",
    "reason": "PR #320234 by @Parasaran-Python is already open against this issue",
    "evidence": [
+    "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/microsoft/vscode/pull/320234",
     "https://github.com/microsoft/vscode/pull/334512",

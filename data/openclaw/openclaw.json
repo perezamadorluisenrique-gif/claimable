@@ -4,7 +4,7 @@
  "language": "TypeScript",
  "stars": 394301,
  "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
- "visitedAt": "2026-12-24T11:32:39.210Z",
+ "visitedAt": "2026-12-31T18:49:17.473Z",
  "issues": [
   {
    "number": 123792,
@@ -36,6 +36,30 @@
     "https://github.com/openclaw/openclaw/blob/HEAD/CONTRIBUTING.md",
     "https://github.com/openclaw/openclaw/blob/HEAD/README.md",
     "https://docs.openclaw.ai/ci/pipeline#test-runtime-selection"
+   ]
+  },
+  {
+   "number": 207256,
+   "title": "Main push CI skips the mobile protocol check while the iOS allowlist is stale",
+   "url": "https://github.com/openclaw/openclaw/issues/207256",
+   "labels": [
+    "good first issue",
+    "no-stale",
+    "P2",
+    "clawsweeper:fix-shape-clear",
+    "clawsweeper:queueable-fix",
+    "clawsweeper:current-main-repro",
+    "issue-rating: 🦀 challenger crab",
+    "impact:other"
+   ],
+   "updatedAt": "2026-12-29T15:55:48Z",
+   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "verdict": "discard",
+   "reason": "PR #236426 by @jackgogo360 is already open against this issue",
+   "evidence": [
+    "https://github.com/openclaw/openclaw/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/openclaw/openclaw/pull/236426",
+    "https://github.com/openclaw/openclaw/pull/210753"
    ]
   }
  ]
