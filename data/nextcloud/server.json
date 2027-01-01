@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 37464,
  "description": "☁️ Nextcloud server, a safe home for all your data",
- "visitedAt": "2026-12-29T18:52:35.051Z",
+ "visitedAt": "2027-01-01T23:43:28.963Z",
  "issues": [
   {
    "number": 722,
@@ -1408,49 +1408,6 @@
    ]
   },
   {
-   "number": 37733,
-   "title": "\"Revert automatic status\" not always visible",
-   "url": "https://github.com/nextcloud/server/issues/37733",
-   "labels": [
-    "enhancement",
-    "good first issue",
-    "1. to develop",
-    "feature: status"
-   ],
-   "updatedAt": "2026-12-03T14:13:30Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "discard",
-   "reason": "already assigned to @nickvergessen",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/pull/36854",
-    "https://github.com/nextcloud/server/issues/37733"
-   ]
-  },
-  {
-   "number": 37893,
-   "title": "[Bug]: Calendar reminder notification shows wrong calendar for the event",
-   "url": "https://github.com/nextcloud/server/issues/37893",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: activity and notification",
-    "feature: caldav",
-    "26-feedback"
-   ],
-   "updatedAt": "2026-12-03T14:13:10Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/37893",
-    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 38089,
    "title": "[Bug]: Scope reset to local when changing an additional email address",
    "url": "https://github.com/nextcloud/server/issues/38089",
@@ -1462,15 +1419,13 @@
     "27-feedback",
     "31-feedback"
    ],
-   "updatedAt": "2026-12-03T14:12:20Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "open 44 months with no human comment, in a repo pushed to 0 days ago — easy issues do not survive that long here; assume it is harder than its labels say (+2 more)",
+   "updatedAt": "2026-12-31T14:15:27Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
+   "verdict": "discard",
+   "reason": "PR #68843 by @nisarg1212 is already open against this issue",
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/38089",
-    "https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
+    "https://github.com/nextcloud/server/pull/68843"
    ]
   },
   {
@@ -1709,30 +1664,6 @@
    ]
   },
   {
-   "number": 60917,
-   "title": "[Bug]: Preview HTTP 500 for file-level Federated Shares - preview runs in context of federated user (NoUserException)",
-   "url": "https://github.com/nextcloud/server/issues/60917",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "feature: sharing",
-    "feature: federation",
-    "feature: previews and thumbnails",
-    "33-feedback"
-   ],
-   "updatedAt": "2026-12-03T14:19:28Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.nextcloud.com/server/latest/developer_manual/) — this filter only reads files in the repo, so the real setup cost is unverified (+1 more)",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/60917",
-    "https://docs.nextcloud.com/server/latest/developer_manual/",
-    "https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 61195,
    "title": "Enforce all test suites calling parent::setUp and parent::tearDown",
    "url": "https://github.com/nextcloud/server/issues/61195",
@@ -1905,8 +1836,8 @@
     "feature: carddav",
     "feature: contacts"
    ],
-   "updatedAt": "2026-12-29T12:28:06Z",
-   "checkedAt": "2026-12-29T18:52:35.051Z",
+   "updatedAt": "2027-01-01T09:53:57Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
    "verdict": "discard",
    "reason": "PR #57225 by @michel-thomas is already open against this issue",
    "evidence": [
@@ -1971,27 +1902,6 @@
    ]
   },
   {
-   "number": 65090,
-   "title": "[Bug]: F-34 Files: a cancelled directory fetch is logged as an error and can leave an error state behind",
-   "url": "https://github.com/nextcloud/server/issues/65090",
-   "labels": [
-    "bug",
-    "good first issue",
-    "1. to develop",
-    "35-feedback"
-   ],
-   "updatedAt": "2026-12-03T19:27:37Z",
-   "checkedAt": "2026-12-04T19:08:37.156Z",
-   "verdict": "discard",
-   "reason": "@H1lbert-kt claimed it yesterday",
-   "evidence": [
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Aclosed",
-    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/nextcloud/server/issues/65090",
-    "https://github.com/nextcloud/server/issues/65090#issuecomment-7389730266"
-   ]
-  },
-  {
    "number": 65507,
    "title": "Hide Flow user settings entry when empty",
    "url": "https://github.com/nextcloud/server/issues/65507",
@@ -2030,6 +1940,27 @@
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/pull/67627"
+   ]
+  },
+  {
+   "number": 66480,
+   "title": "[Bug]: External WebDAV storage — MKCOL returns HTTP 409, folder cache corruption and missing directory in Files",
+   "url": "https://github.com/nextcloud/server/issues/66480",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: external storage",
+    "33-feedback"
+   ],
+   "updatedAt": "2026-12-30T11:22:52Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
+   "verdict": "discard",
+   "reason": "PR #67578 by @susnux is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/67578",
+    "https://github.com/nextcloud/server/issues/37189"
    ]
   },
   {
@@ -2130,6 +2061,24 @@
    ]
   },
   {
+   "number": 67425,
+   "title": "config.sample.php: sqlite.journal_mode example doesn't match the default, preview_format undocumented",
+   "url": "https://github.com/nextcloud/server/issues/67425",
+   "labels": [
+    "good first issue",
+    "1. to develop",
+    "technical debt"
+   ],
+   "updatedAt": "2027-01-01T05:21:36Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
+   "verdict": "discard",
+   "reason": "PR #67702 by @Iniwizzy is already open against this issue",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/pull/67702"
+   ]
+  },
+  {
    "number": 67440,
    "title": "Unified search \"in folder\" filter also matches sibling folders and treats _ and % as wildcards",
    "url": "https://github.com/nextcloud/server/issues/67440",
@@ -2168,6 +2117,25 @@
    ]
   },
   {
+   "number": 67507,
+   "title": "files_external/user_certificate_scan is missing from the config lexicon",
+   "url": "https://github.com/nextcloud/server/issues/67507",
+   "labels": [
+    "bug",
+    "good first issue",
+    "1. to develop",
+    "feature: external storage"
+   ],
+   "updatedAt": "2027-01-01T05:21:49Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
+   "verdict": "discard",
+   "reason": "@sudin-tech claimed it yesterday",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/67507#issuecomment-8273853679"
+   ]
+  },
+  {
    "number": 67518,
    "title": "DAV activity backend treats resource and room principals as users",
    "url": "https://github.com/nextcloud/server/issues/67518",
@@ -2185,6 +2153,25 @@
    "evidence": [
     "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nextcloud/server/pull/67687"
+   ]
+  },
+  {
+   "number": 67521,
+   "title": "occ files_external:list warns about unknown mount option keys",
+   "url": "https://github.com/nextcloud/server/issues/67521",
+   "labels": [
+    "bug",
+    "good first issue",
+    "2. developing",
+    "feature: external storage"
+   ],
+   "updatedAt": "2027-01-01T05:20:59Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
+   "verdict": "discard",
+   "reason": "@sudin-tech claimed it yesterday",
+   "evidence": [
+    "https://github.com/nextcloud/server/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/nextcloud/server/issues/67521#issuecomment-8273840570"
    ]
   },
   {

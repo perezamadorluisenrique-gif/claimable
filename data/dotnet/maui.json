@@ -4,7 +4,7 @@
  "language": "C#",
  "stars": 23321,
  "description": ".NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning mobile, tablet, and desktop.",
- "visitedAt": "2026-12-25T19:52:45.513Z",
+ "visitedAt": "2027-01-01T23:43:28.963Z",
  "issues": [
   {
    "number": 605,
@@ -29,51 +29,6 @@
    ]
   },
   {
-   "number": 4795,
-   "title": "Implement \"desktop dialogs\" e.g.: FileOpenDialog, FolderBrowserDialog, PrintDialog, etc.",
-   "url": "https://github.com/dotnet/maui/issues/4795",
-   "labels": [
-    "t/enhancement ☀️",
-    "good first issue",
-    "proposal/open",
-    "area-essentials",
-    "legacy-area-desktop",
-    "t/desktop"
-   ],
-   "updatedAt": "2026-10-28T18:33:14Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
-   "verdict": "reservations",
-   "reason": "labelled `proposal/open` — scope may not be settled yet (+1 more)",
-   "evidence": [
-    "https://github.com/dotnet/maui/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/maui/issues/4795",
-    "https://docs.microsoft.com/dotnet/maui",
-    "https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 7920,
-   "title": "Add a property on WebView to set additional headers",
-   "url": "https://github.com/dotnet/maui/issues/7920",
-   "labels": [
-    "t/enhancement ☀️",
-    "good first issue",
-    "proposal/open",
-    "area-controls-webview"
-   ],
-   "updatedAt": "2026-11-11T03:34:15Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
-   "verdict": "reservations",
-   "reason": "labelled `proposal/open` — scope may not be settled yet (+1 more)",
-   "evidence": [
-    "https://github.com/dotnet/maui/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/maui/issues/7920",
-    "https://github.com/dotnet/maui/issues/7920#issuecomment-6786223953",
-    "https://docs.microsoft.com/dotnet/maui",
-    "https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
    "number": 8328,
    "title": "Order of SwipeView items inconsistent across different platforms",
    "url": "https://github.com/dotnet/maui/issues/8328",
@@ -91,51 +46,6 @@
    "evidence": [
     "https://github.com/dotnet/maui/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/dotnet/maui/issues/8328",
-    "https://docs.microsoft.com/dotnet/maui",
-    "https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 10101,
-   "title": "FlyoutPage.IsPresented behaves different to Xamarin 5",
-   "url": "https://github.com/dotnet/maui/issues/10101",
-   "labels": [
-    "t/bug",
-    "help wanted",
-    "platform/windows",
-    "area-controls-flyoutpage",
-    "t/docs 📝",
-    "s/verified",
-    "s/triaged"
-   ],
-   "updatedAt": "2026-10-28T23:40:55Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
-   "verdict": "reservations",
-   "reason": "setup instructions live outside the repository (https://docs.microsoft.com/en-us/dotnet/maui/user-interface/pages/flyoutpage) — this filter only reads files in the repo, so the real setup cost is unverified",
-   "evidence": [
-    "https://github.com/dotnet/maui/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/maui/issues/10101",
-    "https://docs.microsoft.com/en-us/dotnet/maui/user-interface/pages/flyoutpage",
-    "https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md"
-   ]
-  },
-  {
-   "number": 10331,
-   "title": "Add \"Keyboard.None\"",
-   "url": "https://github.com/dotnet/maui/issues/10331",
-   "labels": [
-    "help wanted",
-    "proposal/open",
-    "legacy-area-controls",
-    "area-keyboard"
-   ],
-   "updatedAt": "2026-10-28T23:46:08Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
-   "verdict": "reservations",
-   "reason": "labelled `proposal/open` — scope may not be settled yet (+1 more)",
-   "evidence": [
-    "https://github.com/dotnet/maui/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/maui/issues/10331",
     "https://docs.microsoft.com/dotnet/maui",
     "https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md"
    ]

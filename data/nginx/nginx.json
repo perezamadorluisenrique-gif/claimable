@@ -4,7 +4,7 @@
  "language": "C",
  "stars": 32090,
  "description": "The official NGINX Open Source repository.",
- "visitedAt": "2026-12-25T19:52:45.513Z",
+ "visitedAt": "2027-01-01T23:43:28.963Z",
  "issues": [
   {
    "number": 400,
@@ -231,16 +231,15 @@
     "Complexity - hard",
     "refined"
    ],
-   "updatedAt": "2026-11-27T19:31:49Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "updatedAt": "2026-12-30T16:45:37Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
    "verdict": "discard",
    "reason": "PR #1370 by @Srujan-rai is already open against this issue",
    "evidence": [
     "https://github.com/nginx/nginx/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/nginx/nginx/pull/1370",
-    "https://github.com/nginx/nginx/pull/1419",
     "https://github.com/nginx/nginx/pull/1134",
-    "https://github.com/nginx/nginx/pull/2055"
+    "https://github.com/nginx/nginx-tests/pull/243"
    ]
   }
  ]

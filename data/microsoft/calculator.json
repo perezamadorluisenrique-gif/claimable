@@ -4,7 +4,7 @@
  "language": "C#",
  "stars": 31091,
  "description": "Windows Calculator: A simple yet powerful calculator that ships with Windows",
- "visitedAt": "2026-12-25T19:52:45.513Z",
+ "visitedAt": "2027-01-01T23:43:28.963Z",
  "issues": [
   {
    "number": 24,
@@ -965,16 +965,13 @@
     "triage approved",
     "Area: User Experience"
    ],
-   "updatedAt": "2022-02-10T22:50:12Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @praveensvsrk 2591 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
+   "updatedAt": "2027-01-01T13:21:31Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
+   "verdict": "discard",
+   "reason": "PR #2541 by @NNFall is already open against this issue",
    "evidence": [
     "https://github.com/microsoft/calculator/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/microsoft/calculator/issues/595#issuecomment-540003859",
-    "https://github.com/microsoft/calculator/issues/595",
-    "https://docs.microsoft.com/en-us/windows/uwp/cpp-and-winrt-apis/",
-    "https://github.com/microsoft/calculator/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/microsoft/calculator/pull/2541"
    ]
   },
   {

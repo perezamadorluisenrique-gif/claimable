@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 37801,
  "description": "Open Source Identity and Access Management For Modern Applications and Services",
- "visitedAt": "2026-12-31T18:49:17.473Z",
+ "visitedAt": "2027-01-01T23:43:28.963Z",
  "issues": [
   {
    "number": 9769,
@@ -619,6 +619,27 @@
    ]
   },
   {
+   "number": 38902,
+   "title": "Error when re-authenticating user with no registered passwordless WebAuthns who has logged in via IdP",
+   "url": "https://github.com/keycloak/keycloak/issues/38902",
+   "labels": [
+    "area/authentication",
+    "kind/feature",
+    "help wanted",
+    "area/authentication/webauthn",
+    "team/core-clients",
+    "priority/normal"
+   ],
+   "updatedAt": "2027-01-01T14:56:46Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
+   "verdict": "discard",
+   "reason": "@adityaswain1961 claimed it today",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/issues/38902#issuecomment-8283706903"
+   ]
+  },
+  {
    "number": 39099,
    "title": "Allowing Multiple User Federation Providers with the Same Name",
    "url": "https://github.com/keycloak/keycloak/issues/39099",
@@ -707,6 +728,26 @@
     "https://github.com/keycloak/keycloak/blob/HEAD/README.md",
     "https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue",
     "https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
+   "number": 44935,
+   "title": "Performance degradation when paginating group members toward the last page",
+   "url": "https://github.com/keycloak/keycloak/issues/44935",
+   "labels": [
+    "kind/bug",
+    "area/ldap",
+    "help wanted",
+    "team/core-iam",
+    "priority/normal"
+   ],
+   "updatedAt": "2027-01-01T23:11:11Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
+   "verdict": "discard",
+   "reason": "PR #56719 by @omarHussamm is already open against this issue",
+   "evidence": [
+    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/keycloak/keycloak/pull/56719"
    ]
   },
   {
@@ -859,30 +900,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/issues/50215"
-   ]
-  },
-  {
-   "number": 51440,
-   "title": "Inconsistency in credential label validation between Admin API and Account API",
-   "url": "https://github.com/keycloak/keycloak/issues/51440",
-   "labels": [
-    "area/authentication",
-    "kind/bug",
-    "area/admin/api",
-    "help wanted",
-    "team/core-shared",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "team/core-authn"
-   ],
-   "updatedAt": "2026-11-09T21:30:48Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54849 by @shuseng8 is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54849"
    ]
   },
   {
@@ -1310,28 +1327,6 @@
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/keycloak/keycloak/pull/55677"
-   ]
-  },
-  {
-   "number": 54674,
-   "title": "Review the payload for linking IdPs to organizations for better `application/json` content type compatibility",
-   "url": "https://github.com/keycloak/keycloak/issues/54674",
-   "labels": [
-    "kind/bug",
-    "help wanted",
-    "team/core-iam",
-    "priority/low",
-    "status/auto-expire",
-    "status/auto-bump",
-    "area/organizations"
-   ],
-   "updatedAt": "2026-11-09T19:41:39Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #54729 by @gibkim is already open against this issue",
-   "evidence": [
-    "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/pull/54729"
    ]
   },
   {
@@ -2049,13 +2044,13 @@
     "status/auto-bump",
     "priority/normal"
    ],
-   "updatedAt": "2026-12-31T18:29:54Z",
-   "checkedAt": "2026-12-31T18:49:17.473Z",
+   "updatedAt": "2027-01-01T07:05:40Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
    "verdict": "discard",
-   "reason": "@Tarantula471 claimed it 19 days ago",
+   "reason": "PR #56706 by @Kakahaja07 is already open against this issue",
    "evidence": [
     "https://github.com/keycloak/keycloak/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/keycloak/keycloak/issues/56071#issuecomment-7648047236"
+    "https://github.com/keycloak/keycloak/pull/56706"
    ]
   },
   {

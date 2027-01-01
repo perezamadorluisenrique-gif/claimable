@@ -4,7 +4,7 @@
  "language": "C#",
  "stars": 38509,
  "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.",
- "visitedAt": "2026-12-25T19:52:45.513Z",
+ "visitedAt": "2027-01-01T23:43:28.963Z",
  "issues": [
   {
    "number": 2396,
@@ -18,8 +18,8 @@
     "affected-few",
     "area-middleware"
    ],
-   "updatedAt": "2026-12-23T16:14:47Z",
-   "checkedAt": "2026-12-25T19:52:45.513Z",
+   "updatedAt": "2026-12-30T15:09:29Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
    "verdict": "discard",
    "reason": "PR #64554 by @davhdavh is already open against this issue",
    "evidence": [
@@ -1112,8 +1112,8 @@
     "good first issue",
     "area-middleware"
    ],
-   "updatedAt": "2026-12-05T13:50:42Z",
-   "checkedAt": "2026-12-11T10:17:44.704Z",
+   "updatedAt": "2026-12-28T15:49:12Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
    "verdict": "discard",
    "reason": "PR #66354 by @slymanmrcan is already open against this issue",
    "evidence": [
@@ -1545,6 +1545,27 @@
    ]
   },
   {
+   "number": 40677,
+   "title": "Design Proposal: Dynamic/Async paths for StatusCodePages and ExceptionHandler middleware",
+   "url": "https://github.com/dotnet/aspnetcore/issues/40677",
+   "labels": [
+    "help wanted",
+    "area-networking",
+    "area-middleware"
+   ],
+   "updatedAt": "2026-12-27T14:33:30Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
+   "verdict": "reservations",
+   "reason": "PR #187 was already merged but the issue is still open — it may be partly fixed, or reopened for a remainder (+1 more)",
+   "evidence": [
+    "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/btcpayserver/btcpayserver-plugin-builder/pull/187",
+    "https://github.com/dotnet/aspnetcore/issues/40677",
+    "https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines",
+    "https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md"
+   ]
+  },
+  {
    "number": 40757,
    "title": "[Blazor][Wasm] Set oidc Authentication Options to Local Storage",
    "url": "https://github.com/dotnet/aspnetcore/issues/40757",
@@ -1747,32 +1768,6 @@
    ]
   },
   {
-   "number": 46811,
-   "title": "Calling Asynchronous .NET JS Interop Method Synchronously from JS Produces Misleading Error Message ",
-   "url": "https://github.com/dotnet/aspnetcore/issues/46811",
-   "labels": [
-    "bug",
-    "help wanted",
-    "area-blazor",
-    "good first issue",
-    "feature-blazor-wasm",
-    "Priority:2",
-    "feature-blazor-jsinterop",
-    "Pillar: Dev Experience",
-    "copilot-candidate"
-   ],
-   "updatedAt": "2026-10-05T10:08:35Z",
-   "checkedAt": "2026-11-12T11:19:29.437Z",
-   "verdict": "discard",
-   "reason": "PR #65880 by @iamcymentho is already open against this issue",
-   "evidence": [
-    "https://github.com/dotnet/aspnetcore/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/dotnet/aspnetcore/pull/65880",
-    "https://github.com/dotnet/aspnetcore/pull/68789",
-    "https://github.com/dotnet/aspnetcore/pull/69659"
-   ]
-  },
-  {
    "number": 47597,
    "title": "[Java Client] HTTP errors during WebSocket handshake not surfaced as HttpRequestExceptions",
    "url": "https://github.com/dotnet/aspnetcore/issues/47597",
@@ -1934,8 +1929,8 @@
     "area-blazor",
     "good first issue"
    ],
-   "updatedAt": "2026-12-01T10:50:18Z",
-   "checkedAt": "2026-12-04T09:43:53.415Z",
+   "updatedAt": "2026-12-31T01:43:21Z",
+   "checkedAt": "2027-01-01T23:43:28.963Z",
    "verdict": "discard",
    "reason": "PR #70334 by @osamashtayat is already open against this issue",
    "evidence": [
