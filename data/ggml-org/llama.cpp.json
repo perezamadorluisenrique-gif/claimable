@@ -4,7 +4,7 @@
  "language": "C++",
  "stars": 133933,
  "description": "LLM inference in C/C++",
- "visitedAt": "2026-12-24T23:29:11.370Z",
+ "visitedAt": "2027-01-01T00:42:06.384Z",
  "issues": [
   {
    "number": 231,
@@ -298,17 +298,13 @@
     "good first issue",
     "server"
    ],
-   "updatedAt": "2026-09-06T04:17:25Z",
-   "checkedAt": "2026-11-12T03:03:40.195Z",
-   "verdict": "reservations",
-   "reason": "1 stale claim, the most recent by @Vithun06 67 days ago and no open PR linked to the issue — probably abandoned, but say so in the thread before starting (+2 more)",
+   "updatedAt": "2026-12-28T17:29:30Z",
+   "checkedAt": "2027-01-01T00:42:06.384Z",
+   "verdict": "discard",
+   "reason": "PR #36142 by @dogiparthianiruth is already open against this issue",
    "evidence": [
     "https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/ggml-org/llama.cpp/issues/6268#issuecomment-5553202218",
-    "https://github.com/ggml-org/llama.cpp/issues/6268",
-    "https://github.com/ggml-org/llama.cpp/blob/HEAD/README.md",
-    "https://github.com/ggml-org/llama.cpp/wiki/Modules",
-    "https://github.com/ggml-org/llama.cpp/blob/HEAD/CONTRIBUTING.md"
+    "https://github.com/ggml-org/llama.cpp/pull/36142"
    ]
   },
   {
@@ -584,8 +580,8 @@
     "enhancement",
     "good first issue"
    ],
-   "updatedAt": "2026-12-22T09:37:17Z",
-   "checkedAt": "2026-12-24T23:29:11.370Z",
+   "updatedAt": "2026-12-31T21:59:11Z",
+   "checkedAt": "2027-01-01T00:42:06.384Z",
    "verdict": "discard",
    "reason": "PR #819 by @loci-dev is already open against this issue",
    "evidence": [

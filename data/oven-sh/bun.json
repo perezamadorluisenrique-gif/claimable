@@ -4,7 +4,7 @@
  "language": "Rust",
  "stars": 96744,
  "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
- "visitedAt": "2026-12-24T23:29:11.370Z",
+ "visitedAt": "2027-01-01T00:42:06.384Z",
  "issues": [
   {
    "number": 2467,
@@ -517,20 +517,20 @@
     "node:module",
     "confirmed bug"
    ],
-   "updatedAt": "2026-12-03T10:56:43Z",
-   "checkedAt": "2026-12-03T18:14:24.608Z",
-   "verdict": "reservations",
-   "reason": "only 2% of recently closed PRs were merged — most contributions get rejected or abandoned here (+5 more)",
+   "updatedAt": "2026-12-25T05:52:28Z",
+   "checkedAt": "2027-01-01T00:42:06.384Z",
+   "verdict": "discard",
+   "reason": "PR #50118 by @leomosley is already open against this issue",
    "evidence": [
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Aclosed",
     "https://github.com/oven-sh/bun/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/oven-sh/bun/pull/50118",
+    "https://github.com/dokterbob/mutuvia/pull/171",
+    "https://github.com/aidenybai/tla-ts/pull/3253",
     "https://github.com/Queep-It/landing-website/pull/3",
     "https://github.com/harlan-zw/nuxt-seo/pull/708",
     "https://github.com/harlan-zw/nuxt-ai-ready/pull/238",
-    "https://github.com/oven-sh/bun/issues/23898#issuecomment-3622073392",
-    "https://github.com/oven-sh/bun/issues/23898#issuecomment-5489953772",
-    "https://github.com/oven-sh/bun/blob/HEAD/CONTRIBUTING.md",
-    "https://github.com/oven-sh/bun/blob/HEAD/README.md"
+    "https://github.com/systemfsoftware/stryker-js-effect/pull/498"
    ]
   }
  ]

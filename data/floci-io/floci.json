@@ -4,6 +4,82 @@
  "language": "Java",
  "stars": 31265,
  "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
- "visitedAt": "2026-12-24T23:29:11.370Z",
- "issues": []
+ "visitedAt": "2027-01-01T00:42:06.384Z",
+ "issues": [
+  {
+   "number": 12888,
+   "title": "[FEAT] Classic ELB: cookie stickiness policies",
+   "url": "https://github.com/floci-io/floci/issues/12888",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "elb"
+   ],
+   "updatedAt": "2026-12-30T10:33:15Z",
+   "checkedAt": "2027-01-01T00:42:06.384Z",
+   "verdict": "discard",
+   "reason": "PR #13086 by @matheusandre1 is already open against this issue",
+   "evidence": [
+    "https://github.com/floci-io/floci/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/floci-io/floci/pull/13086"
+   ]
+  },
+  {
+   "number": 12896,
+   "title": "[FEAT] X-Ray: indexing rules and trace segment destination",
+   "url": "https://github.com/floci-io/floci/issues/12896",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "xray"
+   ],
+   "updatedAt": "2026-12-30T11:37:25Z",
+   "checkedAt": "2027-01-01T00:42:06.384Z",
+   "verdict": "discard",
+   "reason": "already assigned to @cnwanyan",
+   "evidence": [
+    "https://github.com/floci-io/floci/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/floci-io/floci/issues/12896",
+    "https://github.com/floci-io/floci/issues/12896#issuecomment-8218903542"
+   ]
+  },
+  {
+   "number": 12897,
+   "title": "[FEAT] Amazon MQ: DescribeBrokerEngineTypes and DescribeBrokerInstanceOptions",
+   "url": "https://github.com/floci-io/floci/issues/12897",
+   "labels": [
+    "enhancement",
+    "good first issue",
+    "amazonmq"
+   ],
+   "updatedAt": "2026-12-30T11:36:34Z",
+   "checkedAt": "2027-01-01T00:42:06.384Z",
+   "verdict": "discard",
+   "reason": "already assigned to @tommie-04",
+   "evidence": [
+    "https://github.com/floci-io/floci/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/floci-io/floci/issues/12897",
+    "https://github.com/floci-io/floci/issues/12897#issuecomment-8218846874"
+   ]
+  },
+  {
+   "number": 13254,
+   "title": "[BUG] SageMaker: a folder created in the S3 console breaks a training channel",
+   "url": "https://github.com/floci-io/floci/issues/13254",
+   "labels": [
+    "bug",
+    "good first issue",
+    "sagemaker"
+   ],
+   "updatedAt": "2026-12-31T17:00:58Z",
+   "checkedAt": "2027-01-01T00:42:06.384Z",
+   "verdict": "discard",
+   "reason": "PR #13265 by @humoge7502 is already open against this issue",
+   "evidence": [
+    "https://github.com/floci-io/floci/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/floci-io/floci/pull/13265",
+    "https://github.com/floci-io/floci/pull/13248"
+   ]
+  }
+ ]
 }
