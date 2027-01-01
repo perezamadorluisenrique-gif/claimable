@@ -4,7 +4,7 @@
  "language": "PHP",
  "stars": 25759,
  "description": "Personal CRM. Remember everything about your friends, family and business relationships.",
- "visitedAt": "2026-12-29T02:26:59.824Z",
+ "visitedAt": "2027-01-01T08:26:12.340Z",
  "issues": [
   {
    "number": 318,
@@ -12,15 +12,16 @@
    "url": "https://github.com/monicahq/monica/issues/318",
    "labels": [
     "help wanted",
-    "feature request",
-    "vision"
+    "feature request"
    ],
-   "updatedAt": "2019-11-14T21:08:27Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
+   "updatedAt": "2026-12-29T12:21:39Z",
+   "checkedAt": "2027-01-01T08:26:12.340Z",
    "verdict": "discard",
-   "reason": "nothing has been merged in 479 days",
+   "reason": "PR #473 by @phrohdoh is already open against this issue",
    "evidence": [
-    "https://github.com/monicahq/monica/pulls?q=is%3Apr+is%3Amerged"
+    "https://github.com/monicahq/monica/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/monicahq/monica/issues/473",
+    "https://github.com/monicahq/monica/issues/2303"
    ]
   },
   {
@@ -161,15 +162,16 @@
    "url": "https://github.com/monicahq/monica/issues/2113",
    "labels": [
     "help wanted",
-    "feature request",
-    "activities"
+    "feature request"
    ],
-   "updatedAt": "2026-06-14T19:30:53Z",
-   "checkedAt": "2026-11-13T01:07:25.191Z",
-   "verdict": "discard",
-   "reason": "nothing has been merged in 479 days",
+   "updatedAt": "2026-12-29T12:21:39Z",
+   "checkedAt": "2027-01-01T08:26:12.340Z",
+   "verdict": "viable",
+   "reason": "no blockers found — but read the thread before you start",
    "evidence": [
-    "https://github.com/monicahq/monica/pulls?q=is%3Apr+is%3Amerged"
+    "https://github.com/monicahq/monica/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/monicahq/monica/issues/2113",
+    "https://github.com/monicahq/monica/blob/HEAD/README.md"
    ]
   },
   {

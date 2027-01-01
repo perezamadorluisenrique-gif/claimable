@@ -4,7 +4,7 @@
  "language": "Java",
  "stars": 40559,
  "description": "A libre lightweight streaming front-end for Android.",
- "visitedAt": "2026-12-29T02:26:59.824Z",
+ "visitedAt": "2027-01-01T08:26:12.340Z",
  "issues": [
   {
    "number": 105,
@@ -1541,13 +1541,15 @@
     "device/software specific",
     "UX"
    ],
-   "updatedAt": "2026-05-25T02:44:00Z",
-   "checkedAt": "2026-11-11T06:29:52.958Z",
-   "verdict": "discard",
-   "reason": "PR #13812 by @runningvisor is already open against this issue",
+   "updatedAt": "2026-12-30T22:00:36Z",
+   "checkedAt": "2027-01-01T08:26:12.340Z",
+   "verdict": "reservations",
+   "reason": "setup instructions live outside the repository (https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe) — this filter only reads files in the repo, so the real setup cost is unverified",
    "evidence": [
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/TeamNewPipe/NewPipe/issues/13812"
+    "https://github.com/TeamNewPipe/NewPipe/issues/12686",
+    "https://github.com/TeamNewPipe/NewPipe/wiki/How-to-add-a-new-language-to-NewPipe",
+    "https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md"
    ]
   },
   {
@@ -1796,15 +1798,13 @@
     "good first issue",
     "device/software specific"
    ],
-   "updatedAt": "2026-12-21T15:59:51Z",
-   "checkedAt": "2026-12-22T22:00:28.503Z",
+   "updatedAt": "2026-12-30T23:39:14Z",
+   "checkedAt": "2027-01-01T08:26:12.340Z",
    "verdict": "discard",
-   "reason": "already assigned to @RAMKUMAR0096",
+   "reason": "PR #14220 by @TobiGr is already open against this issue",
    "evidence": [
     "https://github.com/TeamNewPipe/NewPipe/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/TeamNewPipe/NewPipe/issues/13866",
-    "https://github.com/TeamNewPipe/NewPipe/issues/13866#issuecomment-6027944659",
-    "https://github.com/TeamNewPipe/NewPipe/issues/13866#issuecomment-6503503561"
+    "https://github.com/TeamNewPipe/NewPipe/pull/14220"
    ]
   },
   {

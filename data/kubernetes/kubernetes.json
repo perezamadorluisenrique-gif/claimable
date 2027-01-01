@@ -4,7 +4,7 @@
  "language": "Go",
  "stars": 128976,
  "description": "Production-Grade Container Scheduling and Management",
- "visitedAt": "2026-12-29T02:26:59.824Z",
+ "visitedAt": "2027-01-01T08:26:12.340Z",
  "issues": [
   {
    "number": 7961,
@@ -154,6 +154,31 @@
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/49762",
     "https://github.com/kubernetes/kubernetes/issues/45206"
+   ]
+  },
+  {
+   "number": 55722,
+   "title": "Use `cmp.Equal` instead of DeepEqual?",
+   "url": "https://github.com/kubernetes/kubernetes/issues/55722",
+   "labels": [
+    "kind/cleanup",
+    "sig/api-machinery",
+    "help wanted",
+    "lifecycle/frozen"
+   ],
+   "updatedAt": "2026-12-30T11:05:16Z",
+   "checkedAt": "2027-01-01T08:26:12.340Z",
+   "verdict": "discard",
+   "reason": "already assigned to @raghavjangid72309-svg",
+   "evidence": [
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Aclosed",
+    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
+    "https://github.com/kubernetes/kubernetes/pull/108290",
+    "https://github.com/kubernetes/kubernetes/pull/118926",
+    "https://github.com/kubernetes/kubernetes/pull/118965",
+    "https://github.com/kubernetes/kubernetes/issues/55722",
+    "https://github.com/kubernetes/kubernetes/issues/55722#issuecomment-8218823306",
+    "https://github.com/kubernetes/kubernetes/issues/55722#issuecomment-394146009"
    ]
   },
   {
@@ -467,27 +492,6 @@
     "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
     "https://github.com/kubernetes/kubernetes/pull/140618",
     "https://github.com/kubernetes/kubernetes/pull/99199"
-   ]
-  },
-  {
-   "number": 101985,
-   "title": "kubectl cp command fails when passing full Windows path such as c:\\Temp\\foobar.txt",
-   "url": "https://github.com/kubernetes/kubernetes/issues/101985",
-   "labels": [
-    "kind/bug",
-    "sig/windows",
-    "help wanted",
-    "sig/cli",
-    "needs-triage"
-   ],
-   "updatedAt": "2025-05-26T18:11:18Z",
-   "checkedAt": "2026-12-17T05:56:38.234Z",
-   "verdict": "discard",
-   "reason": "already assigned to @wzshiming",
-   "evidence": [
-    "https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+is%3Amerged",
-    "https://github.com/sillsdev/web-languageforge/pull/1816",
-    "https://github.com/kubernetes/kubernetes/issues/101985"
    ]
   },
   {
@@ -2255,8 +2259,8 @@
     "needs-triage",
     "area/api-validation"
    ],
-   "updatedAt": "2026-12-28T22:18:06Z",
-   "checkedAt": "2026-12-29T02:26:59.824Z",
+   "updatedAt": "2026-12-31T22:09:58Z",
+   "checkedAt": "2027-01-01T08:26:12.340Z",
    "verdict": "discard",
    "reason": "PR #145224 by @YO-WHATS-UP2 is already open against this issue",
    "evidence": [
